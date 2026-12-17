@@ -1,0 +1,33 @@
+name: MyDog
+options:
+  bundleIdPrefix: app.mydog
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+targets:
+  MyDog:
+    type: application
+    platform: iOS
+    sources:
+      - path: MyDog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.mydog.ios
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Info.plist
+        CODE_SIGN_ENTITLEMENTS: MyDog.entitlements
+        INFOPLIST_KEY_CFBundleDisplayName: My DOG
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSCameraUsageDescription: My DOG gebruikt de camera om voedsel te fotograferen en te controleren of je hond het mag eten.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: My DOG gebruikt je foto's om voedsel te controleren.

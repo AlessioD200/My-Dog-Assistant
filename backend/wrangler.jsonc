@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-dog-backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "my-dog",
+      "database_id": "08f442a2-bb79-430e-ae26-edfa4d5f3060",
+      "migrations_dir": "migrations",
+    },
+  ],
+}

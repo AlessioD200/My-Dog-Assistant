@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My DOG</string>
+    <string name="channel_meals_name">Maaltijden en water</string>
+    <string name="channel_meals_description">Herinneringen volgens het schema van je hond</string>
+</resources>

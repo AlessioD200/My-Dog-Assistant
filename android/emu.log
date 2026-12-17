@@ -1,0 +1,103 @@
+INFO         | Android emulator version 36.6.11.0 (build_id 15507667) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath /Users/alessio/Library/Android/sdk/system-images/android-36/google_apis_playstore/arm64-v8a/
+INFO         | Guest usage of host flag 'VulkanVirtualQueue' will be ignored.
+INFO         | Increasing RAM size to 2560MB
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | emuglConfig_init: vulkan_mode_selected:swiftshader gles_mode_selected:swangle
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Medium_Phone_API_36.0` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU compatibility checks are not required
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Medium_Phone_API_36.0` are met
+INFO         | Storing crashdata in: /tmp/android-alessio/emu-crash-36.6.11.db, detection is enabled for process: 60295
+INFO         | Initializing gfxstream backend
+INFO         | startOpenglesRendererImpl: gpu info
+INFO         | 
+INFO         | initIcdPaths: ICD set to 'swiftshader', using Swiftshader ICD
+INFO         | Setting ICD filenames for the loader = /Users/alessio/Library/Android/sdk/emulator/lib64/vulkan/vk_swiftshader_icd.json
+INFO         | SharedLibrary::open for [/Users/alessio/Library/Android/sdk/emulator/qemu/darwin-aarch64/lib64/vulkan/libvulkan.dylib]
+INFO         | Added library: /Users/alessio/Library/Android/sdk/emulator/qemu/darwin-aarch64/lib64/vulkan/libvulkan.dylib
+INFO         | Enabling Vulkan portability.
+INFO         | Selecting Vulkan device: SwiftShader Device (LLVM 10.0.0), Version: 1.3.0
+INFO         | Using Vulkan externalMemoryMode: OpaqueFd for VkEmulation
+INFO         | Initializing VkEmulation features:
+INFO         |     glInteropSupported: false
+INFO         |     useDeferredCommands: true
+INFO         |     createResourceWithRequirements: true
+INFO         |     useVulkanComposition: false
+INFO         |     useVulkanNativeSwapchain: false
+INFO         |     enable guestRenderDoc: false
+INFO         |     ASTC LDR emulation mode: Gpu
+INFO         |     enable ETC2 emulation: true
+INFO         |     enable Ycbcr emulation: false
+INFO         |     guestVulkanOnly: false
+INFO         |     useDedicatedAllocations: false
+INFO         |     guestVulkanMaxApiVersion: 1.3.0
+INFO         |     enableProtectedMemoryEmulation: false
+INFO         | Graphics Adapter Vendor Google (Google Inc. (Google))
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver-5.0.0))
+INFO         | Graphics API Version OpenGL ES 3.0 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc))
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_draw_buffers_indexed GL_EXT_clip_cull_distance 
+INFO         | Graphics Device Extensions N/A
+INFO         | Disabling sparse binding feature support
+INFO         | Sending adb public key [QAAAAPOfRirF7gHVvRzHFrMZqNM3p0xxbcbB6T3xwB+Yj4sVVQxEBVKinw3ml1bRvw5DH6r8nu0qRY1Rja4h9RWfvQjzQLe9Iza9USVx7Wv7Y9/KemQXf9VdT4eIm9XS0jMUU1SMmy+MooA5Pp3d9VM9JGYKIqsfkjE9990qOjsgAdcEJtM2Eqss6v/SDaPTgLQfnpb8qTIKFsnjZkCXt4ngiI/bloCqEqt1H1peH3dYylmjq1X+weXtG4AXzgCMHNnikZigGUG2AgnIEw5fqFX/ip91p7BRc3GqHYkwL6KrOKcnWc/KF4UzMXON0T+vNfMEWCL4RXyQ5YjiwAqand7cCUlE9iuvlQB/WtlxFHHzWWgtXI1pHq7ljBMNpCxc/MygKpmgVDskKrZPo+1KvPCqPUE3Lz+9AKQrg15k/rh9xSpQyAL31Zi+yWD4PanondrI8CkIuZInWsyVCozXjki/Ue0AsLwbQxcHCfCGZ6KktvLhZMGRIb07fJEq5QJ+ikfmQfQA30QM/V+66b3OZ61rqlCENkca2Ct9E65sAzWh0MZ/H2lwWRtXIFPLgIBFnYfNRtSbzMBi6gMTvLiRv6A7gSeUctfD72Hgz/NL4kMAHXEE6AflJVJKxWcpmVqmhRZ74xlaxGVwDr4B0XBcwz89sNNNrTFxBOQ1cHIGsQdIkZ/q9CvKhgEAAQA= alessio@unknown]
+INFO         | Userspace boot properties:
+INFO         |   androidboot.boot_devices=a003600.virtio_mmio
+INFO         |   androidboot.dalvik.vm.heapsize=576m
+INFO         |   androidboot.debug.hwui.renderer=skiagl
+INFO         |   androidboot.debug.sf.nobootanimation=1
+INFO         |   androidboot.hardware=ranchu
+INFO         |   androidboot.hardware.gltransport=pipe
+INFO         |   androidboot.hardware.vulkan=ranchu
+INFO         |   androidboot.logcat=*:V
+INFO         |   androidboot.opengles.version=196609
+INFO         |   androidboot.qemu=1
+INFO         |   androidboot.qemu.adb.pubkey=QAAAAPOfRirF7gHVvRzHFrMZqNM3p0xxbcbB6T3xwB+Yj4sVVQxEBVKinw3ml1bRvw5DH6r8nu0qRY1Rja4h9RWfvQjzQLe9Iza9USVx7Wv7Y9/KemQXf9VdT4eIm9XS0jMUU1SMmy+MooA5Pp3d9VM9JGYKIqsfkjE9990qOjsgAdcEJtM2Eqss6v/SDaPTgLQfnpb8qTIKFsnjZkCXt4ngiI/bloCqEqt1H1peH3dYylmjq1X+weXtG4AXzgCMHNnikZigGUG2AgnIEw5fqFX/ip91p7BRc3GqHYkwL6KrOKcnWc/KF4UzMXON0T+vNfMEWCL4RXyQ5YjiwAqand7cCUlE9iuvlQB/WtlxFHHzWWgtXI1pHq7ljBMNpCxc/MygKpmgVDskKrZPo+1KvPCqPUE3Lz+9AKQrg15k/rh9xSpQyAL31Zi+yWD4PanondrI8CkIuZInWsyVCozXjki/Ue0AsLwbQxcHCfCGZ6KktvLhZMGRIb07fJEq5QJ+ikfmQfQA30QM/V+66b3OZ61rqlCENkca2Ct9E65sAzWh0MZ/H2lwWRtXIFPLgIBFnYfNRtSbzMBi6gMTvLiRv6A7gSeUctfD72Hgz/NL4kMAHXEE6AflJVJKxWcpmVqmhRZ74xlaxGVwDr4B0XBcwz89sNNNrTFxBOQ1cHIGsQdIkZ/q9CvKhgEAAQA= alessio@unknown
+INFO         |   androidboot.qemu.avd_name=Medium_Phone_API_36.0
+INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+INFO         |   androidboot.qemu.camera_protocol_ver=1
+INFO         |   androidboot.qemu.cpuvulkan.version=4206592
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+INFO         |   androidboot.qemu.gltransport.name=pipe
+INFO         |   androidboot.qemu.hwcodec.avcdec=2
+INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         |   androidboot.qemu.skin=1080x2400
+INFO         |   androidboot.qemu.virtiowifi=1
+INFO         |   androidboot.qemu.vsync=60
+INFO         |   androidboot.serialno=EMULATOR36X6X11X0
+INFO         |   androidboot.vbmeta.digest=289c49289317e32c9cb7f71e9b9d9a0df41eab6029253ebd2a9ce3d820398d52
+INFO         |   androidboot.vbmeta.hash_alg=sha256
+INFO         |   androidboot.vbmeta.size=6720
+INFO         |   androidboot.veritymode=enforcing
+INFO         | Monitoring duration of emulator setup.
+WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
+INFO         | Using security allow list from: /Users/alessio/Library/Android/sdk/emulator/lib/emulator_access.json
+INFO         | The active JSON Web Key Sets can be found here: /Users/alessio/Library/Caches/TemporaryItems/avd/running/60295/jwks/5187fda0-590b-49a6-8b31-720c974525ae/active.jwk
+INFO         | Scanning /Users/alessio/Library/Caches/TemporaryItems/avd/running/60295/jwks/5187fda0-590b-49a6-8b31-720c974525ae for jwk keys.
+INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
+INFO         | Advertising in: /Users/alessio/Library/Caches/TemporaryItems/avd/running/pid_60295.ini
+INFO         | Successfully initialized netsim WiFi
+INFO         | Activated packet streamer for uwb emulation
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+INFO         | setDisplayActiveConfig: id:0, 1080x2400
+WARNING      | getEnvironmentConfig: No environment config is provided
+INFO         | getEnvironmentConfig: Using default virtual scene mode for the environment.
+INFO         | getEnvironmentConfig: Using default configuration for mode mesh3d for the environment.
+INFO         | Initializing a scene with mode: mesh3d, argument: Toren1BD.obj
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+INFO         | Boot completed in 18811 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+[60295:3603947:20261215,222733.289937:INFO crashpad_client_mac.cc:313] restarting handler
+INFO         | Wait for emulator (pid 60295) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+USER_INFO    | Snapshots have been disabled by the user, save request is ignored.
+INFO         | Saving snapshot 'default_boot' using 0 ms
+INFO         | removeScene: scene=0x7c69295680
+INFO         | removeAll
+WARNING      | Netsim Wifi localhost:60234 is gone due to CANCELLED

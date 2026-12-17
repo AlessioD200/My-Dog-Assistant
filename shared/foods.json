@@ -1,0 +1,5574 @@
+[
+  {
+    "id": "chocolate",
+    "names": [
+      "chocolade",
+      "chocolate",
+      "cacao",
+      "cacaopoeder",
+      "bonbon",
+      "praline",
+      "chocola",
+      "chocomel",
+      "chocomelk",
+      "hagelslag",
+      "chocoladehagelslag",
+      "melkchocolade",
+      "milk chocolate",
+      "dark chocolate",
+      "white chocolate",
+      "witte chocolade",
+      "pure chocolade",
+      "bakchocolade",
+      "cacaonibs",
+      "brownie",
+      "brownies",
+      "m&m",
+      "m&m's",
+      "snickers",
+      "twix",
+      "kitkat",
+      "milka",
+      "tony's chocolonely",
+      "kinderchocolade"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 2,
+    "quality": 0,
+    "summary": "Chocolade is giftig voor honden.",
+    "reasons": [
+      "Bevat theobromine en cafeïne, die honden heel traag afbreken.",
+      "Kan braken, een snelle hartslag, trillen en stuipen veroorzaken.",
+      "Pure chocolade en cacaopoeder zijn het gevaarlijkst.",
+      "Ook melkchocolade, hagelslag en brownies bevatten cacao; witte chocolade bevat minder theobromine, maar is nog steeds vet en zoet."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond chocolade at."
+  },
+  {
+    "id": "grapes",
+    "names": [
+      "druif",
+      "druiven",
+      "grape",
+      "grapes",
+      "rozijn",
+      "rozijnen",
+      "raisin",
+      "raisins",
+      "krent",
+      "krenten",
+      "sultana",
+      "sultanas",
+      "currants",
+      "currant",
+      "rozijnenbrood",
+      "krentenbrood",
+      "krentenbol",
+      "rozijnenbol",
+      "raisin bread",
+      "druivensap",
+      "grape juice",
+      "wijndruiven",
+      "oliebol",
+      "oliebollen",
+      "kerststol",
+      "paasbrood",
+      "fruitcake",
+      "vruchtencake",
+      "plumcake",
+      "notenbrood"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 2,
+    "quality": 0,
+    "summary": "Druiven, rozijnen en krenten kunnen nierfalen veroorzaken.",
+    "reasons": [
+      "Zelfs kleine hoeveelheden kunnen acuut nierfalen geven.",
+      "De reactie verschilt sterk per hond en is niet te voorspellen."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts bij inname."
+  },
+  {
+    "id": "onion",
+    "names": [
+      "ui",
+      "uien",
+      "onion",
+      "onions",
+      "sjalot",
+      "sjalotten",
+      "lente-ui",
+      "bieslook",
+      "chives",
+      "prei",
+      "leek",
+      "uienpoeder",
+      "uiringen",
+      "uiring",
+      "lenteui",
+      "lenteuitjes",
+      "lenteuitje",
+      "zilveruitjes",
+      "zilveruitje",
+      "bosui",
+      "bosuien",
+      "spring onion",
+      "scallion",
+      "scallions",
+      "shallot",
+      "shallots",
+      "red onion",
+      "onion ring",
+      "uienringen",
+      "uiensoep"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Ui, prei en bieslook beschadigen de rode bloedcellen.",
+    "reasons": [
+      "Bevatten zwavelverbindingen die bloedarmoede veroorzaken.",
+      "Ook gekookt, gedroogd of als poeder (bijvoorbeeld in saus of soep) gevaarlijk."
+    ],
+    "portion": "Nooit geven, ook niet in sauzen of bouillon. Bel je dierenarts als je hond ui, prei of bieslook at."
+  },
+  {
+    "id": "garlic",
+    "names": [
+      "look",
+      "knoflook",
+      "garlic",
+      "knoflookpoeder",
+      "garlic powder",
+      "knoflooktenen",
+      "knoflookteen",
+      "knoflookboter",
+      "knoflookbrood",
+      "garlic bread",
+      "wilde knoflook",
+      "daslook",
+      "zwarte knoflook",
+      "black garlic",
+      "garlic salt",
+      "knoflookzout",
+      "boursin"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Knoflook is nog sterker giftig dan ui.",
+    "reasons": [
+      "Beschadigt de rode bloedcellen.",
+      "Klachten verschijnen soms pas na enkele dagen."
+    ],
+    "portion": "Nooit geven. Bel je dierenarts als je hond knoflook at."
+  },
+  {
+    "id": "xylitol",
+    "names": [
+      "xylitol",
+      "e967",
+      "berkensuiker",
+      "birch sugar",
+      "suikervrije kauwgom",
+      "kauwgom",
+      "chewing gum",
+      "suikervrij snoep",
+      "suikervrije snoepjes",
+      "suikervrije pindakaas",
+      "sugar free gum"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 1,
+    "quality": 0,
+    "summary": "Xylitol (berkensuiker) is levensgevaarlijk voor honden.",
+    "reasons": [
+      "Veroorzaakt binnen 10 tot 60 minuten een zware daling van de bloedsuiker.",
+      "Kan leverfalen geven.",
+      "Zit in suikervrije kauwgom, snoep, sommige pindakaas en tandpasta."
+    ],
+    "portion": "Nooit geven. Dit is een noodgeval: bel direct je dierenarts."
+  },
+  {
+    "id": "macadamia",
+    "names": ["macadamia", "macadamianoot", "macadamianoten", "macadamia nut"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Macadamianoten zijn giftig voor honden.",
+    "reasons": ["Veroorzaken zwakte in de achterpoten, braken, koorts en trillen."],
+    "portion": "Nooit geven. Bel je dierenarts als je hond macadamia at."
+  },
+  {
+    "id": "alcohol",
+    "names": [
+      "alcohol",
+      "bier",
+      "beer",
+      "wijn",
+      "wine",
+      "sterke drank",
+      "likeur",
+      "rum",
+      "wodka",
+      "vodka",
+      "whisky",
+      "whiskey",
+      "jenever",
+      "gin",
+      "champagne",
+      "prosecco",
+      "cava",
+      "glühwein",
+      "advocaat",
+      "sangria",
+      "cider",
+      "pils",
+      "tripel",
+      "biertje",
+      "wijntje",
+      "limoncello"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 1,
+    "quality": 0,
+    "summary": "Alcohol is giftig voor honden.",
+    "reasons": ["Kleine hoeveelheden geven al ademhalingsproblemen en een lage bloedsuiker."],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond alcohol dronk."
+  },
+  {
+    "id": "hops",
+    "names": ["hop", "hops", "hopbellen"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 3,
+    "quality": 0,
+    "summary": "Hop (van bier brouwen) kan een gevaarlijke koorts geven.",
+    "reasons": ["Kan maligne hyperthermie veroorzaken."],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond hop at."
+  },
+  {
+    "id": "caffeine",
+    "names": [
+      "koffie",
+      "coffee",
+      "cafeïne",
+      "cafeine",
+      "caffeine",
+      "thee",
+      "tea",
+      "energiedrank",
+      "energy drink",
+      "cola",
+      "koffiebonen",
+      "ijskoffie",
+      "iced coffee",
+      "redbull",
+      "red bull",
+      "monster energy",
+      "espresso",
+      "cappuccino",
+      "latte macchiato",
+      "guarana",
+      "matcha",
+      "pepsi",
+      "cola zero",
+      "mokka",
+      "earl grey",
+      "pre workout",
+      "yerba mate"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Cafeïne is giftig voor honden.",
+    "reasons": ["Veroorzaakt onrust, een snelle hartslag en trillen."],
+    "portion": "Nooit geven. Bel je dierenarts als je hond koffie, thee, cola of energiedrank kreeg."
+  },
+  {
+    "id": "yeast_dough",
+    "names": [
+      "rauw deeg",
+      "gistdeeg",
+      "raw dough",
+      "yeast dough",
+      "yeast",
+      "droge gist",
+      "verse gist",
+      "bakkersgist",
+      "gistkorrels",
+      "gistblokje",
+      "instantgist",
+      "pizzadeeg",
+      "pizza deeg",
+      "broodjesdeeg",
+      "rijzend deeg",
+      "bread dough",
+      "rising dough",
+      "pizza dough",
+      "deeg met gist"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Rauw gistdeeg rijst verder in de maag.",
+    "reasons": ["Kan de maag laten opzwellen of draaien.", "Bij het gisten ontstaat alcohol."],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond rauw deeg at."
+  },
+  {
+    "id": "cooked_bones",
+    "names": [
+      "gekookt bot",
+      "gekookte botten",
+      "kippenbot",
+      "kippenbotten",
+      "cooked bone",
+      "cooked bones",
+      "chicken bones",
+      "gekookte bot",
+      "kippenbotjes",
+      "gekookte kippenbotten"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 10,
+    "quality": 0,
+    "summary": "Gekookte botten splinteren.",
+    "reasons": ["Scherpe splinters kunnen de slokdarm of darmen beschadigen of verstoppen."],
+    "portion": "Nooit geven. Kies voor speciale kauwproducten. Bel je dierenarts als je hond een gekookt bot at."
+  },
+  {
+    "id": "nutmeg",
+    "names": ["nootmuskaat", "nutmeg", "muskaat", "muskaatnoot", "muskaatnoten", "foelie"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 8,
+    "quality": 0,
+    "summary": "Nootmuskaat bevat myristicine.",
+    "reasons": ["Kan desoriëntatie, een snelle hartslag en stuipen veroorzaken."],
+    "portion": "Nooit geven. Bel je dierenarts als je hond nootmuskaat at."
+  },
+  {
+    "id": "wild_mushrooms",
+    "names": ["paddenstoel", "paddenstoelen", "wilde paddenstoelen", "wild mushrooms", "toadstool"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Wilde paddenstoelen kunnen dodelijk zijn.",
+    "reasons": ["Sommige soorten beschadigen lever en nieren."],
+    "portion": "Nooit laten eten. Neem een foto en bel je dierenarts."
+  },
+  {
+    "id": "fruit_pits",
+    "names": [
+      "kersenpit",
+      "kersenpitten",
+      "perzikpit",
+      "pruimenpit",
+      "abrikozenpit",
+      "fruit pits",
+      "pit",
+      "pitten",
+      "nectarinepit",
+      "mangopit",
+      "dadelpit",
+      "olijfpit",
+      "vruchtenpit",
+      "vruchtenpitten",
+      "steenvruchtpit"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 10,
+    "quality": 0,
+    "summary": "Pitten van steenfruit zijn gevaarlijk.",
+    "reasons": ["Bevatten cyanogene stoffen.", "Kunnen een darmverstopping veroorzaken."],
+    "portion": "Niet geven. Het vruchtvlees zonder pit kan wel. Bel je dierenarts als je hond pitten doorslikte."
+  },
+  {
+    "id": "corn_cob",
+    "names": ["maïskolf", "maiskolf", "corn cob"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 15,
+    "quality": 0,
+    "summary": "Een maïskolf kan de darmen verstoppen.",
+    "reasons": ["Wordt niet verteerd en blijft vaak in de darmen steken."],
+    "portion": "Niet geven. Losse maïskorrels kunnen wel. Bel je dierenarts als je hond een kolf at."
+  },
+  {
+    "id": "avocado",
+    "names": ["avocado"],
+    "category": "other",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 30,
+    "summary": "Avocado is niet ideaal voor honden.",
+    "reasons": [
+      "Bevat persine; honden zijn er minder gevoelig voor dan andere dieren.",
+      "Erg vet; de pit kan verstikking of verstopping geven.",
+      "Guacamole bevat vaak ui en knoflook."
+    ],
+    "portion": "Liever niet geven. Nooit de pit of schil."
+  },
+  {
+    "id": "walnut",
+    "names": ["walnoot", "walnoten", "walnut", "walnuts", "pecannoot", "pecan"],
+    "category": "other",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 20,
+    "summary": "Walnoten en pecannoten kunnen beschimmeld zijn.",
+    "reasons": [
+      "Schimmels op deze noten kunnen trillen en stuipen veroorzaken.",
+      "Veel vet, wat de alvleesklier belast."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "salt",
+    "names": [
+      "zout",
+      "salt",
+      "chips",
+      "zoutjes",
+      "pretzel",
+      "zoute snacks",
+      "zeezout",
+      "keukenzout",
+      "himalayazout",
+      "tafelzout",
+      "kroepoek",
+      "prawn crackers",
+      "nachos",
+      "tortilla chips",
+      "tortillachips",
+      "zoute stengels",
+      "saltines"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 10,
+    "summary": "Veel zout is schadelijk.",
+    "reasons": ["Te veel zout kan zoutvergiftiging geven: braken, diarree en dorst."],
+    "portion": "Vermijden. Zorg altijd voor vers water."
+  },
+  {
+    "id": "sugar",
+    "names": [
+      "suiker",
+      "sugar",
+      "snoep",
+      "candy",
+      "koek",
+      "koekjes",
+      "cookie",
+      "cookies",
+      "taart",
+      "cake",
+      "glucosestroop",
+      "rietsuiker",
+      "poedersuiker",
+      "kristalsuiker",
+      "basterdsuiker",
+      "bruine suiker",
+      "brown sugar"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 5,
+    "summary": "Suiker heeft geen voedingswaarde voor honden.",
+    "reasons": [
+      "Geeft overgewicht en tandproblemen.",
+      "Controleer altijd op xylitol en chocolade."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "ham",
+    "names": [
+      "ham",
+      "gekookte ham",
+      "achterham",
+      "hesp",
+      "jambon",
+      "prosciutto",
+      "parmaham",
+      "serranoham",
+      "rauwe ham",
+      "ham slices"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 35,
+    "summary": "Bewerkt vlees is erg zout en vet.",
+    "reasons": [
+      "Veel zout en vet kunnen de alvleesklier belasten.",
+      "Kruiden bevatten soms ui of knoflook."
+    ],
+    "portion": "Alleen een heel klein stukje, af en toe."
+  },
+  {
+    "id": "cheese",
+    "names": [
+      "kaas",
+      "cheese",
+      "gouda",
+      "edammer",
+      "leerdammer",
+      "cheddar",
+      "emmentaler",
+      "kaasje",
+      "kaasblokjes",
+      "kaasschaafsel"
+    ],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 45,
+    "summary": "Kaas mag in kleine hoeveelheden.",
+    "reasons": [
+      "Veel honden verdragen lactose slecht.",
+      "Vet en zout; vermijd kaas met kruiden, ui of knoflook.",
+      "Nooit schimmelkaas zoals blauwe kaas of roquefort."
+    ],
+    "portion": "Kleine blokjes als beloning."
+  },
+  {
+    "id": "milk",
+    "names": [
+      "melk",
+      "milk",
+      "koemelk",
+      "volle melk",
+      "halfvolle melk",
+      "magere melk",
+      "melkpoeder"
+    ],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 25,
+    "summary": "Melk geeft vaak darmklachten.",
+    "reasons": [
+      "Volwassen honden verteren lactose slecht.",
+      "Geeft vaak diarree, winderigheid of buikpijn.",
+      "Een paar slokjes zonder suiker of smaakstoffen is meestal niet erg."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "yogurt",
+    "names": [
+      "yoghurt",
+      "yogurt",
+      "griekse yoghurt",
+      "kwark",
+      "skyr",
+      "kefir",
+      "karnemelk",
+      "buttermilk",
+      "plain yoghurt",
+      "naturel yoghurt",
+      "vruchtenyoghurt",
+      "fruityoghurt",
+      "drinkyoghurt",
+      "yoghurtdrink"
+    ],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 55,
+    "summary": "Natuurlijke yoghurt mag in kleine hoeveelheden.",
+    "reasons": ["Bevat minder lactose dan melk.", "Alleen ongezoet en zonder xylitol."],
+    "portion": "Een eetlepel als extraatje."
+  },
+  {
+    "id": "peanut_butter",
+    "names": ["pindakaas", "peanut butter", "pinda", "pindas", "pinda's", "peanut", "peanuts"],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 50,
+    "summary": "Pindakaas mag, als er geen xylitol in zit.",
+    "reasons": [
+      "Controleer het etiket op xylitol (E967).",
+      "Veel vet en calorieën; kies ongezouten."
+    ],
+    "portion": "Een theelepel als beloning."
+  },
+  {
+    "id": "tuna",
+    "names": ["tonijn", "tuna"],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 60,
+    "summary": "Tonijn mag af en toe.",
+    "reasons": ["Kan veel kwik bevatten.", "Kies tonijn op water, niet op olie of met zout."],
+    "portion": "Af en toe een kleine hoeveelheid."
+  },
+  {
+    "id": "pork",
+    "names": [
+      "varkensvlees",
+      "pork",
+      "gehakt",
+      "minced meat",
+      "varkenshaas",
+      "varkensfilet",
+      "varkensgehakt"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 60,
+    "summary": "Goed gaar, mager varkensvlees mag.",
+    "reasons": ["Rauw varkensvlees kan parasieten bevatten.", "Vet vlees belast de alvleesklier."],
+    "portion": "Kleine hoeveelheid, goed gaar en zonder kruiden."
+  },
+  {
+    "id": "tomato",
+    "names": [
+      "tomaat",
+      "tomaten",
+      "tomato",
+      "tomatoes",
+      "kerstomaat",
+      "kerstomaten",
+      "trostomaat",
+      "trostomaten",
+      "cherry tomatoes",
+      "cherry tomato"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 40,
+    "summary": "Rijpe tomaat mag, de plant en groene tomaten niet.",
+    "reasons": ["Groene delen bevatten solanine."],
+    "portion": "Een paar stukjes rijpe tomaat."
+  },
+  {
+    "id": "citrus",
+    "names": [
+      "sinaasappel",
+      "orange",
+      "mandarijn",
+      "mandarin",
+      "clementine",
+      "tangerine",
+      "satsuma"
+    ],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 35,
+    "summary": "Sinaasappel en mandarijn mogen in kleine hoeveelheden.",
+    "reasons": [
+      "Zuur en suiker kunnen de maag van streek maken.",
+      "Schil en pitten niet geven.",
+      "Citroen, limoen en grapefruit zijn minder geschikt."
+    ],
+    "portion": "Een of twee partjes."
+  },
+  {
+    "id": "raw_potato",
+    "names": [
+      "rauwe aardappel",
+      "raw potato",
+      "aardappelschil",
+      "groene aardappel",
+      "groene aardappelen",
+      "green potato",
+      "aardappelloof",
+      "aardappelplant"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 20,
+    "summary": "Rauwe aardappel bevat solanine.",
+    "reasons": ["Groene of rauwe aardappel kan maag- en darmklachten geven."],
+    "portion": "Alleen gekookt geven."
+  },
+  {
+    "id": "rhubarb",
+    "names": ["rabarber", "rhubarb"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "Rabarber bevat oxalaten.",
+    "reasons": ["Vooral de bladeren zijn giftig.", "Kan de nieren belasten."],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "star_fruit",
+    "names": ["stervrucht", "carambola", "star fruit"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 20,
+    "summary": "Stervrucht bevat oxalaten.",
+    "reasons": ["Kan de nieren belasten."],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "spinach",
+    "names": ["spinazie", "spinach"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 50,
+    "summary": "Spinazie mag in kleine hoeveelheden.",
+    "reasons": ["Bevat oxalaten; in grote hoeveelheden belastend voor de nieren."],
+    "portion": "Een klein beetje, gekookt."
+  },
+  {
+    "id": "bread",
+    "names": [
+      "brood",
+      "bread",
+      "toast",
+      "boterham",
+      "volkoren",
+      "volkorenbrood",
+      "witbrood",
+      "stokbrood",
+      "baguette",
+      "broodje",
+      "broodjes",
+      "pistolet",
+      "tosti",
+      "tostie",
+      "wrap",
+      "wraps",
+      "tortilla",
+      "naan",
+      "pita",
+      "pitabrood",
+      "bagel",
+      "focaccia",
+      "croutons"
+    ],
+    "category": "grain",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 20,
+    "summary": "Gewoon brood is niet giftig, maar heeft weinig nut.",
+    "reasons": ["Veel lege calorieën.", "Nooit brood met rozijnen, noten, ui of knoflook."],
+    "portion": "Af en toe een klein stukje."
+  },
+  {
+    "id": "popcorn",
+    "names": ["popcorn"],
+    "category": "grain",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 20,
+    "summary": "Naturel popcorn mag, met boter of zout niet.",
+    "reasons": ["Niet-gepofte korrels kunnen tussen de tanden blijven steken."],
+    "portion": "Een paar korrels naturel popcorn."
+  },
+  {
+    "id": "broccoli",
+    "names": ["broccoli"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 80,
+    "quality": 65,
+    "summary": "Broccoli mag in kleine hoeveelheden.",
+    "reasons": ["Te veel kan de maag irriteren."],
+    "portion": "Kleine roosjes, maximaal 10% van de dagelijkse voeding."
+  },
+  {
+    "id": "shrimp",
+    "names": ["garnaal", "garnalen", "shrimp", "scampi"],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 60,
+    "summary": "Gekookte, gepelde garnalen mogen.",
+    "reasons": ["Rauwe garnalen kunnen bacteriën bevatten.", "Schaal en kop niet geven."],
+    "portion": "Een paar gekookte, gepelde garnalen."
+  },
+  {
+    "id": "chicken",
+    "names": [
+      "kip",
+      "kippenvlees",
+      "chicken",
+      "kipfilet",
+      "chicken breast",
+      "gekookte kip",
+      "kippendij",
+      "kippendijen",
+      "kippenborst",
+      "kippenlapjes"
+    ],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 95,
+    "quality": 90,
+    "summary": "Gekookte kip is een uitstekende eiwitbron.",
+    "reasons": [
+      "Licht verteerbaar en ideaal bij een gevoelige maag.",
+      "Zonder vel, botten en kruiden."
+    ],
+    "portion": "Gekookt en onbewerkt, als deel van de maaltijd."
+  },
+  {
+    "id": "turkey",
+    "names": ["kalkoen", "turkey"],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 92,
+    "quality": 88,
+    "summary": "Gekookte kalkoen is een goede eiwitbron.",
+    "reasons": ["Mager vlees.", "Zonder vel, botten of kruiden."],
+    "portion": "Gekookt en onbewerkt."
+  },
+  {
+    "id": "beef",
+    "names": [
+      "rund",
+      "rundvlees",
+      "beef",
+      "biefstuk",
+      "steak",
+      "rundergehakt",
+      "runderlappen",
+      "runderstoofvlees"
+    ],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 92,
+    "quality": 88,
+    "summary": "Mager, gekookt rundvlees is prima.",
+    "reasons": ["Rijk aan eiwit, ijzer en zink."],
+    "portion": "Gekookt, mager en zonder kruiden."
+  },
+  {
+    "id": "lamb",
+    "names": ["lam", "lamsvlees", "lamb"],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 85,
+    "summary": "Gekookt lamsvlees mag.",
+    "reasons": ["Goede eiwitbron, maar vetter dan kip."],
+    "portion": "Gekookt, zonder vet en kruiden."
+  },
+  {
+    "id": "duck",
+    "names": ["eend", "duck"],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 82,
+    "summary": "Gekookte eend mag in kleine porties.",
+    "reasons": ["Goede eiwitbron, vrij vet."],
+    "portion": "Kleine porties, zonder vel."
+  },
+  {
+    "id": "salmon",
+    "names": ["zalm", "zalmfilet", "salmon", "salmon fillet", "forel", "trout"],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 90,
+    "summary": "Gekookte vis is gezond voor honden.",
+    "reasons": [
+      "Rijk aan omega-3 voor huid en vacht.",
+      "Altijd gaar en zonder graten; rauwe zalm kan parasieten bevatten."
+    ],
+    "portion": "Gekookt, zonder graten, een paar keer per week."
+  },
+  {
+    "id": "egg",
+    "names": [
+      "ei",
+      "eieren",
+      "egg",
+      "eggs",
+      "gekookt ei",
+      "gebakken ei",
+      "roerei",
+      "omelet",
+      "eigeel",
+      "egg yolk",
+      "boiled egg",
+      "fried egg",
+      "scrambled eggs",
+      "hardgekookt ei",
+      "spiegelei"
+    ],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 92,
+    "quality": 85,
+    "summary": "Gekookt ei is een gezonde snack.",
+    "reasons": ["Rijk aan eiwit en vitaminen.", "Liever niet rauw."],
+    "portion": "Een half tot heel ei, afhankelijk van de grootte van je hond."
+  },
+  {
+    "id": "rice",
+    "names": ["rijst", "rice", "witte rijst", "zilvervliesrijst"],
+    "category": "grain",
+    "verdict": "safe",
+    "safety": 95,
+    "quality": 60,
+    "summary": "Gekookte rijst is licht verteerbaar.",
+    "reasons": ["Handig bij een gevoelige maag, samen met kip."],
+    "portion": "Gekookt en zonder zout."
+  },
+  {
+    "id": "pasta",
+    "names": [
+      "pasta",
+      "macaroni",
+      "spaghetti",
+      "noedels",
+      "noodles",
+      "penne",
+      "tagliatelle",
+      "fusilli",
+      "farfalle",
+      "vermicelli",
+      "gekookte pasta"
+    ],
+    "category": "grain",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 40,
+    "summary": "Gekookte pasta zonder saus mag.",
+    "reasons": ["Weinig voedingswaarde; sauzen bevatten vaak ui en knoflook."],
+    "portion": "Een klein beetje, zonder saus."
+  },
+  {
+    "id": "oatmeal",
+    "names": ["havermout", "oats", "oatmeal", "haver"],
+    "category": "grain",
+    "verdict": "safe",
+    "safety": 92,
+    "quality": 65,
+    "summary": "Gekookte havermout is goed voor de vertering.",
+    "reasons": ["Rijk aan vezels.", "Zonder suiker of melk."],
+    "portion": "Een paar eetlepels, gekookt in water."
+  },
+  {
+    "id": "carrot",
+    "names": ["wortel", "wortelen", "wortels", "carrot", "carrots", "peen"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 98,
+    "quality": 80,
+    "summary": "Wortel is een gezonde, caloriearme snack.",
+    "reasons": ["Goed voor de tanden.", "Rijk aan bètacaroteen en vezels."],
+    "portion": "Rauw of gekookt, in stukjes."
+  },
+  {
+    "id": "cucumber",
+    "names": ["komkommer", "cucumber"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 98,
+    "quality": 70,
+    "summary": "Komkommer is fris en caloriearm.",
+    "reasons": ["Vooral water, ideaal bij overgewicht."],
+    "portion": "Een paar schijfjes."
+  },
+  {
+    "id": "green_beans",
+    "names": [
+      "boontjes",
+      "sperziebonen",
+      "prinsessenbonen",
+      "green beans",
+      "sperzieboontjes",
+      "sperzieboontje",
+      "sperzieboon",
+      "snijbonen",
+      "haricots verts",
+      "green bean"
+    ],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 95,
+    "quality": 75,
+    "summary": "Groene boontjes zijn gezond.",
+    "reasons": ["Vezelrijk en caloriearm.", "Zonder zout of kruiden."],
+    "portion": "Gekookt of rauw, in stukjes."
+  },
+  {
+    "id": "peas",
+    "names": [
+      "erwt",
+      "erwten",
+      "erwtjes",
+      "peas",
+      "doperwt",
+      "doperwten",
+      "peultje",
+      "peultjes",
+      "sugar snap",
+      "sugar snaps",
+      "snow peas"
+    ],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 92,
+    "quality": 70,
+    "summary": "Erwten mogen.",
+    "reasons": ["Bevatten vitaminen en vezels.", "Niet uit blik met zout."],
+    "portion": "Een handjevol."
+  },
+  {
+    "id": "pumpkin",
+    "names": ["pompoen", "pumpkin", "butternut"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 96,
+    "quality": 80,
+    "summary": "Pompoen helpt de vertering.",
+    "reasons": ["Helpt bij zowel diarree als verstopping.", "Gekookt en zonder kruiden."],
+    "portion": "Een tot vier eetlepels gekookte pompoen."
+  },
+  {
+    "id": "sweet_potato",
+    "names": ["zoete aardappel", "sweet potato", "bataat"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 95,
+    "quality": 78,
+    "summary": "Gekookte zoete aardappel is gezond.",
+    "reasons": ["Rijk aan vezels en vitamine A."],
+    "portion": "Gekookt, in stukjes."
+  },
+  {
+    "id": "potato",
+    "names": ["aardappel", "aardappelen", "potato", "potatoes", "gekookte aardappel"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 55,
+    "summary": "Gekookte aardappel mag.",
+    "reasons": ["Alleen gekookt, zonder zout of boter.", "Rauwe of groene aardappel niet."],
+    "portion": "Een klein beetje, gekookt."
+  },
+  {
+    "id": "zucchini",
+    "names": ["courgette", "zucchini"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 96,
+    "quality": 70,
+    "summary": "Courgette is een caloriearme groente.",
+    "reasons": ["Vezels en water."],
+    "portion": "Rauw of gekookt, in stukjes."
+  },
+  {
+    "id": "celery",
+    "names": ["selder", "selderij", "bleekselder", "celery"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 92,
+    "quality": 65,
+    "summary": "Bleekselder mag.",
+    "reasons": ["Fris en caloriearm.", "Snij het in kleine stukjes, de draden kunnen hinderen."],
+    "portion": "Kleine stukjes."
+  },
+  {
+    "id": "corn",
+    "names": [
+      "maïs",
+      "mais",
+      "corn",
+      "maiskorrels",
+      "maïskorrels",
+      "suikermais",
+      "sweetcorn",
+      "sweet corn"
+    ],
+    "category": "grain",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 40,
+    "summary": "Losse maïskorrels mogen.",
+    "reasons": ["Nooit de kolf geven."],
+    "portion": "Een klein beetje."
+  },
+  {
+    "id": "apple",
+    "names": ["appel", "appels", "apple", "apples"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 70,
+    "summary": "Appel mag, zonder klokhuis en pitjes.",
+    "reasons": ["Vezels en vitamine C.", "Pitjes bevatten kleine hoeveelheden cyanide."],
+    "portion": "Een paar schijfjes, zonder klokhuis."
+  },
+  {
+    "id": "pear",
+    "names": ["peer", "peren", "pear"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 65,
+    "summary": "Peer mag, zonder klokhuis.",
+    "reasons": ["Pitjes niet geven."],
+    "portion": "Een paar stukjes."
+  },
+  {
+    "id": "banana",
+    "names": ["banaan", "bananen", "banana"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 60,
+    "summary": "Banaan mag met mate.",
+    "reasons": ["Rijk aan kalium, maar ook aan suiker."],
+    "portion": "Een paar schijfjes."
+  },
+  {
+    "id": "blueberries",
+    "names": ["bosbes", "bosbessen", "blauwe bes", "blueberry", "blueberries"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 97,
+    "quality": 80,
+    "summary": "Bosbessen zijn een gezonde snack.",
+    "reasons": ["Rijk aan antioxidanten."],
+    "portion": "Een handjevol."
+  },
+  {
+    "id": "strawberries",
+    "names": ["aardbei", "aardbeien", "strawberry", "strawberries"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 92,
+    "quality": 70,
+    "summary": "Aardbeien mogen met mate.",
+    "reasons": ["Vitamine C en vezels, maar ook suiker."],
+    "portion": "Een of twee aardbeien."
+  },
+  {
+    "id": "watermelon",
+    "names": [
+      "watermeloen",
+      "watermelon",
+      "meloen",
+      "melon",
+      "galiameloen",
+      "honingmeloen",
+      "cantaloupe",
+      "galia",
+      "honeydew",
+      "suikermeloen"
+    ],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 65,
+    "summary": "Meloen zonder pitten en schil mag.",
+    "reasons": ["Veel water, verfrissend op warme dagen."],
+    "portion": "Een paar blokjes, zonder pitten en schil."
+  },
+  {
+    "id": "mango",
+    "names": ["mango"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 60,
+    "summary": "Mango zonder pit mag.",
+    "reasons": ["De pit kan verstikking veroorzaken."],
+    "portion": "Een paar blokjes."
+  },
+  {
+    "id": "pineapple",
+    "names": ["ananas", "pineapple"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 60,
+    "summary": "Verse ananas mag met mate.",
+    "reasons": ["Veel suiker; geen schil of harde kern."],
+    "portion": "Een paar stukjes vers fruit."
+  },
+  {
+    "id": "dog_food",
+    "names": [
+      "hondenvoer",
+      "hondenbrokken",
+      "brokken",
+      "kibble",
+      "dog food",
+      "natvoer",
+      "droogvoer",
+      "blikvoer",
+      "puppyvoer",
+      "seniorvoer",
+      "wet dog food",
+      "dry dog food",
+      "hondenbrokjes",
+      "hondenblik",
+      "dry food",
+      "wet food"
+    ],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 98,
+    "quality": 75,
+    "summary": "Volledig hondenvoer is gemaakt voor honden.",
+    "reasons": ["Controleer of het een volledig voer is dat bij de leeftijd van je hond past."],
+    "portion": "Volg de hoeveelheid op de verpakking voor het gewicht van je hond."
+  },
+  {
+    "id": "water",
+    "names": [
+      "water",
+      "drinkwater",
+      "kraanwater",
+      "tapwater",
+      "bronwater",
+      "mineraalwater",
+      "bruiswater",
+      "spuitwater",
+      "sparkling water",
+      "tap water"
+    ],
+    "category": "other",
+    "verdict": "safe",
+    "safety": 100,
+    "quality": 100,
+    "summary": "Vers water moet altijd beschikbaar zijn.",
+    "reasons": ["Een hond heeft ongeveer 50 ml water per kilo lichaamsgewicht per dag nodig."],
+    "portion": "Altijd vers en onbeperkt."
+  },
+  {
+    "id": "bacon",
+    "names": [
+      "bacon",
+      "spek",
+      "speklapjes",
+      "spekjes",
+      "ontbijtspek",
+      "baconreepjes",
+      "gebakken spek",
+      "pancetta",
+      "katenspek"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 15,
+    "summary": "Spek is veel te vet en te zout voor honden.",
+    "reasons": [
+      "Veel vet kan een alvleesklierontsteking (pancreatitis) uitlokken.",
+      "Het hoge zoutgehalte is slecht voor hart en nieren.",
+      "Gerookt of gekruid spek bevat soms ui of knoflook."
+    ],
+    "portion": "Liever niet geven. Hooguit een heel klein stukje, af en toe. Bij braken of buikpijn: bel je dierenarts."
+  },
+  {
+    "id": "sausage",
+    "names": [
+      "worst",
+      "worsten",
+      "worstje",
+      "worstjes",
+      "sausage",
+      "sausages",
+      "braadworst",
+      "rookworst",
+      "knakworst",
+      "frankfurter",
+      "hotdog",
+      "hot dog",
+      "boterhamworst",
+      "bockworst",
+      "saucijs",
+      "saucijzen",
+      "saucijzenbroodje",
+      "worstenbroodje",
+      "cervelaat",
+      "metworst",
+      "chipolata",
+      "merguez"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 20,
+    "summary": "Worst is vet, zout en vaak gekruid.",
+    "reasons": [
+      "Veel vet en zout belasten de alvleesklier en de nieren.",
+      "Bevat vaak ui- of knoflookpoeder, die giftig zijn voor honden.",
+      "Rookworst en knakworst zijn extra zout."
+    ],
+    "portion": "Liever niet geven. Hooguit een klein stukje, af en toe, en alleen als je zeker weet dat er geen ui of knoflook in zit."
+  },
+  {
+    "id": "cold_cuts",
+    "names": [
+      "vleeswaren",
+      "salami",
+      "charcuterie",
+      "vleeswaar",
+      "rosbief",
+      "chorizo",
+      "droge worst",
+      "kabanos",
+      "vleesbeleg",
+      "lunchvlees"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 25,
+    "summary": "Vleeswaren zijn zout, vet en vaak gekruid.",
+    "reasons": [
+      "Veel zout kan op termijn hart en nieren belasten.",
+      "Kruiden bevatten soms ui of knoflook.",
+      "Het vet kan darmklachten en pancreatitis geven."
+    ],
+    "portion": "Liever niet geven. Hooguit een klein stukje, af en toe."
+  },
+  {
+    "id": "smoked_meat",
+    "names": [
+      "gerookt vlees",
+      "rookvlees",
+      "gerookte kip",
+      "gerookte kalkoen",
+      "gerookte ham",
+      "smoked meat",
+      "pastrami",
+      "gerookte worst"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 25,
+    "summary": "Gerookt vlees is erg zout en bevat veel toevoegingen.",
+    "reasons": [
+      "Door het pekelen en roken zit er veel zout in.",
+      "Het vet en de kruiden kunnen de maag van streek maken.",
+      "Ongerookt, gaar vlees is een veel betere keuze."
+    ],
+    "portion": "Liever niet geven. Kies gewoon gaar vlees zonder zout of kruiden."
+  },
+  {
+    "id": "raw_meat",
+    "names": [
+      "rauw vlees",
+      "rauwe vlees",
+      "raw meat",
+      "rauw rundvlees",
+      "rauwe biefstuk",
+      "rauw gehakt",
+      "rauwe gehakt",
+      "rauw lamsvlees",
+      "rauw kalfsvlees",
+      "rauw rund",
+      "rauw paardenvlees"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 65,
+    "summary": "Rauw vlees kan, maar niet zonder risico.",
+    "reasons": [
+      "Kan salmonella, listeria of parasieten bevatten, ook gevaarlijk voor mensen in huis.",
+      "Een voedingsevenwicht is moeilijk te halen met alleen rauw vlees.",
+      "Kies vers, goed gekoeld vlees dat bedoeld is voor consumptie."
+    ],
+    "portion": "Alleen vers en uit een betrouwbare bron, met strikte keukenhygiëne. Wil je rauw voeren, bespreek het dan eerst met je dierenarts."
+  },
+  {
+    "id": "raw_pork",
+    "names": [
+      "rauw varkensvlees",
+      "rauwe varkensvlees",
+      "raw pork",
+      "rauw spek",
+      "rauwe worst",
+      "rauw varkensgehakt"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 40,
+    "summary": "Rauw varkensvlees is geen goed idee.",
+    "reasons": [
+      "Kan parasieten zoals Trichinella en gevaarlijke virussen bevatten.",
+      "Ook bacteriën als salmonella zijn een risico.",
+      "Goed gaar, mager varkensvlees is veel veiliger."
+    ],
+    "portion": "Liever niet geven. Bel je dierenarts als je hond een grote hoeveelheid rauw varkensvlees at."
+  },
+  {
+    "id": "raw_chicken",
+    "names": [
+      "rauwe kip",
+      "rauw kippenvlees",
+      "rauwe kipfilet",
+      "raw chicken",
+      "kip rauw",
+      "rauwe kalkoen",
+      "raw turkey",
+      "rauwe kippenlever"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 60,
+    "summary": "Rauwe kip kan salmonella en campylobacter bevatten.",
+    "reasons": [
+      "Bacteriën zijn een risico voor je hond en voor mensen in huis.",
+      "Gekookte kip is veel veiliger en even voedzaam.",
+      "Rauwe kip met botten vraagt extra voorzichtigheid."
+    ],
+    "portion": "Geef liever gekookte kip. Voer je toch rauw, werk dan heel hygiënisch en bespreek het met je dierenarts."
+  },
+  {
+    "id": "barf",
+    "names": [
+      "barf",
+      "rauwvoer",
+      "rauwvoeding",
+      "rauwe voeding",
+      "raw feeding",
+      "rauw voeren",
+      "rauwe brokken",
+      "verse rauwe voeding"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 70,
+    "summary": "Rauwe voeding (BARF) kan, maar vraagt kennis en hygiëne.",
+    "reasons": [
+      "Risico op salmonella en andere bacteriën voor hond en gezin.",
+      "Zonder goed recept ontstaan makkelijk tekorten of overschotten aan calcium en vitaminen.",
+      "Botten in het rantsoen kunnen tanden breken of vastzitten."
+    ],
+    "portion": "Kies een compleet en uitgebalanceerd rauwvoer of laat een recept opstellen met je dierenarts. Werk heel hygiënisch."
+  },
+  {
+    "id": "meatballs",
+    "names": [
+      "gehaktbal",
+      "gehaktballen",
+      "gehaktballetjes",
+      "meatball",
+      "meatballs",
+      "slavink",
+      "slavinken",
+      "hamburger",
+      "hamburgers",
+      "cheeseburger",
+      "burger",
+      "burgers"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 25,
+    "summary": "Gehaktballen en hamburgers bevatten vaak ui en veel zout.",
+    "reasons": [
+      "Ui en knoflook in het gehakt zijn giftig voor honden.",
+      "Veel zout en vet.",
+      "Zelfgemaakt gehakt zonder kruiden is een stuk veiliger."
+    ],
+    "portion": "Liever niet geven. Een klein stukje gaar gehakt zonder kruiden, ui en saus kan wel."
+  },
+  {
+    "id": "fried_snacks",
+    "names": [
+      "gefrituurde snacks",
+      "frikandel",
+      "frikandellen",
+      "kroket",
+      "kroketten",
+      "bitterbal",
+      "bitterballen",
+      "kaassoufflé",
+      "loempia",
+      "loempia's",
+      "nuggets",
+      "kipnuggets",
+      "chicken nuggets",
+      "snacks uit de frituur",
+      "mexicano"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "Gefrituurde snacks zijn vet, zout en vaak gekruid.",
+    "reasons": [
+      "Veel vet kan een alvleesklierontsteking geven.",
+      "Bevatten vaak ui, knoflook en veel zout.",
+      "Het gefrituurde laagje geeft maag-darmklachten."
+    ],
+    "portion": "Liever niet geven. Een klein stukje is meestal niet erg, maar geef het niet als snack."
+  },
+  {
+    "id": "filet_americain",
+    "names": ["filet americain", "americain", "tartaar", "tartare", "steak tartare", "tartaarsaus"],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 30,
+    "summary": "Filet americain en tartaar zijn rauw en bevatten vaak ui.",
+    "reasons": [
+      "Bevat meestal ui, kappertjes en kruiden.",
+      "Rauw vlees kan bacteriën bevatten.",
+      "Veel zout en mayonaise."
+    ],
+    "portion": "Liever niet geven. Kies gewoon vers of gaar vlees zonder toevoegingen."
+  },
+  {
+    "id": "chicken_skin",
+    "names": [
+      "kippenvel",
+      "kippenhuid",
+      "chicken skin",
+      "gebakken kippenvel",
+      "afgekookt kippenvel",
+      "kalkoenvel"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 20,
+    "summary": "Kippenvel is erg vet.",
+    "reasons": [
+      "Veel vet kan een alvleesklierontsteking geven.",
+      "Het vel is vaak gekruid of gezouten.",
+      "Het geeft veel calorieën en weinig voedingswaarde."
+    ],
+    "portion": "Liever niet geven. Haal het vel van gekookte kip voor je het deelt."
+  },
+  {
+    "id": "fat_trimmings",
+    "names": [
+      "vet van vlees",
+      "vetrand",
+      "vetrandjes",
+      "vleesvet",
+      "vetresten",
+      "vetafval",
+      "fat trimmings",
+      "gebraden vet"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "Vet van vlees kan een alvleesklierontsteking veroorzaken.",
+    "reasons": [
+      "Heel vet eten is een bekende oorzaak van pancreatitis.",
+      "Geeft braken, buikpijn en diarree.",
+      "Vetrandjes blijven soms in de keel of darmen steken."
+    ],
+    "portion": "Liever niet geven. Bel je dierenarts bij hevig braken, buikpijn of slapte na veel vet."
+  },
+  {
+    "id": "frying_fat",
+    "names": [
+      "braadvet",
+      "frituurvet",
+      "frituurolie",
+      "bakvet",
+      "reuzel",
+      "lard",
+      "vet uit de pan",
+      "braadvet uit de pan",
+      "frituurresten"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 5,
+    "summary": "Braadvet en frituurvet zijn erg vet en kunnen pancreatitis geven.",
+    "reasons": [
+      "Een grote hoeveelheid vet tegelijk kan de alvleesklier ontsteken.",
+      "Gebruikt frituurvet bevat verbrandingsproducten.",
+      "Er zit vaak zout en kruiden in."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als je hond veel vet at en braakt of slap is."
+  },
+  {
+    "id": "liver",
+    "names": [
+      "lever",
+      "runderlever",
+      "kiplever",
+      "varkenslever",
+      "lamslever",
+      "kalfslever",
+      "liver",
+      "chicken liver",
+      "beef liver",
+      "levertjes",
+      "kippenlevertjes"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 80,
+    "summary": "Lever is erg voedzaam, maar bevat veel vitamine A.",
+    "reasons": [
+      "Rijk aan ijzer, vitamine A en B-vitamines.",
+      "Te veel lever kan op termijn vitamine-A-vergiftiging geven.",
+      "Geef het gekookt of vers en nooit gekruid."
+    ],
+    "portion": "Een klein stukje, niet dagelijks."
+  },
+  {
+    "id": "liver_sausage",
+    "names": ["leverworst", "leverpastei", "liverwurst", "smeerworst", "smeerleverworst"],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 30,
+    "summary": "Leverworst en leverpastei zijn zout en gekruid.",
+    "reasons": [
+      "Bevat vaak ui, kruiden en veel zout.",
+      "Heel veel vitamine A per hapje.",
+      "Vet en bewerkt."
+    ],
+    "portion": "Liever niet geven. Hooguit een klein likje, af en toe."
+  },
+  {
+    "id": "heart",
+    "names": [
+      "hartvlees",
+      "runderhart",
+      "varkenshart",
+      "kippenhart",
+      "lamshart",
+      "beef heart",
+      "chicken hearts",
+      "chicken heart",
+      "kalfshart"
+    ],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 85,
+    "summary": "Hart is mager, voedzaam spiervlees.",
+    "reasons": [
+      "Rijk aan eiwit, taurine en ijzer.",
+      "Mager en goed verteerbaar.",
+      "Geef het gekookt of vers, zonder kruiden."
+    ],
+    "portion": "In stukjes, als aanvulling op het gewone voer."
+  },
+  {
+    "id": "tripe",
+    "names": [
+      "pens",
+      "runderpens",
+      "schapenpens",
+      "groene pens",
+      "blauwe pens",
+      "tripe",
+      "green tripe",
+      "vormaag"
+    ],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 82,
+    "quality": 80,
+    "summary": "Pens is voedzaam en veel honden vinden het heerlijk.",
+    "reasons": [
+      "Rijk aan eiwit en voedzaam voor de darmflora.",
+      "Geef vers en goed gekoeld of gedroogd, zonder zout en kruiden.",
+      "Het ruikt sterk."
+    ],
+    "portion": "Kleine hoeveelheid, als aanvulling op het voer."
+  },
+  {
+    "id": "kidney_meat",
+    "names": [
+      "niertje",
+      "niertjes",
+      "runderniertjes",
+      "runderniertje",
+      "lamsniertjes",
+      "kalfsniertjes",
+      "varkensnier",
+      "varkensnieren",
+      "beef kidney",
+      "lamb kidney",
+      "pork kidney",
+      "nieren van rund",
+      "nieren van varken"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 75,
+    "summary": "Nieren zijn voedzaam, maar geef ze met mate.",
+    "reasons": [
+      "Rijk aan eiwit en vitaminen.",
+      "Orgaanvlees kan stoffen ophopen en geeft een sterke geur.",
+      "Goed gekookt of vers en nooit gekruid."
+    ],
+    "portion": "Een klein stukje, af en toe."
+  },
+  {
+    "id": "organ_meat",
+    "names": ["orgaanvlees", "organ meat", "slachtafval", "ingewanden", "innards", "offal"],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 80,
+    "summary": "Orgaanvlees is voedzaam, maar niet in grote hoeveelheden.",
+    "reasons": [
+      "Rijk aan vitaminen en mineralen.",
+      "Te veel lever kan een teveel aan vitamine A geven.",
+      "Te veel orgaanvlees geeft losse ontlasting."
+    ],
+    "portion": "Hooguit een klein deel van het rantsoen."
+  },
+  {
+    "id": "gizzards",
+    "names": ["kippenmaag", "kippenmaagjes", "maagjes", "gizzard", "gizzards", "kalkoenmaag"],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 78,
+    "summary": "Kippenmaagjes zijn mager en voedzaam.",
+    "reasons": [
+      "Rijk aan eiwit en zink.",
+      "Mager en stevig om op te kauwen.",
+      "Goed gaar of vers, zonder kruiden."
+    ],
+    "portion": "Een paar stukjes, als aanvulling op het voer."
+  },
+  {
+    "id": "lung",
+    "names": ["runderlong", "rundlong", "runderlongen", "lamslong", "beef lung", "gedroogde long"],
+    "category": "protein",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 65,
+    "summary": "Gedroogde long is een magere, hypoallergene snack.",
+    "reasons": [
+      "Veel eiwit en weinig vet.",
+      "Vaak gedroogd zonder toevoegingen.",
+      "Let op de ingrediëntenlijst."
+    ],
+    "portion": "Een paar stukjes als beloning."
+  },
+  {
+    "id": "raw_bones",
+    "names": [
+      "rauwe botten",
+      "rauw bot",
+      "rauwe beenderen",
+      "raw bones",
+      "raw bone",
+      "vleesbot",
+      "vleesbotten",
+      "vleesbotjes",
+      "meaty bones",
+      "bot",
+      "botten",
+      "beenderen",
+      "kippenpoten",
+      "kippenpoot",
+      "chicken feet",
+      "kippennekken",
+      "kippennek",
+      "chicken necks",
+      "kippenhals",
+      "kippenhalzen",
+      "kippenvleugels",
+      "kippenvleugel",
+      "chicken wings",
+      "eendenhals",
+      "mergbot",
+      "mergpijp",
+      "mergpijpen",
+      "runderstaart"
+    ],
+    "category": "bone",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 55,
+    "summary": "Rauwe botten kunnen, maar zijn niet zonder risico.",
+    "reasons": [
+      "Rauwe, vleesrijke botten zijn zachter dan gekookte, maar kunnen toch tanden breken of vastzitten.",
+      "Bacteriën zoals salmonella zijn een risico voor hond en mens.",
+      "Nooit gekookte of gebakken botten geven; die splinteren."
+    ],
+    "portion": "Alleen rauw, onder toezicht en groot genoeg om niet door te slikken. Haal het bot weg als het klein wordt. Bij twijfel liever een veilig kauwproduct."
+  },
+  {
+    "id": "cooked_ribs",
+    "names": [
+      "spareribs",
+      "spare ribs",
+      "ribbetje",
+      "ribbetjes",
+      "gekookte kippenvleugels",
+      "gekookte kippenvleugel",
+      "gebakken kippenvleugels",
+      "bbq ribs",
+      "barbecue botten",
+      "karbonadebotje",
+      "karbonadebot",
+      "kotelet bot",
+      "kalkoenbot",
+      "kalkoenbotten",
+      "varkensbot",
+      "varkensbotten",
+      "gekookte kippenbotjes",
+      "gekookt been",
+      "gekookte beenderen",
+      "gebraden botten",
+      "kerstkalkoen botten"
+    ],
+    "category": "bone",
+    "verdict": "dangerous",
+    "safety": 8,
+    "quality": 0,
+    "summary": "Gekookte of gegrilde botten splinteren en zijn gevaarlijk.",
+    "reasons": [
+      "Scherpe splinters kunnen mond, keel, maag en darmen beschadigen.",
+      "Kunnen een darmverstopping of een gaatje in de darm veroorzaken.",
+      "Ribbetjes en kippenvleugels van de bbq zijn vaak ook nog gekruid."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond een gekookt of gegrild bot at."
+  },
+  {
+    "id": "rawhide",
+    "names": [
+      "runderhuid",
+      "runderhuiden",
+      "rawhide",
+      "buffelhuid",
+      "kauwhuid",
+      "runderkauwstaaf",
+      "gedroogde huid",
+      "rawhide kauwstaaf"
+    ],
+    "category": "treat",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 20,
+    "summary": "Runderhuid kan verstikken of een verstopping geven.",
+    "reasons": [
+      "Weekt op en kan in grote stukken vastzitten in keel of darmen.",
+      "Soms behandeld met chemicaliën of zout.",
+      "Gulzige kauwers slikken grote stukken door."
+    ],
+    "portion": "Liever niet geven. Kies je toch een kauwstaaf, geef die dan onder toezicht en haal hem weg als hij klein wordt."
+  },
+  {
+    "id": "pig_ear",
+    "names": [
+      "varkensoor",
+      "varkensoren",
+      "varkensoortjes",
+      "pig ear",
+      "pig ears",
+      "runderoor",
+      "runderoren",
+      "kalfsoor"
+    ],
+    "category": "treat",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 30,
+    "summary": "Varkensoren zijn vet en geven soms klachten.",
+    "reasons": [
+      "Erg vet; kan buikpijn, diarree of pancreatitis veroorzaken.",
+      "Grote stukken kunnen vastzitten.",
+      "Kunnen salmonella bevatten."
+    ],
+    "portion": "Liever niet geven. Hooguit af en toe, onder toezicht, en tel het mee als vettige snack."
+  },
+  {
+    "id": "antler",
+    "names": ["hertengewei", "gewei", "geweien", "antler", "antlers", "reegewei", "hertengeweien"],
+    "category": "treat",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 30,
+    "summary": "Gewei is hard en kan tanden doen breken.",
+    "reasons": [
+      "Kan tandbreuken en kapotte tanden geven.",
+      "Splinters en kleine stukjes kunnen vastzitten.",
+      "Dun, gespleten gewei is zachter dan hele stukken."
+    ],
+    "portion": "Liever niet geven. Kies je toch gewei, laat het dan onder toezicht kauwen en gooi het weg als het klein of scherp wordt."
+  },
+  {
+    "id": "hooves",
+    "names": [
+      "koeienhoef",
+      "koeienhoeven",
+      "runderhoef",
+      "runderhoeven",
+      "paardenhoef",
+      "cow hoof",
+      "hooves"
+    ],
+    "category": "treat",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 10,
+    "summary": "Hoeven zijn erg hard en kunnen tanden breken.",
+    "reasons": [
+      "Breken en splinteren, met kans op gebroken tanden.",
+      "Kleine stukken kunnen darmklachten geven.",
+      "Weinig voedingswaarde."
+    ],
+    "portion": "Liever niet geven. Kies een zachter kauwproduct."
+  },
+  {
+    "id": "chews",
+    "names": [
+      "kauwbot",
+      "kauwbotten",
+      "kauwsnack",
+      "kauwsnacks",
+      "kauwstaaf",
+      "kauwstaven",
+      "kauwartikel",
+      "kauwartikelen",
+      "dentastix",
+      "dental stick",
+      "dental sticks",
+      "dental chew",
+      "gedroogde pees",
+      "runderpees",
+      "runderpezen",
+      "pezen",
+      "konijnenoor",
+      "konijnenoren",
+      "beef tendon",
+      "bullepees",
+      "stierenpees",
+      "bull pizzle",
+      "droge kauwsnack"
+    ],
+    "category": "treat",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 35,
+    "summary": "Kauwsnacks mogen, mits ze bij je hond passen.",
+    "reasons": [
+      "Kauwen geeft rust en kan helpen tegen tandsteen.",
+      "Te grote of te harde stukken geven verstikking of tandbreuk.",
+      "Kauwsnacks hebben veel calorieën."
+    ],
+    "portion": "Kies de juiste maat, geef ze onder toezicht en tel ze mee in het dagrantsoen. Gooi kleine restjes weg."
+  },
+  {
+    "id": "fish_bones",
+    "names": ["visgraten", "visgraat", "fish bones"],
+    "category": "bone",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 10,
+    "summary": "Visgraten kunnen in keel of darmen blijven steken.",
+    "reasons": [
+      "Fijne graten prikken door slijmvlies heen.",
+      "Vooral graten van gebakken of gestoomde vis zijn broos.",
+      "Gezwollen buik of braken kan op een probleem wijzen."
+    ],
+    "portion": "Haal alle graten weg. Gaat je hond kokhalzen of braken na het eten van graten, bel dan je dierenarts."
+  },
+  {
+    "id": "raw_egg",
+    "names": [
+      "rauw ei",
+      "rauwe eieren",
+      "rauwe ei",
+      "raw egg",
+      "raw eggs",
+      "rauw eiwit",
+      "rauw eigeel"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 60,
+    "summary": "Rauw ei kan salmonella bevatten.",
+    "reasons": [
+      "Rauw eiwit remt de opname van biotine.",
+      "Salmonella is een risico voor hond en mens.",
+      "Gekookt ei is gewoon veiliger."
+    ],
+    "portion": "Geef liever gekookt ei. Rauwe eieren hoogstens af en toe en alleen heel vers."
+  },
+  {
+    "id": "eggshell",
+    "names": [
+      "eierschaal",
+      "eierschalen",
+      "egg shell",
+      "eggshell",
+      "eggshells",
+      "eierschaaltjes",
+      "eierschaalpoeder"
+    ],
+    "category": "protein",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 40,
+    "summary": "Eierschaal bevat calcium, maar is niet nodig bij compleet voer.",
+    "reasons": [
+      "Gemalen, gekookte eierschaal kan calcium leveren.",
+      "Scherpe stukken kunnen de mond of keel prikken.",
+      "Te veel calcium is slecht, vooral bij pups."
+    ],
+    "portion": "Alleen fijngemalen en in kleine hoeveelheid. Overleg met je dierenarts voor je het toevoegt."
+  },
+  {
+    "id": "raw_fish",
+    "names": [
+      "rauwe vis",
+      "rauwe zalm",
+      "raw salmon",
+      "raw fish",
+      "rauwe forel",
+      "rauwe zalmfilet",
+      "rauwe makreel",
+      "rauwe haring"
+    ],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 65,
+    "summary": "Rauwe vis kan parasieten en bacteriën bevatten.",
+    "reasons": [
+      "Rauwe vis kan parasieten (zoals lintwormen en vlekwormen) en bacteriën bevatten.",
+      "Rauwe zalm uit Noord-Amerika kan een besmetting geven die levensbedreigend is.",
+      "Veel rauwe vis kan een tekort aan vitamine B1 geven."
+    ],
+    "portion": "Geef vis altijd goed gaar en zonder graten. Eet je hond rauwe zalm uit Noord-Amerika en wordt hij ziek, bel dan meteen je dierenarts."
+  },
+  {
+    "id": "fish",
+    "names": [
+      "vis",
+      "fish",
+      "gekookte vis",
+      "visfilet",
+      "visfilets",
+      "fish fillet",
+      "gestoomde vis"
+    ],
+    "category": "fish",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 80,
+    "summary": "Goed gaar vis is een gezonde snack.",
+    "reasons": [
+      "Rijk aan eiwit en omega-3.",
+      "Altijd gaar, zonder graten, zout en kruiden.",
+      "Rauw of gerookt kan beter niet."
+    ],
+    "portion": "Gekookt of gestoomd, in kleine stukken en zonder graten."
+  },
+  {
+    "id": "white_fish",
+    "names": [
+      "witvis",
+      "kabeljauw",
+      "cod",
+      "white fish",
+      "schelvis",
+      "koolvis",
+      "pangasius",
+      "tilapia",
+      "wijting",
+      "heek",
+      "hake",
+      "schol",
+      "pladijs",
+      "zeetong",
+      "haddock",
+      "pollock",
+      "zeewolf",
+      "witte vis"
+    ],
+    "category": "fish",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 80,
+    "summary": "Magere witvis is licht verteerbaar.",
+    "reasons": [
+      "Weinig vet en veel eiwit.",
+      "Altijd gaar en zonder graten.",
+      "Zonder paneerlaagje, boter of zout."
+    ],
+    "portion": "Gekookt of gestoomd, in kleine stukken en zonder graten."
+  },
+  {
+    "id": "mackerel",
+    "names": ["makreel", "mackerel", "makreelfilet"],
+    "category": "fish",
+    "verdict": "safe",
+    "safety": 80,
+    "quality": 80,
+    "summary": "Gekookte makreel is gezond, maar vet.",
+    "reasons": [
+      "Rijk aan omega-3.",
+      "Vet; te veel kan buikklachten geven.",
+      "Altijd zonder graten."
+    ],
+    "portion": "Gekookt, zonder graten, in een klein stukje en niet vaak."
+  },
+  {
+    "id": "sardines",
+    "names": ["sardine", "sardines", "sardientjes", "sardien"],
+    "category": "fish",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 85,
+    "summary": "Sardines zijn een gezonde vissnack.",
+    "reasons": [
+      "Veel omega-3 en calcium.",
+      "Kies sardines in water of olijfolie, zonder zout of saus.",
+      "Geen sardines in tomatensaus of pekel."
+    ],
+    "portion": "Een of twee sardientjes, af en toe."
+  },
+  {
+    "id": "anchovies",
+    "names": ["ansjovis", "ansjovisfilet", "anchovy", "anchovies"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 40,
+    "summary": "Ansjovis is heel zout.",
+    "reasons": [
+      "Zeer hoog zoutgehalte door het inleggen.",
+      "In kleine hoeveelheid wel rijk aan omega-3.",
+      "Geen ansjovis met olie en kruiden."
+    ],
+    "portion": "Liever niet geven. Eventueel een enkele gespoelde ansjovis, af en toe."
+  },
+  {
+    "id": "herring",
+    "names": [
+      "haring",
+      "harings",
+      "herring",
+      "hollandse nieuwe",
+      "maatjes",
+      "maatjesharing",
+      "zure haring",
+      "rolmop",
+      "rolmops",
+      "matjes"
+    ],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 65,
+    "summary": "Haring is voedzaam, maar ingelegde haring is te zout.",
+    "reasons": [
+      "Veel omega-3.",
+      "Ingelegde haring is zout en komt vaak met ui.",
+      "Rauwe haring kan parasieten bevatten als hij niet diepgevroren is."
+    ],
+    "portion": "Alleen gaar of diepgevroren en ontdooide verse haring, zonder ui, en zonder graten."
+  },
+  {
+    "id": "eel",
+    "names": ["paling", "palingen", "eel", "eels", "palingfilet"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 50,
+    "summary": "Paling is erg vet.",
+    "reasons": [
+      "Zeer vet; geeft makkelijk buikklachten en pancreatitis.",
+      "Rauw bloed van paling is giftig; paling moet goed gaar zijn.",
+      "Gerookte paling is bovendien zout."
+    ],
+    "portion": "Liever niet geven. Hooguit een heel klein stukje goed gare paling."
+  },
+  {
+    "id": "smoked_fish",
+    "names": [
+      "gerookte vis",
+      "gerookte zalm",
+      "gerookte makreel",
+      "gerookte paling",
+      "gerookte forel",
+      "gerookte haring",
+      "gerookte kabeljauw",
+      "smoked salmon",
+      "smoked fish",
+      "smoked mackerel"
+    ],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 40,
+    "summary": "Gerookte vis is erg zout.",
+    "reasons": [
+      "Veel zout door het pekelen en roken.",
+      "Kan bacteriën zoals listeria bevatten.",
+      "Vaak met kruiden of dille."
+    ],
+    "portion": "Liever niet geven. Kies gewoon gaar, ongezouten vis."
+  },
+  {
+    "id": "fish_sticks",
+    "names": [
+      "visstick",
+      "vissticks",
+      "fish stick",
+      "fish sticks",
+      "fish fingers",
+      "kibbeling",
+      "lekkerbek",
+      "gefrituurde vis",
+      "gebakken vis",
+      "fish and chips"
+    ],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 25,
+    "summary": "Gepaneerde en gefrituurde vis is vet en zout.",
+    "reasons": [
+      "Het gefrituurde korstje bevat veel vet en zout.",
+      "Vaak gekruid of met saus.",
+      "Kan graten bevatten."
+    ],
+    "portion": "Liever niet geven. Haal het korstje af en geef alleen het gare vis."
+  },
+  {
+    "id": "seaweed",
+    "names": ["zeewier", "nori", "seaweed", "kelp", "wakame", "zeewiersnack"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 50,
+    "summary": "Gewoon zeewier mag, snacks met zout of kruiden niet.",
+    "reasons": [
+      "Bevat veel jodium; te veel is slecht voor de schildklier.",
+      "Zeewiersnacks zijn vaak zout of gekruid.",
+      "Kan een beetje buikklachten geven."
+    ],
+    "portion": "Alleen een klein stukje, zonder zout of kruiden."
+  },
+  {
+    "id": "mussels",
+    "names": ["mossel", "mosselen", "mussel", "mussels", "mosselschelp"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 55,
+    "summary": "Gekookte mosselen mogen in kleine hoeveelheid.",
+    "reasons": [
+      "Rauwe of niet gare mosselen kunnen bacteriën bevatten.",
+      "Mosselen uit de pan zijn vaak bereid met ui, wijn en selderij.",
+      "Schelpen kunnen scherp zijn."
+    ],
+    "portion": "Alleen gaar, zonder schelp en zonder ui, wijn en kruiden. Klein beetje, af en toe."
+  },
+  {
+    "id": "oysters",
+    "names": ["oester", "oesters", "oyster", "oysters"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 40,
+    "summary": "Oesters worden vaak rauw gegeten en dat is een risico.",
+    "reasons": [
+      "Rauwe oesters kunnen bacteriën (zoals vibrio) bevatten.",
+      "Schelpen zijn scherp.",
+      "Veel zout."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "lobster",
+    "names": ["kreeft", "kreeften", "lobster", "langoustine", "langoest"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 50,
+    "summary": "Gekookte kreeft mag soms, zonder schaal.",
+    "reasons": [
+      "Schaal en pantser kunnen darmklachten of een verstopping geven.",
+      "Vaak bereid met boter, knoflook of kruiden.",
+      "Soms allergie."
+    ],
+    "portion": "Alleen het gare vlees, zonder schaal en zonder boter of knoflook, een klein stukje."
+  },
+  {
+    "id": "crab",
+    "names": ["krab", "krabben", "crab", "krabbenvlees", "crab meat"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 45,
+    "summary": "Gekookte krab mag in kleine hoeveelheid.",
+    "reasons": [
+      "Schaal en scharen kunnen scherp zijn en de darmen verstoppen.",
+      "Krabsalade en dressings bevatten vaak ui en mayonaise.",
+      "Let op zout."
+    ],
+    "portion": "Alleen puur, gaar krabvlees, zonder schaal, een klein stukje."
+  },
+  {
+    "id": "surimi",
+    "names": ["krabsticks", "krabstick", "crab sticks", "surimi", "imitatiekrab"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 20,
+    "summary": "Krabsticks bevatten veel toevoegingen.",
+    "reasons": [
+      "Gemaakt van vismoes met zetmeel, zout en suiker.",
+      "Soms zoetstoffen of smaakversterkers.",
+      "Weinig voedingswaarde."
+    ],
+    "portion": "Liever niet geven. Eventueel een heel klein stukje, af en toe."
+  },
+  {
+    "id": "squid",
+    "names": ["inktvis", "calamari", "calamares", "octopus", "squid", "pijlinktvis", "kalamaris"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 40,
+    "summary": "Inktvis kan, maar gefrituurde ringen zijn niet geschikt.",
+    "reasons": [
+      "Gefrituurde calamari bevat veel vet en zout.",
+      "Rauw of taai gekookt kan het moeilijk verteerbaar zijn.",
+      "Vaak met knoflook."
+    ],
+    "portion": "Alleen gaar en puur, in kleine stukjes, af en toe."
+  },
+  {
+    "id": "shellfish",
+    "names": [
+      "schaaldieren",
+      "schaaldier",
+      "schelpdieren",
+      "schelpdier",
+      "zeevruchten",
+      "shellfish",
+      "seafood",
+      "fruits de mer",
+      "kokkels",
+      "kokkel",
+      "coquilles"
+    ],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 45,
+    "summary": "Schaal- en schelpdieren mogen alleen gaar en zonder schaal.",
+    "reasons": [
+      "Rauwe schaal- en schelpdieren kunnen bacteriën bevatten.",
+      "Schalen zijn scherp en kunnen de darmen verstoppen.",
+      "Sommige honden zijn allergisch."
+    ],
+    "portion": "Alleen gaar, zonder schaal en zonder knoflook of boter, een klein stukje."
+  },
+  {
+    "id": "sushi",
+    "names": ["sushi", "maki", "nigiri", "sashimi", "sushirol", "sushi roll"],
+    "category": "fish",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 25,
+    "summary": "Sushi is niet geschikt voor honden.",
+    "reasons": [
+      "Rauwe vis kan parasieten en bacteriën bevatten.",
+      "Wasabi, sojasaus en zout zijn niet goed.",
+      "Sushi bevat soms avocado, ui of bieslook."
+    ],
+    "portion": "Liever niet geven. Eet je hond veel sushi met ui of bieslook, bel dan je dierenarts."
+  },
+  {
+    "id": "ice_cream",
+    "names": [
+      "ijs",
+      "ijsje",
+      "ijsjes",
+      "ice cream",
+      "roomijs",
+      "waterijs",
+      "softijs",
+      "sorbet",
+      "vanille ijs",
+      "vanilleijs",
+      "milkshake",
+      "milk shake"
+    ],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "IJs is niet goed voor honden.",
+    "reasons": [
+      "Veel suiker en vet, en lactose die honden slecht verteren.",
+      "Kan chocolade, rozijnen of xylitol bevatten.",
+      "Heel koud eten kan maagklachten geven."
+    ],
+    "portion": "Liever niet geven. Een likje vanille-ijs zonder toevoegingen is meestal niet erg, maar geef het niet als snack."
+  },
+  {
+    "id": "whipped_cream",
+    "names": [
+      "slagroom",
+      "slagroomspuit",
+      "spuitslagroom",
+      "whipped cream",
+      "opgeklopte room",
+      "slagroomtaart"
+    ],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 10,
+    "summary": "Slagroom is vet en bevat suiker.",
+    "reasons": [
+      "Veel vet kan een alvleesklierontsteking geven.",
+      "Lactose geeft vaak diarree.",
+      "Spuitbussen kunnen gezoet zijn."
+    ],
+    "portion": "Liever niet geven. Een klein likje af en toe, maar geen gewoonte van maken."
+  },
+  {
+    "id": "cream",
+    "names": ["room", "cream", "kookroom", "creme fraiche", "zure room", "roomsaus", "mascarpone"],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 15,
+    "summary": "Room is vet en geeft vaak darmklachten.",
+    "reasons": [
+      "Veel vet kan een alvleesklierontsteking uitlokken.",
+      "Lactose geeft vaak diarree of buikpijn.",
+      "Roomsauzen bevatten vaak ui of knoflook."
+    ],
+    "portion": "Liever niet geven. Hooguit een klein likje."
+  },
+  {
+    "id": "butter",
+    "names": ["boter", "roomboter", "butter", "margarine", "halvarine", "bakboter", "boterkoek"],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 10,
+    "summary": "Boter is puur vet.",
+    "reasons": [
+      "Veel vet en calorieën zonder voedingsstoffen.",
+      "Kan buikklachten of pancreatitis geven.",
+      "Zeer kleine hoeveelheden zijn niet giftig."
+    ],
+    "portion": "Liever niet geven. Een klein likje is niet erg, maar vermijd het als vaste gewoonte."
+  },
+  {
+    "id": "blue_cheese",
+    "names": [
+      "blauwe kaas",
+      "blauwkaas",
+      "roquefort",
+      "gorgonzola",
+      "stilton",
+      "danish blue",
+      "blue cheese",
+      "schimmelkaas",
+      "blauwaderkaas"
+    ],
+    "category": "dairy",
+    "verdict": "dangerous",
+    "safety": 8,
+    "quality": 0,
+    "summary": "Blauwe kaas bevat schimmelgif en is gevaarlijk.",
+    "reasons": [
+      "De schimmel maakt roquefortine C, dat braken, trillen en stuipen kan veroorzaken.",
+      "Ook veel vet en zout.",
+      "Het gevaar is groter bij kleine honden."
+    ],
+    "portion": "Nooit geven. Bel je dierenarts als je hond blauwe kaas at, zeker als hij trilt of braakt."
+  },
+  {
+    "id": "soft_cheese",
+    "names": ["zachte kaas", "brie", "camembert", "geitenkaas", "chevre", "witte kaas"],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 30,
+    "summary": "Zachte kaas met witte korst is vet en zout.",
+    "reasons": [
+      "Veel vet en zout.",
+      "De korst bevat schimmelcultuur; liever niet geven.",
+      "Geitenkaas met kruiden kan ui of knoflook bevatten."
+    ],
+    "portion": "Liever niet geven. Hooguit een heel klein stukje zonder korst en zonder kruiden."
+  },
+  {
+    "id": "cream_cheese",
+    "names": [
+      "roomkaas",
+      "smeerkaas",
+      "cream cheese",
+      "philadelphia",
+      "filadelfia",
+      "kruidenkaas",
+      "kaasspread"
+    ],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 30,
+    "summary": "Roomkaas is vet en bevat soms ui of knoflook.",
+    "reasons": [
+      "Veel vet en lactose.",
+      "Kruiden-, knoflook- en bieslookkaas zijn giftig voor honden.",
+      "Soms zoetstoffen in light-varianten."
+    ],
+    "portion": "Een heel klein likje van naturel roomkaas, af en toe. Niet de smaken met kruiden."
+  },
+  {
+    "id": "hard_cheese",
+    "names": [
+      "harde kaas",
+      "parmezaan",
+      "parmesan",
+      "parmigiano",
+      "grana padano",
+      "pecorino",
+      "oude kaas",
+      "belegen kaas"
+    ],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 40,
+    "summary": "Harde kaas is zout en vet.",
+    "reasons": [
+      "Veel zout en vet in kleine hoeveelheid.",
+      "Harde kazen bevatten weinig lactose.",
+      "Niet geven met korst met kruiden."
+    ],
+    "portion": "Kleine stukjes als beloning, af en toe."
+  },
+  {
+    "id": "mozzarella",
+    "names": ["mozzarella", "ricotta", "burrata", "cottage cheese", "hüttenkäse", "hüttenkaas"],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 55,
+    "summary": "Milde, verse kaas mag in kleine hoeveelheid.",
+    "reasons": [
+      "Weinig zout en vet vergeleken met andere kazen.",
+      "Lactose kan toch darmklachten geven.",
+      "Kies naturel, zonder kruiden of fruit."
+    ],
+    "portion": "Een paar kleine stukjes, af en toe."
+  },
+  {
+    "id": "salty_cheese",
+    "names": ["feta", "fetakaas", "halloumi", "grillkaas"],
+    "category": "dairy",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 30,
+    "summary": "Feta en halloumi zijn erg zout.",
+    "reasons": [
+      "Hoog zoutgehalte.",
+      "Vaak in olie met kruiden, knoflook of ui.",
+      "Geeft veel dorst."
+    ],
+    "portion": "Liever niet geven. Hooguit een heel klein stukje naturel."
+  },
+  {
+    "id": "plant_milk",
+    "names": [
+      "plantaardige melk",
+      "havermelk",
+      "haverdrink",
+      "oat milk",
+      "oatmilk",
+      "sojamelk",
+      "sojadrank",
+      "soy milk",
+      "amandelmelk",
+      "amandeldrank",
+      "almond milk",
+      "rijstmelk",
+      "rijstdrank",
+      "plantmelk",
+      "lactosevrije melk",
+      "lactose free milk"
+    ],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 15,
+    "summary": "Plantaardige en lactosevrije melk is milder, maar niet nodig.",
+    "reasons": [
+      "Bevat geen lactose, maar vaak suiker.",
+      "Controleer het etiket op xylitol en andere zoetstoffen.",
+      "Geen vervanging voor water."
+    ],
+    "portion": "Een klein beetje, af en toe. Kies ongezoet en zonder toegevoegde smaken."
+  },
+  {
+    "id": "peanut_butter_xylitol",
+    "names": [
+      "pindakaas met xylitol",
+      "pindakaas xylitol",
+      "peanut butter with xylitol",
+      "peanut butter xylitol",
+      "pindakaas met berkensuiker",
+      "pindakaas met suikervervanger"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 1,
+    "quality": 0,
+    "summary": "Pindakaas met xylitol is levensgevaarlijk.",
+    "reasons": [
+      "Xylitol veroorzaakt een gevaarlijk lage bloedsuiker en leverschade.",
+      "Kleine hoeveelheden zijn al gevaarlijk.",
+      "Klachten: braken, zwakte, wankelen, stuipen."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts, ook als je hond zich nog goed voelt."
+  },
+  {
+    "id": "cashew",
+    "names": ["cashew", "cashewnoot", "cashewnoten", "cashews"],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 40,
+    "summary": "Cashewnoten mogen in kleine hoeveelheid.",
+    "reasons": [
+      "Veel vet; te veel kan buikklachten of pancreatitis geven.",
+      "Alleen ongezouten en ongekruid.",
+      "Hele noten kunnen in de keel blijven steken bij kleine honden."
+    ],
+    "portion": "Een of twee ongezouten cashewnoten, af en toe."
+  },
+  {
+    "id": "almond",
+    "names": ["amandel", "amandelen", "almond", "almonds", "amandelpasta", "amandelschaafsel"],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 30,
+    "summary": "Amandelen zijn niet giftig, maar niet geschikt.",
+    "reasons": [
+      "Moeilijk verteerbaar en vet.",
+      "Kunnen verstikken of een darmverstopping geven.",
+      "Gezouten of gekruide amandelen zijn nog slechter."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "hazelnut",
+    "names": ["hazelnoot", "hazelnoten", "hazelnut", "hazelnuts"],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 30,
+    "summary": "Hazelnoten zijn niet giftig, maar bergen risico's.",
+    "reasons": [
+      "Hele noten kunnen verstikken of de darmen verstoppen.",
+      "Veel vet.",
+      "Altijd zonder schaal en ongezouten."
+    ],
+    "portion": "Liever niet geven. Hooguit een heel klein stukje, fijngemalen."
+  },
+  {
+    "id": "pistachio",
+    "names": ["pistache", "pistaches", "pistachio", "pistachios", "pistachenoot", "pistachenoten"],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 25,
+    "summary": "Pistachenoten zijn niet ideaal voor honden.",
+    "reasons": [
+      "De schaal kan verstikken of de darmen verstoppen.",
+      "Vaak gezouten.",
+      "Beschimmelde noten kunnen giftige stoffen bevatten."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "brazil_nut",
+    "names": ["paranoot", "paranoten", "brazil nut", "brazil nuts"],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 25,
+    "summary": "Paranoten zijn erg vet en niet geschikt.",
+    "reasons": ["Zeer veel vet.", "Hoog gehalte aan seleen.", "Grote noten kunnen verstikken."],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "chestnut",
+    "names": [
+      "kastanje",
+      "kastanjes",
+      "chestnut",
+      "chestnuts",
+      "tamme kastanje",
+      "tamme kastanjes",
+      "edelkastanje",
+      "edelkastanjes",
+      "gebrande kastanjes"
+    ],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 30,
+    "summary": "Eetbare kastanjes zijn niet giftig, maar paardenkastanjes wel.",
+    "reasons": [
+      "Verwar eetbare kastanjes niet met paardenkastanjes uit het park; die zijn giftig.",
+      "Schil en stekelige bolsters kunnen verstoppen.",
+      "Eetbare kastanjes alleen gekookt en gepeld."
+    ],
+    "portion": "Liever niet geven. Kastanjes uit het park en bos zijn meestal paardenkastanjes; houd je hond daar vandaan."
+  },
+  {
+    "id": "horse_chestnut",
+    "names": [
+      "paardenkastanje",
+      "paardekastanje",
+      "paardenkastanjes",
+      "paardekastanjes",
+      "horse chestnut",
+      "conker",
+      "conkers"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Paardenkastanjes zijn giftig voor honden.",
+    "reasons": [
+      "Bevatten aesculine, dat braken, diarree en trillen geeft.",
+      "Ze kunnen ook de darmen verstoppen.",
+      "Valt vooral in de herfst in parken en bossen op."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond paardenkastanjes at."
+  },
+  {
+    "id": "acorn",
+    "names": ["eikel", "eikels", "acorn", "acorns", "eikelhulsjes"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 10,
+    "quality": 0,
+    "summary": "Eikels zijn giftig en kunnen de darmen verstoppen.",
+    "reasons": [
+      "Bevatten tannines die maag, darmen en nieren kunnen schaden.",
+      "Harde eikels kunnen een darmverstopping geven.",
+      "Veel honden eten ze in de herfst onderweg."
+    ],
+    "portion": "Nooit geven. Bel je dierenarts als je hond eikels at."
+  },
+  {
+    "id": "trail_mix",
+    "names": [
+      "studentenhaver",
+      "trail mix",
+      "notenmix",
+      "notenmengsel",
+      "mixed nuts",
+      "borrelnoten",
+      "borrelnootjes",
+      "cashewnoten mix"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 8,
+    "quality": 0,
+    "summary": "Studentenhaver en notenmix bevatten vaak giftige ingrediënten.",
+    "reasons": [
+      "Bevat vaak rozijnen, macadamia, chocolade of pecannoten.",
+      "Gezouten en vet.",
+      "Een kleine hoeveelheid kan al problemen geven."
+    ],
+    "portion": "Nooit geven. Bel je dierenarts als je hond studentenhaver of notenmix at."
+  },
+  {
+    "id": "sate_sauce",
+    "names": ["pindasaus", "satesaus", "pindasatesaus", "satay sauce", "satay", "peanut sauce"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "Pindasaus is zout, zoet en gekruid.",
+    "reasons": [
+      "Bevat vaak ui, knoflook, chili en veel zout.",
+      "Soms zoetstoffen.",
+      "Heel vet en calorierijk."
+    ],
+    "portion": "Liever niet geven. Een klein likje is meestal niet erg, maar zeker geen gewoonte."
+  },
+  {
+    "id": "coconut",
+    "names": [
+      "kokos",
+      "kokosnoot",
+      "kokosnoten",
+      "kokosrasp",
+      "kokosvlees",
+      "coconut",
+      "coconut flakes",
+      "kokosvlokken",
+      "kokosmelk",
+      "coconut milk"
+    ],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 40,
+    "summary": "Kokos mag in kleine hoeveelheid.",
+    "reasons": [
+      "Veel vet; te veel kan diarree of buikpijn geven.",
+      "De harde schaal kan verstoppen.",
+      "Kokosmelk uit blik is erg vet."
+    ],
+    "portion": "Een klein stukje vers kokosvlees, af en toe."
+  },
+  {
+    "id": "sunflower_seeds",
+    "names": [
+      "zonnebloempit",
+      "zonnebloempitten",
+      "zonnebloemzaad",
+      "zonnebloemzaden",
+      "sunflower seeds",
+      "sunflower seed"
+    ],
+    "category": "nut",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 55,
+    "summary": "Zonnebloempitten mogen in kleine hoeveelheid.",
+    "reasons": ["Rijk aan vitamine E en vetzuren.", "Zonder schil en ongezouten.", "Veel vet."],
+    "portion": "Een klein handje bij een maaltijd, geschild en ongezouten."
+  },
+  {
+    "id": "pumpkin_seeds",
+    "names": ["pompoenpit", "pompoenpitten", "pompoenzaad", "pumpkin seeds", "pumpkin seed"],
+    "category": "nut",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 65,
+    "summary": "Pompoenpitten zijn een gezonde snack.",
+    "reasons": [
+      "Rijk aan zink en vezels.",
+      "Ongezouten en liefst fijngemalen.",
+      "Hele pitten met schil kunnen moeilijk verteerbaar zijn."
+    ],
+    "portion": "Een paar pitten, ongezouten en liefst fijngemalen."
+  },
+  {
+    "id": "flaxseed",
+    "names": ["lijnzaad", "lijnzaden", "flaxseed", "flax seeds", "linseed", "lijnzaadolie"],
+    "category": "nut",
+    "verdict": "safe",
+    "safety": 82,
+    "quality": 70,
+    "summary": "Gemalen lijnzaad is een gezonde aanvulling.",
+    "reasons": [
+      "Bevat omega-3 en vezels.",
+      "Geef bij voorkeur gemalen; hele zaden worden niet verteerd.",
+      "Niet te veel, het geeft anders losse ontlasting."
+    ],
+    "portion": "Een snufje gemalen lijnzaad bij het voer."
+  },
+  {
+    "id": "chia",
+    "names": ["chiazaad", "chiazaden", "chia seeds", "chia", "chiazaadjes"],
+    "category": "nut",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 70,
+    "summary": "Chiazaad is veilig in kleine hoeveelheid.",
+    "reasons": [
+      "Bevat omega-3, vezels en eiwit.",
+      "Weekt op in water en zwelt flink; liever geweekt geven.",
+      "Te veel kan de buik van streek maken."
+    ],
+    "portion": "Een snufje geweekt chiazaad bij het voer."
+  },
+  {
+    "id": "sesame",
+    "names": [
+      "sesamzaad",
+      "sesam",
+      "sesamzaden",
+      "sesame",
+      "sesame seeds",
+      "tahini",
+      "tahin",
+      "sesamolie"
+    ],
+    "category": "nut",
+    "verdict": "safe",
+    "safety": 82,
+    "quality": 50,
+    "summary": "Sesamzaad is veilig in kleine hoeveelheid.",
+    "reasons": [
+      "Bevat gezonde vetten en mineralen.",
+      "Hele zaden worden slecht verteerd.",
+      "Tahini bevat veel vet."
+    ],
+    "portion": "Een klein snufje, af en toe."
+  },
+  {
+    "id": "hemp_seeds",
+    "names": ["hennepzaad", "hennepzaden", "hemp seeds", "hemp seed", "hennepolie"],
+    "category": "nut",
+    "verdict": "safe",
+    "safety": 80,
+    "quality": 60,
+    "summary": "Gepelde hennepzaden zijn veilig, maar cannabis niet.",
+    "reasons": [
+      "Voedselhennepzaad bevat geen THC.",
+      "Rijk aan omega-3 en eiwit.",
+      "Verwar het niet met cannabis."
+    ],
+    "portion": "Een klein snufje gepelde zaden."
+  },
+  {
+    "id": "cannabis",
+    "names": [
+      "cannabis",
+      "wiet",
+      "marihuana",
+      "marijuana",
+      "hasj",
+      "hasjiesj",
+      "weed",
+      "space cake",
+      "spacecake",
+      "thc"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 1,
+    "quality": 0,
+    "summary": "Cannabis is giftig voor honden.",
+    "reasons": [
+      "THC geeft sufheid, wankelen, urineverlies en trage hartslag.",
+      "Edibles en spacecake bevatten vaak ook chocolade.",
+      "Honden zijn er veel gevoeliger voor dan mensen."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts, ook als je hond nog normaal lijkt."
+  },
+  {
+    "id": "apple_seeds",
+    "names": [
+      "appelpit",
+      "appelpitten",
+      "appelpitjes",
+      "apple seeds",
+      "apple seed",
+      "klokhuis",
+      "klokhuizen",
+      "apple core"
+    ],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 20,
+    "summary": "Appelpitten bevatten sporen van cyanide.",
+    "reasons": [
+      "Een enkel pitje is niet gevaarlijk, maar veel pitten wel.",
+      "Het klokhuis is hard en kan verstoppen.",
+      "Het vruchtvlees zelf is prima."
+    ],
+    "portion": "Haal pitten en klokhuis weg. Bel je dierenarts als je hond veel pitten at."
+  },
+  {
+    "id": "cauliflower",
+    "names": ["bloemkool", "cauliflower", "romanesco"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 60,
+    "summary": "Bloemkool is gezond in kleine hoeveelheid.",
+    "reasons": [
+      "Rijk aan vezels en vitamine C.",
+      "Kan gasvorming en winderigheid geven.",
+      "Gekookt of rauw, zonder saus."
+    ],
+    "portion": "Een paar kleine roosjes, zonder kaas- of roomsaus."
+  },
+  {
+    "id": "brussels_sprouts",
+    "names": [
+      "spruitjes",
+      "spruitje",
+      "spruiten",
+      "brussels sprouts",
+      "brussel sprouts",
+      "spruitkool"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 55,
+    "summary": "Spruitjes mogen, maar geven veel gas.",
+    "reasons": [
+      "Rijk aan vezels en vitaminen.",
+      "Veroorzaken snel winderigheid en buikpijn.",
+      "Alleen gekookt en zonder boter of zout."
+    ],
+    "portion": "Een of twee kleine spruitjes, af en toe."
+  },
+  {
+    "id": "cabbage",
+    "names": [
+      "koolsoorten",
+      "witte kool",
+      "rode kool",
+      "rodekool",
+      "savooiekool",
+      "spitskool",
+      "chinese kool",
+      "pak choi",
+      "paksoi",
+      "boerenkool",
+      "cabbage",
+      "red cabbage",
+      "kale",
+      "groene kool"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 55,
+    "summary": "Koolsoorten mogen in kleine hoeveelheid.",
+    "reasons": [
+      "Rijk aan vezels en vitamine C.",
+      "Geven gasvorming en kunnen de schildklier belasten bij grote hoeveelheden.",
+      "Rode kool uit pot bevat vaak azijn, suiker en kruidnagel."
+    ],
+    "portion": "Een paar stukjes, gekookt en zonder zout of saus."
+  },
+  {
+    "id": "sauerkraut",
+    "names": ["zuurkool", "sauerkraut", "zuurkoolsalade"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 30,
+    "summary": "Zuurkool is zout en zuur.",
+    "reasons": [
+      "Veel zout.",
+      "Kan de maag van streek maken.",
+      "Zuurkool uit blik bevat soms ui of kruiden."
+    ],
+    "portion": "Liever niet geven. Hooguit een heel klein beetje gespoeld."
+  },
+  {
+    "id": "eggplant",
+    "names": ["aubergine", "aubergines", "eggplant", "melanzane"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 45,
+    "summary": "Aubergine mag gekookt, in kleine hoeveelheid.",
+    "reasons": [
+      "Hoort bij de nachtschadefamilie; rauwe groene delen bevatten solanine.",
+      "Alleen gaar en zonder olie, zout of kruiden.",
+      "Moeilijk verteerbaar voor sommige honden."
+    ],
+    "portion": "Een klein stukje, gaar en zonder schil."
+  },
+  {
+    "id": "bell_pepper",
+    "names": [
+      "paprika",
+      "paprika's",
+      "paprikas",
+      "bell pepper",
+      "bell peppers",
+      "rode paprika",
+      "gele paprika",
+      "groene paprika",
+      "paprikapoeder"
+    ],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 70,
+    "summary": "Paprika is een gezonde snack.",
+    "reasons": [
+      "Rijk aan vitamine C en vitamine A.",
+      "Rode en gele paprika zijn zoeter en lekker voor honden.",
+      "Zonder steel en zaadjes."
+    ],
+    "portion": "Een paar stukjes, rauw of gekookt, zonder steel en zaadjes."
+  },
+  {
+    "id": "radish",
+    "names": ["radijs", "radijsjes", "radish", "rettich", "daikon", "rammenas"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 82,
+    "quality": 40,
+    "summary": "Radijs mag in kleine hoeveelheid.",
+    "reasons": [
+      "Kan scherp smaken en de maag irriteren.",
+      "Weinig calorieën.",
+      "Alleen in kleine stukjes."
+    ],
+    "portion": "Een paar kleine stukjes, af en toe."
+  },
+  {
+    "id": "beetroot",
+    "names": ["rode biet", "rode bieten", "bieten", "biet", "beetroot", "gekookte biet", "bietjes"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 55,
+    "summary": "Gekookte rode biet mag in kleine hoeveelheid.",
+    "reasons": [
+      "Bevat suiker en oxalaten.",
+      "Kan de ontlasting en urine roodachtig kleuren.",
+      "Gepekelde biet bevat azijn en soms ui of kruiden."
+    ],
+    "portion": "Een paar stukjes gekookte, naturel biet."
+  },
+  {
+    "id": "asparagus",
+    "names": ["asperge", "asperges", "asparagus", "groene asperges", "witte asperges"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 55,
+    "summary": "Gekookte asperge mag.",
+    "reasons": [
+      "Rauwe asperge is taai en moeilijk te verteren.",
+      "Zonder boter, zout of saus.",
+      "Rijk aan vezels."
+    ],
+    "portion": "Een paar stukjes gekookte punt."
+  },
+  {
+    "id": "artichoke",
+    "names": [
+      "artisjok",
+      "artisjokken",
+      "artichoke",
+      "artichokes",
+      "artisjokhart",
+      "artisjokharten"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 50,
+    "summary": "Artisjok mag gekookt, ingemaakt liever niet.",
+    "reasons": [
+      "Ingemaakte artisjokken bevatten vaak knoflook, olie en zout.",
+      "De bladeren zijn taai en kunnen verstoppen.",
+      "Gekookte harten zijn prima in kleine hoeveelheid."
+    ],
+    "portion": "Een klein stukje gekookt hart, zonder dressing."
+  },
+  {
+    "id": "fennel",
+    "names": ["venkel", "fennel", "venkelzaad"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 55,
+    "summary": "Venkel mag in kleine hoeveelheid.",
+    "reasons": [
+      "Vezelrijk en licht verteerbaar.",
+      "Rauw of gekookt, in stukjes.",
+      "Niet te veel geven."
+    ],
+    "portion": "Een paar kleine stukjes."
+  },
+  {
+    "id": "celeriac",
+    "names": ["knolselderij", "celeriac", "knolselder"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 55,
+    "summary": "Knolselderij is veilig, gekookt of rauw.",
+    "reasons": [
+      "Vezelrijk en caloriearm.",
+      "Zonder zout of kruiden.",
+      "Klein gesneden of geraspt."
+    ],
+    "portion": "Een paar stukjes, bij voorkeur gekookt."
+  },
+  {
+    "id": "parsnip",
+    "names": ["pastinaak", "pastinaken", "parsnip", "parsnips"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 65,
+    "summary": "Pastinaak is een gezonde snack.",
+    "reasons": ["Rijk aan vezels en kalium.", "Gekookt of rauw.", "Zonder boter of honing."],
+    "portion": "Een paar blokjes, gekookt."
+  },
+  {
+    "id": "turnip",
+    "names": ["koolrabi", "koolraap", "knolraap", "turnip", "swede", "rutabaga"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 55,
+    "summary": "Koolrabi en koolraap zijn veilig.",
+    "reasons": ["Vezelrijk.", "Geven soms een beetje gas.", "Gekookt en in stukjes."],
+    "portion": "Een paar blokjes, gekookt."
+  },
+  {
+    "id": "lettuce",
+    "names": [
+      "sla",
+      "kropsla",
+      "ijsbergsla",
+      "romeinse sla",
+      "veldsla",
+      "rucola",
+      "andijvie",
+      "witlof",
+      "lettuce",
+      "romaine",
+      "arugula",
+      "endive",
+      "chicory"
+    ],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 40,
+    "summary": "Sla en bladgroenten zijn veilig.",
+    "reasons": [
+      "Veel water en weinig calorieën.",
+      "Zonder dressing, ui of knoflook.",
+      "Wasbeurt voor het geven."
+    ],
+    "portion": "Een paar blaadjes, zonder dressing."
+  },
+  {
+    "id": "salad",
+    "names": ["salade", "salad", "maaltijdsalade", "groene salade", "fruitsalade"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 40,
+    "summary": "Salade kan, maar dressings en toevoegingen niet.",
+    "reasons": [
+      "Dressings bevatten vaak ui, knoflook, zout en olie.",
+      "Sla, komkommer en wortel zijn zelf prima.",
+      "Olijven, ui en rozijnen niet."
+    ],
+    "portion": "Alleen de losse veilige groenten, zonder dressing."
+  },
+  {
+    "id": "pickles",
+    "names": [
+      "augurk",
+      "augurken",
+      "pickle",
+      "pickles",
+      "zure bom",
+      "zure bommen",
+      "piccalilly",
+      "piccalilli",
+      "kappertjes",
+      "kappertje",
+      "zilvervliesuitjes"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 10,
+    "summary": "Augurken en ingelegde groenten zijn zout en zuur.",
+    "reasons": [
+      "Veel zout en azijn.",
+      "Bevatten soms ui, knoflook of kruiden.",
+      "Piccalilly bevat ui."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "olives",
+    "names": ["olijf", "olijven", "olive", "olives", "zwarte olijven", "groene olijven"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 30,
+    "summary": "Olijven zijn niet giftig, maar vaak te zout.",
+    "reasons": [
+      "Ingelegde olijven zijn heel zout.",
+      "De pit kan verstikken of tanden breken.",
+      "Gevulde olijven bevatten soms knoflook of peper."
+    ],
+    "portion": "Liever niet geven. Eventueel een ontpitte, gespoelde olijf, af en toe."
+  },
+  {
+    "id": "friet",
+    "names": [
+      "friet",
+      "frieten",
+      "frietjes",
+      "frites",
+      "patat",
+      "patatje",
+      "patatjes",
+      "french fries",
+      "fries",
+      "patatje oorlog",
+      "frietsaus",
+      "fritessaus"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 10,
+    "summary": "Friet is vet en zout.",
+    "reasons": [
+      "Veel vet en zout geven buikklachten.",
+      "Sauzen bevatten vaak ui en knoflook.",
+      "Pure gekookte aardappel is een betere keuze."
+    ],
+    "portion": "Liever niet geven. Een enkele friet zonder zout of saus is niet erg, maar geen gewoonte."
+  },
+  {
+    "id": "mashed_potato",
+    "names": ["aardappelpuree", "puree", "mashed potatoes", "mashed potato"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 30,
+    "summary": "Puree bevat vaak boter, melk en kruiden.",
+    "reasons": [
+      "Boter en melk geven vet en lactose.",
+      "Nootmuskaat in puree is giftig voor honden.",
+      "Zonder zout en kruiden kan een klein beetje."
+    ],
+    "portion": "Alleen een lepeltje zelfgemaakte puree zonder boter, zout, ui en nootmuskaat."
+  },
+  {
+    "id": "stamppot",
+    "names": [
+      "stamppot",
+      "hutspot",
+      "snert",
+      "erwtensoep",
+      "hachee",
+      "boerenkoolstamppot",
+      "zuurkoolstamppot",
+      "hotchpotch"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 20,
+    "summary": "Stamppot en snert bevatten vaak ui en worst.",
+    "reasons": [
+      "Bevatten vaak ui, prei, spek en rookworst.",
+      "Veel zout en vet.",
+      "De losse groenten en aardappelen zijn wel prima."
+    ],
+    "portion": "Liever niet geven. Geef de losse, gekookte groenten zonder worst, ui en jus."
+  },
+  {
+    "id": "green_tomato",
+    "names": [
+      "groene tomaat",
+      "groene tomaten",
+      "green tomato",
+      "green tomatoes",
+      "tomatenplant",
+      "tomatenblad",
+      "tomatenblaadjes",
+      "tomato plant",
+      "tomato leaves"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "Groene tomaten en de tomatenplant bevatten solanine.",
+    "reasons": [
+      "Solanine geeft maag-darmklachten en soms sufheid.",
+      "Rijpe, rode tomaat is veel veiliger.",
+      "Let op de plant in de tuin."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als je hond veel van de plant of groene tomaten at."
+  },
+  {
+    "id": "rhubarb_leaves",
+    "names": [
+      "rabarberblad",
+      "rabarberbladeren",
+      "rabarberbladen",
+      "rhubarb leaves",
+      "rhubarb leaf"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 8,
+    "quality": 0,
+    "summary": "Rabarberbladeren zijn giftig.",
+    "reasons": [
+      "Bevatten veel oxalaten die nieren en spieren kunnen schaden.",
+      "Geven kwijlen, braken en zwakte.",
+      "Ook de rauwe stelen zijn niet geschikt."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond rabarberbladeren at."
+  },
+  {
+    "id": "avocado_pit",
+    "names": [
+      "avocadopit",
+      "avocadopitten",
+      "avocado pit",
+      "avocado pits",
+      "avocadoschil",
+      "avocado skin",
+      "avocado leaves",
+      "avocadoblad",
+      "avocadoblaadjes"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 10,
+    "quality": 0,
+    "summary": "Avocadopit, schil en bladeren zijn gevaarlijk.",
+    "reasons": [
+      "De pit kan in de keel of darmen blijven steken.",
+      "Schil en bladeren bevatten meer persine dan het vruchtvlees.",
+      "Een verstopping is een spoedgeval."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond een avocadopit at."
+  },
+  {
+    "id": "garlic_onion_dishes",
+    "names": [
+      "dip met knoflook of ui",
+      "guacamole",
+      "salsa",
+      "salsasaus",
+      "bruschetta",
+      "tzatziki",
+      "aioli",
+      "pesto",
+      "kimchi",
+      "kruidenboter",
+      "knoflooksaus"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 8,
+    "quality": 0,
+    "summary": "Dips en sauzen met knoflook of ui zijn giftig voor honden.",
+    "reasons": [
+      "Ui en knoflook beschadigen de rode bloedcellen.",
+      "Klachten verschijnen soms pas na enkele dagen.",
+      "Ook kleine hoeveelheden kunnen kleine honden ziek maken."
+    ],
+    "portion": "Nooit geven. Bel je dierenarts als je hond dit at."
+  },
+  {
+    "id": "hummus",
+    "names": ["hummus", "houmous"],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 25,
+    "summary": "Hummus bevat knoflook en is vet.",
+    "reasons": [
+      "Bevat knoflook en citroen, die niet goed zijn voor honden.",
+      "Veel olie en tahin.",
+      "Kikkererwten zelf zijn wel prima."
+    ],
+    "portion": "Liever niet geven. Een klein likje is meestal niet erg; bel je dierenarts bij veel."
+  },
+  {
+    "id": "beans",
+    "names": [
+      "bonen",
+      "boon",
+      "beans",
+      "witte bonen",
+      "bruine bonen",
+      "kidneybonen",
+      "kidney bonen",
+      "kidney beans",
+      "tuinbonen",
+      "tuinboon",
+      "dikke bonen",
+      "broad beans",
+      "kapucijners",
+      "kapucijner",
+      "zwarte bonen",
+      "black beans",
+      "pintobonen",
+      "borlottibonen",
+      "gekookte bonen",
+      "bonen uit blik",
+      "canned beans",
+      "baked beans"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 55,
+    "summary": "Gekookte bonen mogen in kleine hoeveelheid, rauwe nooit.",
+    "reasons": [
+      "Rauwe of onvoldoende gekookte bonen bevatten giftige lectines.",
+      "Bonen uit blik zijn zout en bevatten soms suiker of tomatensaus met ui.",
+      "Geven snel gas."
+    ],
+    "portion": "Alleen goed gekookte, gespoelde bonen zonder saus, een paar stuks."
+  },
+  {
+    "id": "raw_beans",
+    "names": [
+      "rauwe bonen",
+      "rauwe boon",
+      "rauwe kidneybonen",
+      "rauwe kidney bonen",
+      "rauwe witte bonen",
+      "raw kidney beans",
+      "raw beans",
+      "rauwe tuinbonen",
+      "rauwe kapucijners"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Rauwe bonen, vooral kidneybonen, zijn giftig.",
+    "reasons": [
+      "Bevatten het giftige lectine fytohemagglutinine.",
+      "Geeft braken, diarree en buikpijn.",
+      "Alleen lang koken maakt bonen veilig."
+    ],
+    "portion": "Nooit geven. Bel je dierenarts als je hond rauwe bonen at."
+  },
+  {
+    "id": "lentils",
+    "names": ["linzen", "linze", "linzensoep", "lentils", "lentil"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 70,
+    "summary": "Gekookte linzen zijn een gezonde aanvulling.",
+    "reasons": [
+      "Rijk aan eiwit, ijzer en vezels.",
+      "Altijd gekookt en zonder zout of kruiden.",
+      "Te veel geeft gas."
+    ],
+    "portion": "Een paar lepels gekookte linzen bij het voer."
+  },
+  {
+    "id": "chickpeas",
+    "names": ["kikkererwten", "kikkererwt", "chickpeas", "chickpea", "garbanzo"],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 65,
+    "summary": "Gekookte kikkererwten zijn een gezonde aanvulling.",
+    "reasons": [
+      "Rijk aan eiwit en vezels.",
+      "Altijd gekookt en zonder zout of kruiden.",
+      "Te veel geeft gas."
+    ],
+    "portion": "Een paar gekookte kikkererwten, af en toe."
+  },
+  {
+    "id": "tofu_soy",
+    "names": [
+      "tofu",
+      "tempeh",
+      "sojabonen",
+      "sojaboon",
+      "soybeans",
+      "edamame",
+      "soja",
+      "soy",
+      "sojabrokjes"
+    ],
+    "category": "vegetable",
+    "verdict": "safe",
+    "safety": 82,
+    "quality": 55,
+    "summary": "Tofu en sojaproducten zijn veilig, maar niet nodig.",
+    "reasons": [
+      "Plantaardig eiwit.",
+      "Sommige honden zijn allergisch voor soja.",
+      "Gemarineerde tofu bevat vaak ui, knoflook en zout."
+    ],
+    "portion": "Een paar blokjes natuurlijke tofu."
+  },
+  {
+    "id": "mushrooms",
+    "names": [
+      "champignon",
+      "champignons",
+      "portobello",
+      "shiitake",
+      "oesterzwam",
+      "oesterzwammen",
+      "button mushrooms",
+      "mushroom",
+      "mushrooms",
+      "gebakken champignons"
+    ],
+    "category": "vegetable",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 30,
+    "summary": "Gekochte champignons uit de winkel zijn meestal oké, wilde niet.",
+    "reasons": [
+      "Gewone champignons uit de winkel zijn niet giftig.",
+      "Wilde paddenstoelen zijn lastig te herkennen en kunnen dodelijk zijn.",
+      "Gebakken champignons bevatten vaak boter, ui en knoflook."
+    ],
+    "portion": "Een klein stukje gekookte champignon zonder boter of kruiden. Bel je dierenarts bij wilde paddenstoelen."
+  },
+  {
+    "id": "grass",
+    "names": ["gras", "grass", "graspollen"],
+    "category": "other",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 5,
+    "summary": "Gras eten is meestal onschuldig.",
+    "reasons": [
+      "Veel honden eten af en toe gras; vaak is er geen duidelijke reden.",
+      "Gras kan besproeid zijn met bestrijdingsmiddelen of parasieten bevatten.",
+      "Gaat je hond veel gras eten en braken, ga dan langs de dierenarts."
+    ],
+    "portion": "Af en toe is prima. Voorkom gras dat gespoten is of waar veel honden plassen."
+  },
+  {
+    "id": "ginger",
+    "names": ["gember", "ginger", "gemberpoeder", "gemberwortel", "gemberthee"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 50,
+    "summary": "Gember mag in heel kleine hoeveelheid.",
+    "reasons": [
+      "Kan helpen bij een licht onrustige maag.",
+      "Te veel geeft maagzuur of buikpijn.",
+      "Geen gemberbier of gembersiroop."
+    ],
+    "portion": "Een snufje of heel klein stukje, af en toe."
+  },
+  {
+    "id": "turmeric",
+    "names": ["kurkuma", "turmeric", "geelwortel", "kurkumapoeder", "curcuma"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 82,
+    "quality": 50,
+    "summary": "Kurkuma mag in heel kleine hoeveelheid.",
+    "reasons": [
+      "Wordt soms gebruikt voor gewrichten, maar het bewijs is beperkt.",
+      "Te veel kan de maag van streek maken.",
+      "Kleurt de ontlasting geel."
+    ],
+    "portion": "Een snufje bij het eten, niet dagelijks."
+  },
+  {
+    "id": "lemon_grapefruit",
+    "names": [
+      "citroen en grapefruit",
+      "citroen",
+      "citroenen",
+      "lemon",
+      "lemons",
+      "limoen",
+      "limoenen",
+      "lime",
+      "limes",
+      "grapefruit",
+      "pompelmoes",
+      "pomelo",
+      "citroensap",
+      "limoensap"
+    ],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "Citroen, limoen en grapefruit zijn te zuur en bevatten etherische oliën.",
+    "reasons": [
+      "De schil en het wit bevatten oliën en psoralenen die giftig zijn voor honden.",
+      "Veel zuur geeft braken en diarree.",
+      "Sinaasappel en mandarijn zijn milder."
+    ],
+    "portion": "Liever niet geven. Bel je dierenarts als je hond veel schil of een hele vrucht at."
+  },
+  {
+    "id": "kiwi",
+    "names": ["kiwi", "kiwi's", "kiwis"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 60,
+    "summary": "Kiwi is een gezonde snack in kleine hoeveelheid.",
+    "reasons": [
+      "Rijk aan vitamine C en vezels.",
+      "Schil liever verwijderen.",
+      "Te veel geeft losse ontlasting."
+    ],
+    "portion": "Een paar schijfjes zonder schil."
+  },
+  {
+    "id": "stone_fruit",
+    "names": [
+      "steenfruit",
+      "perzik",
+      "perziken",
+      "peach",
+      "peaches",
+      "nectarine",
+      "nectarines",
+      "abrikoos",
+      "abrikozen",
+      "apricot",
+      "apricots",
+      "pruim",
+      "pruimen",
+      "plum",
+      "plums",
+      "mirabel",
+      "mirabellen"
+    ],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 55,
+    "summary": "Het vruchtvlees mag, de pit is gevaarlijk.",
+    "reasons": [
+      "De pit bevat cyanogene stoffen en kan de darmen verstoppen.",
+      "Veel suiker en vezels kunnen diarree geven.",
+      "Altijd ontpit en in stukjes."
+    ],
+    "portion": "Een paar kleine stukjes zonder pit. Bel je dierenarts als je hond een pit doorslikte."
+  },
+  {
+    "id": "cherries",
+    "names": ["kersen", "cherry", "cherries", "kersenvla", "maraschino"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 35,
+    "summary": "Kersen: alleen het vruchtvlees, nooit pit, steel of blad.",
+    "reasons": [
+      "Pitten, stelen en bladeren bevatten cyanogene stoffen.",
+      "Een pit kan de darmen verstoppen.",
+      "Maraschinokersen bevatten veel suiker."
+    ],
+    "portion": "Hooguit een of twee ontpitte kersen. Bel je dierenarts als je hond pitten at."
+  },
+  {
+    "id": "raspberries",
+    "names": [
+      "frambozen en bramen",
+      "framboos",
+      "frambozen",
+      "raspberry",
+      "raspberries",
+      "braam",
+      "bramen",
+      "blackberry",
+      "blackberries"
+    ],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 82,
+    "quality": 65,
+    "summary": "Frambozen en bramen mogen in kleine hoeveelheid.",
+    "reasons": [
+      "Rijk aan vezels en antioxidanten.",
+      "Bevatten van nature een heel klein beetje xylitol; daarom met mate.",
+      "Veel suiker kan diarree geven."
+    ],
+    "portion": "Een paar bessen, niet meer."
+  },
+  {
+    "id": "cranberry",
+    "names": [
+      "cranberry",
+      "cranberries",
+      "veenbes",
+      "veenbessen",
+      "cranberrysap",
+      "gedroogde cranberries"
+    ],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 50,
+    "summary": "Cranberry's mogen in kleine hoeveelheid.",
+    "reasons": [
+      "Gedroogde cranberry's bevatten veel suiker en zijn soms gemengd met rozijnen.",
+      "Sappen zijn gezoet.",
+      "Te veel zuur kan de maag irriteren."
+    ],
+    "portion": "Een paar verse cranberry's. Geen gedroogde mix."
+  },
+  {
+    "id": "currants_berries",
+    "names": [
+      "aalbes",
+      "aalbessen",
+      "rode bes",
+      "rode bessen",
+      "witte bes",
+      "witte bessen",
+      "zwarte bes",
+      "zwarte bessen",
+      "kruisbes",
+      "kruisbessen",
+      "redcurrants",
+      "blackcurrants",
+      "gooseberry",
+      "gooseberries"
+    ],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 45,
+    "summary": "Rode en zwarte bessen mogen met mate; krenten niet.",
+    "reasons": [
+      "Er is weinig onderzoek; er is geen bewezen gifstof.",
+      "Verwar ze niet met krenten of rozijnen, die giftig zijn.",
+      "Veel zuur kan diarree geven."
+    ],
+    "portion": "Een paar bessen, af en toe."
+  },
+  {
+    "id": "fig",
+    "names": ["vijg", "vijgen", "fig", "figs", "gedroogde vijgen"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 40,
+    "summary": "Verse vijgen mogen in kleine hoeveelheid.",
+    "reasons": [
+      "Veel suiker en vezels.",
+      "De plant en het melksap zijn irriterend; niet de vijgenboom laten eten.",
+      "Gedroogde vijgen zijn een suikerbom."
+    ],
+    "portion": "Een klein stukje verse vijg."
+  },
+  {
+    "id": "dates",
+    "names": ["dadel", "dadels", "medjoul"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 35,
+    "summary": "Dadels bevatten veel suiker en een pit.",
+    "reasons": [
+      "De pit kan de darmen verstoppen.",
+      "Zeer veel suiker en calorieën.",
+      "Te veel geeft diarree."
+    ],
+    "portion": "Hooguit een stukje ontpitte dadel, af en toe."
+  },
+  {
+    "id": "pomegranate",
+    "names": ["granaatappel", "granaatappels", "pomegranate"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 45,
+    "summary": "Granaatappelpitjes mogen in kleine hoeveelheid.",
+    "reasons": [
+      "Veel zaden kunnen de maag van streek maken.",
+      "De schil bevat tannines en is niet geschikt.",
+      "Sap is gezoet."
+    ],
+    "portion": "Een paar pitjes, zonder schil."
+  },
+  {
+    "id": "passion_fruit",
+    "names": ["passievrucht", "passievruchten", "passion fruit", "maracuja"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 40,
+    "summary": "Alleen de rijpe pulp, de schil niet.",
+    "reasons": [
+      "De schil en de onrijpe vrucht kunnen cyanogene stoffen bevatten.",
+      "Zaden en schil kunnen verstoppen.",
+      "Veel zuur."
+    ],
+    "portion": "Liever niet geven. Hooguit een klein lepeltje rijpe pulp."
+  },
+  {
+    "id": "lychee",
+    "names": ["lychee", "lychees", "liechi", "litchi", "rambutan", "longan"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 30,
+    "summary": "Lychee: de pit en schil zijn giftig.",
+    "reasons": [
+      "De pit en schil bevatten giftige stoffen.",
+      "Het vruchtvlees is zeer zoet.",
+      "De pit is groot en kan verstikken."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "papaya",
+    "names": ["papaja", "papaya", "papayas"],
+    "category": "fruit",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 55,
+    "summary": "Papaja mag in kleine hoeveelheid.",
+    "reasons": [
+      "Rijk aan vitamine C en vezels.",
+      "Zaadjes en schil weg.",
+      "Te veel geeft losse ontlasting."
+    ],
+    "portion": "Een paar blokjes, zonder zaad en schil."
+  },
+  {
+    "id": "persimmon",
+    "names": ["kaki", "kakivrucht", "persimmon", "sharonfruit", "sharon", "sharonvrucht"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 50,
+    "summary": "Kaki mag zonder pitten en schil.",
+    "reasons": [
+      "De pitten kunnen darmverstopping geven.",
+      "Onrijpe kaki bevat veel tannine.",
+      "Veel suiker."
+    ],
+    "portion": "Een paar stukjes rijp vruchtvlees zonder schil en pitten."
+  },
+  {
+    "id": "dried_fruit",
+    "names": [
+      "gedroogd fruit",
+      "gedroogde vruchten",
+      "gedroogde appel",
+      "gedroogde mango",
+      "gedroogde pruimen",
+      "gedroogde abrikozen",
+      "gedroogde bananen",
+      "dried fruit",
+      "dried mango",
+      "fruitmix"
+    ],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 25,
+    "summary": "Gedroogd fruit is een suikerbom en bevat soms rozijnen.",
+    "reasons": [
+      "Heel veel suiker en calorieën.",
+      "Mixen bevatten vaak rozijnen of krenten, die giftig zijn.",
+      "Soms gezwaveld."
+    ],
+    "portion": "Liever niet geven. Kies vers fruit."
+  },
+  {
+    "id": "fruit_juice",
+    "names": [
+      "vruchtensap",
+      "sinaasappelsap",
+      "appelsap",
+      "fruitsap",
+      "multivitaminesap",
+      "jus d'orange",
+      "orange juice",
+      "fruit juice",
+      "juice",
+      "smoothie",
+      "smoothies",
+      "sap"
+    ],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 5,
+    "summary": "Vruchtensap bevat veel suiker en geen vezels.",
+    "reasons": [
+      "Veel suiker en zuur.",
+      "Sap van druiven of met rozijnen is gevaarlijk.",
+      "Smoothies bevatten soms xylitol of giftige vruchten."
+    ],
+    "portion": "Liever niet geven. Geef gewoon vers water."
+  },
+  {
+    "id": "apple_sauce",
+    "names": ["appelmoes", "applesauce", "apple sauce", "appelkompot", "appelcompote", "compote"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 40,
+    "summary": "Ongezoete appelmoes mag in kleine hoeveelheid.",
+    "reasons": [
+      "Gewone appelmoes bevat vaak veel suiker.",
+      "Soms kaneel of rozijnen.",
+      "Appel zelf is een betere snack."
+    ],
+    "portion": "Een lepeltje ongezoete appelmoes."
+  },
+  {
+    "id": "banana_peel",
+    "names": ["bananenschil", "banaanschil", "banana peel"],
+    "category": "fruit",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 5,
+    "summary": "Bananenschil is moeilijk verteerbaar.",
+    "reasons": [
+      "Hard en vezelig; kan een darmverstopping geven.",
+      "Kan resten van bestrijdingsmiddelen bevatten.",
+      "Het vruchtvlees is wel prima."
+    ],
+    "portion": "Niet geven; schil de banaan altijd."
+  },
+  {
+    "id": "pizza",
+    "names": ["pizza", "pizza's", "pizzas", "calzone", "pizzabodem", "pizzapunt"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 10,
+    "summary": "Pizza is zout, vet en bevat vaak ui en knoflook.",
+    "reasons": [
+      "Tomatensaus bevat vaak ui en knoflook.",
+      "Veel zout en vet.",
+      "Hoe meer beleg, hoe meer risico."
+    ],
+    "portion": "Liever niet geven. Een klein stukje korst zonder saus is meestal niet erg."
+  },
+  {
+    "id": "pancake",
+    "names": [
+      "pannenkoek",
+      "pannenkoeken",
+      "pancake",
+      "pancakes",
+      "poffertjes",
+      "poffertje",
+      "wafel",
+      "wafels",
+      "waffle",
+      "waffles",
+      "stroopwafel",
+      "stroopwafels",
+      "crepe",
+      "flensje",
+      "flensjes"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 50,
+    "quality": 15,
+    "summary": "Pannenkoeken en wafels hebben weinig voedingswaarde.",
+    "reasons": [
+      "Veel suiker, boter en bloem.",
+      "Beleg zoals stroop, chocola of spek is niet goed.",
+      "Vaak met rozijnen of appel en kaneel."
+    ],
+    "portion": "Hooguit een klein stukje naturel pannenkoek, af en toe."
+  },
+  {
+    "id": "pastry",
+    "names": [
+      "gebakje",
+      "gebakjes",
+      "donut",
+      "donuts",
+      "muffin",
+      "muffins",
+      "cupcake",
+      "cupcakes",
+      "croissant",
+      "croissants",
+      "appeltaart",
+      "appelflap",
+      "appelbeignet",
+      "appelgebak",
+      "vlaai",
+      "cheesecake",
+      "tompouce",
+      "eclair",
+      "verjaardagstaart",
+      "slagroomgebak"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 5,
+    "summary": "Gebak is vol suiker en vet.",
+    "reasons": [
+      "Veel suiker en vet geven buikklachten.",
+      "Kan rozijnen, chocolade, noten of xylitol bevatten.",
+      "Appeltaart bevat vaak rozijnen en kaneel."
+    ],
+    "portion": "Liever niet geven. Een klein stukje is niet meteen gevaarlijk, maar controleer dan de ingrediënten."
+  },
+  {
+    "id": "crackers",
+    "names": [
+      "cracker",
+      "crackers",
+      "knackebrod",
+      "knackebrood",
+      "toastjes",
+      "beschuit",
+      "beschuitje",
+      "beschuiten",
+      "matze",
+      "matzes"
+    ],
+    "category": "grain",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 15,
+    "summary": "Crackers en beschuit hebben weinig nut.",
+    "reasons": [
+      "Vaak zout of gekruid.",
+      "Weinig voedingswaarde.",
+      "Kies liever geen smaakjes met ui of knoflook."
+    ],
+    "portion": "Een klein stukje naturel, af en toe."
+  },
+  {
+    "id": "rice_cakes",
+    "names": [
+      "rijstwafel",
+      "rijstwafels",
+      "rijstcracker",
+      "rijstcrackers",
+      "rice cake",
+      "rice cakes"
+    ],
+    "category": "grain",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 20,
+    "summary": "Gewone rijstwafels zijn niet gevaarlijk.",
+    "reasons": [
+      "Weinig calorieën en weinig voedingswaarde.",
+      "Wafels met chocolade of yoghurt zijn niet geschikt.",
+      "Zonder zout of smaakje."
+    ],
+    "portion": "Een klein stukje, af en toe."
+  },
+  {
+    "id": "cornflakes",
+    "names": [
+      "cornflakes",
+      "cornflake",
+      "ontbijtgranen",
+      "ontbijtgraan",
+      "cereal",
+      "cereals",
+      "cheerios",
+      "rice krispies",
+      "frosties",
+      "coco pops"
+    ],
+    "category": "grain",
+    "verdict": "caution",
+    "safety": 60,
+    "quality": 15,
+    "summary": "Ontbijtgranen bevatten vaak veel suiker.",
+    "reasons": [
+      "Veel suiker en zout.",
+      "Chocolade- of rozijnenvarianten zijn niet geschikt.",
+      "Weinig voedingswaarde voor een hond."
+    ],
+    "portion": "Een handje ongezoete cornflakes, af en toe."
+  },
+  {
+    "id": "muesli",
+    "names": [
+      "muesli",
+      "müsli",
+      "granola",
+      "cruesli",
+      "mueslireep",
+      "graanreep",
+      "granenreep",
+      "notenreep",
+      "fruitreep",
+      "energiereep",
+      "proteinereep",
+      "protein bar",
+      "energy bar",
+      "cereal bar"
+    ],
+    "category": "grain",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 15,
+    "summary": "Muesli en repen bevatten vaak rozijnen en noten.",
+    "reasons": [
+      "Rozijnen en krenten zijn giftig voor honden.",
+      "Noten zoals macadamia zijn gevaarlijk.",
+      "Proteïnerepen bevatten soms xylitol."
+    ],
+    "portion": "Liever niet geven. Controleer altijd het etiket; bel je dierenarts bij rozijnen, macadamia of xylitol."
+  },
+  {
+    "id": "quinoa",
+    "names": ["quinoa"],
+    "category": "grain",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 70,
+    "summary": "Gekookte quinoa is veilig.",
+    "reasons": [
+      "Rijk aan eiwit en vezels.",
+      "Eerst goed spoelen en gaar koken.",
+      "Zonder zout of kruiden."
+    ],
+    "portion": "Een paar lepels gekookte quinoa."
+  },
+  {
+    "id": "couscous",
+    "names": ["couscous", "cous cous", "bulgur"],
+    "category": "grain",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 45,
+    "summary": "Gekookte couscous is veilig.",
+    "reasons": [
+      "Koolhydraatrijk en makkelijk verteerbaar.",
+      "Zonder zout, kruiden of bouillon.",
+      "Weinig voedingsstoffen."
+    ],
+    "portion": "Een paar lepels gekookte couscous."
+  },
+  {
+    "id": "other_grains",
+    "names": [
+      "granen",
+      "gerst",
+      "parelgerst",
+      "boekweit",
+      "gierst",
+      "spelt",
+      "rogge",
+      "tarwe",
+      "barley",
+      "millet",
+      "buckwheat",
+      "rye",
+      "wheat",
+      "tarwebloem",
+      "tarwemeel",
+      "speltmeel",
+      "volkorenmeel",
+      "havermeel"
+    ],
+    "category": "grain",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 55,
+    "summary": "Gekookte granen zoals gerst, gierst en boekweit zijn veilig.",
+    "reasons": [
+      "Leveren energie en vezels.",
+      "Sommige honden zijn gevoelig voor tarwe.",
+      "Altijd goed gaar en zonder zout."
+    ],
+    "portion": "Een paar lepels bij het voer."
+  },
+  {
+    "id": "pudding",
+    "names": [
+      "pudding",
+      "puddingen",
+      "vla",
+      "custard",
+      "rijstebrij",
+      "rijstpap",
+      "griesmeelpap",
+      "griesmeel",
+      "toetje",
+      "toetjes",
+      "dessert",
+      "desserts",
+      "nagerecht",
+      "mousse",
+      "panna cotta"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 10,
+    "summary": "Pudding en vla bevatten suiker en zuivel.",
+    "reasons": [
+      "Veel suiker en lactose.",
+      "Rijstebrij bevat vaak kaneel en rozijnen.",
+      "Smaken met chocola of xylitol zijn gevaarlijk."
+    ],
+    "portion": "Hooguit een lepeltje naturel, af en toe."
+  },
+  {
+    "id": "tiramisu",
+    "names": ["tiramisu", "koffiecake", "mokkataart"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 3,
+    "quality": 0,
+    "summary": "Tiramisu bevat cacao, koffie en soms alcohol.",
+    "reasons": [
+      "Cacao en cafeïne zijn giftig voor honden.",
+      "Vaak met alcohol en rauwe eieren.",
+      "Ook veel suiker en vet."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond tiramisu at."
+  },
+  {
+    "id": "asian_takeaway",
+    "names": [
+      "afhaaleten",
+      "nasi",
+      "bami",
+      "nasi goreng",
+      "bami goreng",
+      "babi pangang",
+      "foe yong hai",
+      "chinees eten",
+      "afhaalchinees",
+      "chinese food",
+      "wokgerecht"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 15,
+    "summary": "Afhaaleten uit de wok bevat vaak ui, knoflook en veel zout.",
+    "reasons": [
+      "Ui, knoflook en sojasaus zijn niet geschikt.",
+      "Veel zout en vet.",
+      "Kan pittig zijn."
+    ],
+    "portion": "Liever niet geven. Geef de plain rijst of kip zonder saus."
+  },
+  {
+    "id": "pasta_sauce",
+    "names": [
+      "pastasaus",
+      "tomatensaus",
+      "spaghettisaus",
+      "bolognese",
+      "bolognesesaus",
+      "pizzasaus",
+      "marinara",
+      "lasagne",
+      "lasagna",
+      "tomato sauce",
+      "pasta sauce",
+      "tomatenpuree",
+      "tomato paste"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 15,
+    "summary": "Tomatensaus bevat vaak ui en knoflook.",
+    "reasons": [
+      "Ui en knoflook in de saus zijn giftig voor honden.",
+      "Veel zout en soms suiker.",
+      "Lasagne bevat bovendien kaas en bechamelsaus."
+    ],
+    "portion": "Liever niet geven. Gewone gekookte pasta zonder saus mag wel."
+  },
+  {
+    "id": "nutella",
+    "names": ["nutella", "chocopasta", "hazelnootpasta", "hazelnut spread"],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 5,
+    "summary": "Nutella bevat cacao, suiker en veel vet.",
+    "reasons": [
+      "Bevat cacao, dat theobromine bevat; een likje is meestal niet gevaarlijk, veel wel.",
+      "Veel suiker en palmolie.",
+      "Light-varianten kunnen zoetstoffen bevatten; check altijd op xylitol."
+    ],
+    "portion": "Liever niet geven. Eet je hond veel, bel dan je dierenarts."
+  },
+  {
+    "id": "honey",
+    "names": ["honing", "honey", "honingraat", "manuka", "acaciahoning"],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 25,
+    "summary": "Een klein beetje honing mag.",
+    "reasons": [
+      "Veel suiker.",
+      "Kan sporen van bacteriën bevatten; liever niet aan pups of zieke honden.",
+      "Kleverig en slecht voor de tanden."
+    ],
+    "portion": "Een klein likje, af en toe."
+  },
+  {
+    "id": "syrup",
+    "names": [
+      "siroop",
+      "ahornsiroop",
+      "maple syrup",
+      "ahorn",
+      "stroop",
+      "appelstroop",
+      "suikerstroop",
+      "agavesiroop",
+      "agave",
+      "rijststroop",
+      "dadelsiroop",
+      "golden syrup",
+      "pannenkoekenstroop"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 5,
+    "summary": "Siroop is bijna puur suiker.",
+    "reasons": [
+      "Veel suiker en calorieën.",
+      "Kleverig en slecht voor de tanden.",
+      "Light- of suikervrije siropen kunnen xylitol bevatten."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "jam",
+    "names": [
+      "jam",
+      "confituur",
+      "marmelade",
+      "jelly",
+      "fruitspread",
+      "vruchtenmoes",
+      "vruchtenspread"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 45,
+    "quality": 10,
+    "summary": "Jam bevat veel suiker.",
+    "reasons": [
+      "Veel suiker en calorieën.",
+      "Light-jam kan xylitol bevatten.",
+      "Rozijnen of druiven in de jam zijn giftig."
+    ],
+    "portion": "Liever niet geven. Een klein likje van gewone jam is meestal niet erg."
+  },
+  {
+    "id": "sprinkles",
+    "names": [
+      "muisjes",
+      "anijsmuisjes",
+      "vruchtenhagel",
+      "sprinkles",
+      "suikerstrooisel",
+      "cakedecoratie"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 5,
+    "summary": "Muisjes en hagel zijn bijna puur suiker.",
+    "reasons": [
+      "Veel suiker en kleurstoffen.",
+      "Vruchtenhagel is niet giftig, chocoladehagel wel.",
+      "Weinig voedingswaarde."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "candy_hard",
+    "names": [
+      "snoepjes",
+      "winegums",
+      "haribo",
+      "gummy bears",
+      "gummybeertjes",
+      "lolly",
+      "lollies",
+      "lollipop",
+      "toffee",
+      "karamel",
+      "caramel",
+      "fudge",
+      "zuurtjes",
+      "mintjes",
+      "kauwsnoep"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 0,
+    "summary": "Snoep is slecht voor honden.",
+    "reasons": [
+      "Puur suiker, kleurstoffen en soms xylitol.",
+      "Suikervrije snoepjes en mintjes kunnen xylitol bevatten.",
+      "Stokjes en harde stukken kunnen verstikken."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als er xylitol in zat."
+  },
+  {
+    "id": "liquorice",
+    "names": [
+      "drop",
+      "dropje",
+      "dropjes",
+      "zoute drop",
+      "salmiak",
+      "liquorice",
+      "licorice",
+      "zoethout"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 0,
+    "summary": "Drop is niet geschikt voor honden.",
+    "reasons": [
+      "Veel suiker en zout.",
+      "Echt zoethout kan bloeddruk en kalium beïnvloeden.",
+      "Zoute drop kan salmiak bevatten."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "marzipan",
+    "names": ["marsepein", "marzipan", "amandelspijs", "banketstaaf", "banketletter"],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 5,
+    "summary": "Marsepein bevat veel suiker en amandelen.",
+    "reasons": [
+      "Veel suiker en vet.",
+      "Amandelen zijn moeilijk verteerbaar.",
+      "Kan gekleurd zijn of alcohol bevatten."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "spiced_cookies",
+    "names": [
+      "speculaas",
+      "speculoos",
+      "speculaasje",
+      "pepernoten",
+      "kruidnoten",
+      "taaitaai",
+      "taai taai",
+      "ontbijtkoek",
+      "peperkoek",
+      "kruidkoek",
+      "gemberkoek",
+      "gingerbread",
+      "ginger bread",
+      "kerstkoek"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 5,
+    "summary": "Speculaas en pepernoten bevatten kruiden en veel suiker.",
+    "reasons": [
+      "Speculaaskruiden bevatten soms nootmuskaat, dat giftig is voor honden.",
+      "Veel suiker.",
+      "Chocolade- of notenvarianten zijn gevaarlijk."
+    ],
+    "portion": "Liever niet geven. Bel je dierenarts als je hond een grote hoeveelheid at."
+  },
+  {
+    "id": "raw_batter",
+    "names": [
+      "koekjesdeeg",
+      "cookie dough",
+      "cakebeslag",
+      "cake beslag",
+      "taartbeslag",
+      "raw batter"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 5,
+    "summary": "Rauw koekjesdeeg bevat rauwe eieren en veel suiker.",
+    "reasons": [
+      "Rauwe eieren kunnen salmonella bevatten.",
+      "Veel suiker en vet.",
+      "Kan chocolade, rozijnen of xylitol bevatten."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als er chocola of rozijnen in zat."
+  },
+  {
+    "id": "sweeteners",
+    "names": [
+      "zoetstof",
+      "zoetstoffen",
+      "sweetener",
+      "sweeteners",
+      "stevia",
+      "erythritol",
+      "aspartaam",
+      "aspartame",
+      "sucralose",
+      "suikervervanger",
+      "suikervervangers",
+      "sorbitol",
+      "maltitol",
+      "mannitol"
+    ],
+    "category": "sweet",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Zoetstoffen kunnen gevaarlijk zijn, vooral xylitol.",
+    "reasons": [
+      "Xylitol is zeer giftig voor honden; check altijd welke zoetstof erin zit.",
+      "Sorbitol en maltitol geven vaak diarree.",
+      "Stevia en erythritol zijn minder gevaarlijk, maar niet nodig."
+    ],
+    "portion": "Liever niet geven. Zit er xylitol in, bel dan meteen je dierenarts."
+  },
+  {
+    "id": "parsley",
+    "names": ["peterselie", "parsley", "peterseliewortel"],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 50,
+    "summary": "Een beetje peterselie mag, veel niet.",
+    "reasons": [
+      "Bevat stoffen die in grote hoeveelheden gevoelig voor zonlicht kunnen maken.",
+      "Een takje is niet gevaarlijk.",
+      "Wordt in kleine hoeveelheid soms gebruikt voor frisse adem."
+    ],
+    "portion": "Een paar blaadjes door het eten, niet dagelijks."
+  },
+  {
+    "id": "basil",
+    "names": ["basilicum", "basil"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 90,
+    "quality": 40,
+    "summary": "Basilicum is veilig.",
+    "reasons": [
+      "Niet giftig voor honden.",
+      "Geeft een frisse smaak aan het voer.",
+      "Pesto bevat knoflook; die niet geven."
+    ],
+    "portion": "Een paar blaadjes."
+  },
+  {
+    "id": "mint",
+    "names": [
+      "munt",
+      "mint",
+      "pepermunt",
+      "peppermint",
+      "kruizemunt",
+      "spearmint",
+      "pepermuntthee",
+      "muntthee"
+    ],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 30,
+    "summary": "Een blaadje munt mag, pepermuntproducten niet.",
+    "reasons": [
+      "Pepermuntolie en muntsnoep kunnen maagklachten geven.",
+      "Pepermuntsnoepjes bevatten soms xylitol.",
+      "Poleimunt is giftig; geef nooit onbekende muntplanten."
+    ],
+    "portion": "Een klein blaadje, af en toe."
+  },
+  {
+    "id": "dill",
+    "names": ["dille", "dill"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 40,
+    "summary": "Dille is veilig in kleine hoeveelheid.",
+    "reasons": ["Niet giftig.", "Kan de adem fris maken.", "Vermijd dille in zure sauzen met ui."],
+    "portion": "Een paar sprietjes."
+  },
+  {
+    "id": "thyme",
+    "names": ["tijm", "thyme"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 40,
+    "summary": "Tijm is veilig in kleine hoeveelheid.",
+    "reasons": [
+      "Niet giftig voor honden.",
+      "Heeft een sterke smaak.",
+      "Kruidenmixen kunnen ui of knoflook bevatten."
+    ],
+    "portion": "Een paar blaadjes."
+  },
+  {
+    "id": "rosemary",
+    "names": ["rozemarijn", "rosemary"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 40,
+    "summary": "Rozemarijn is veilig in kleine hoeveelheid.",
+    "reasons": [
+      "Niet giftig bij kleine hoeveelheden.",
+      "Etherische olie in grote hoeveelheid kan maagklachten geven.",
+      "Geen takken met harde stengels."
+    ],
+    "portion": "Een paar blaadjes."
+  },
+  {
+    "id": "oregano",
+    "names": ["oregano", "marjolein", "origanum"],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 35,
+    "summary": "Een beetje oregano mag, veel niet.",
+    "reasons": [
+      "Etherische oliën kunnen maag en darmen irriteren.",
+      "Pizza- en kruidenmixen bevatten vaak knoflook of ui.",
+      "Een snufje is onschuldig."
+    ],
+    "portion": "Een snufje, af en toe."
+  },
+  {
+    "id": "sage",
+    "names": ["salie", "sage"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 35,
+    "summary": "Salie is veilig in kleine hoeveelheid.",
+    "reasons": ["Niet giftig voor honden.", "Sterke smaak.", "Salieboter bevat vaak knoflook."],
+    "portion": "Een paar blaadjes."
+  },
+  {
+    "id": "coriander",
+    "names": ["koriander", "coriander", "cilantro"],
+    "category": "herb",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 40,
+    "summary": "Koriander is veilig in kleine hoeveelheid.",
+    "reasons": [
+      "Niet giftig.",
+      "Kan de spijsvertering ondersteunen.",
+      "Sterke smaak; niet te veel."
+    ],
+    "portion": "Een paar blaadjes."
+  },
+  {
+    "id": "cinnamon",
+    "names": ["kaneel", "cinnamon", "kaneelstokje", "kaneelpoeder", "kaneelstokjes"],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 20,
+    "summary": "Een snufje kaneel is niet giftig.",
+    "reasons": [
+      "Veel kaneelpoeder kan irritatie in mond en luchtwegen geven.",
+      "Kaneelstokjes zijn hard en kunnen verstikken.",
+      "Kaneelproducten bevatten vaak suiker of rozijnen."
+    ],
+    "portion": "Een snufje door het eten, geen poeder inhaleren."
+  },
+  {
+    "id": "bay_leaf",
+    "names": ["laurier", "laurierblad", "laurierblaadjes", "bay leaf", "bay leaves", "laurel"],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 5,
+    "summary": "Laurierbladeren zijn niet geschikt.",
+    "reasons": [
+      "Bladeren zijn hard en kunnen de keel of darmen beschadigen.",
+      "Etherische oliën geven maagklachten.",
+      "Kerslaurier (tuinheg) is giftig: laat je hond er niet aan knabbelen."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als je hond veel blad at."
+  },
+  {
+    "id": "black_pepper",
+    "names": ["peper", "pepper", "zwarte peper", "black pepper", "gemalen peper", "pepers"],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 5,
+    "summary": "Een snufje peper is niet gevaarlijk, maar niet fijn.",
+    "reasons": [
+      "Irriteert neus, maag en darmen.",
+      "Honden vinden het niet lekker.",
+      "Pepersauzen bevatten ook ui en knoflook."
+    ],
+    "portion": "Liever niet gebruiken in het eten van je hond."
+  },
+  {
+    "id": "chili",
+    "names": [
+      "chili",
+      "chilli",
+      "chilis",
+      "chillies",
+      "chilipeper",
+      "chilipepers",
+      "spaanse peper",
+      "jalapeno",
+      "cayenne",
+      "cayennepeper",
+      "sambal",
+      "sriracha",
+      "tabasco",
+      "hete saus",
+      "hot sauce",
+      "wasabi",
+      "mierikswortel",
+      "horseradish",
+      "piri piri"
+    ],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 0,
+    "summary": "Pittig eten irriteert maag en darmen.",
+    "reasons": [
+      "Capsaïcine geeft een brandend gevoel in mond en maag.",
+      "Kan braken en diarree geven.",
+      "Sambal en sauzen bevatten vaak ook ui en knoflook."
+    ],
+    "portion": "Niet geven. Zorg voor vers water en bel je dierenarts bij aanhoudend braken."
+  },
+  {
+    "id": "mixed_spices",
+    "names": [
+      "kruiden",
+      "kruidenmix",
+      "italiaanse kruiden",
+      "mixed herbs",
+      "herbes de provence",
+      "kruidenzout",
+      "curry",
+      "kerrie",
+      "kerriepoeder",
+      "currypoeder",
+      "garam masala",
+      "ketjap masala"
+    ],
+    "category": "herb",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 10,
+    "summary": "Kruidenmixen bevatten vaak ui, knoflook en zout.",
+    "reasons": [
+      "Mixen bevatten vaak uipoeder of knoflookpoeder.",
+      "Curry kan nootmuskaat of chili bevatten.",
+      "Veel zout in kruidenzout."
+    ],
+    "portion": "Liever niet geven. Gebruik geen gekruid eten voor je hond."
+  },
+  {
+    "id": "ketchup",
+    "names": ["ketchup", "tomatenketchup"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 5,
+    "summary": "Ketchup bevat suiker, zout en soms ui.",
+    "reasons": [
+      "Veel suiker en zout.",
+      "Bevat vaak uipoeder of knoflookpoeder.",
+      "Weinig voedingswaarde."
+    ],
+    "portion": "Liever niet geven. Een klein likje is niet meteen gevaarlijk."
+  },
+  {
+    "id": "mayonnaise",
+    "names": ["mayonaise", "mayonnaise", "mayo", "remoulade"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 5,
+    "summary": "Mayonaise is erg vet.",
+    "reasons": [
+      "Veel vet en calorieën; kan pancreatitis uitlokken.",
+      "Bevat soms ui- of knoflookpoeder.",
+      "Industriële mayonaise bevat gepasteuriseerd ei, zelfgemaakte rauw ei."
+    ],
+    "portion": "Liever niet geven. Een klein likje is meestal niet erg."
+  },
+  {
+    "id": "mustard",
+    "names": ["mosterd", "mustard", "mosterdzaad", "dijon"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Mosterd irriteert maag en darmen.",
+    "reasons": [
+      "Mosterdzaad kan maag-darmklachten geven.",
+      "Vaak met azijn, zout en kruiden.",
+      "Honingmosterd bevat extra suiker."
+    ],
+    "portion": "Niet geven. Bel je dierenarts bij veel mosterd."
+  },
+  {
+    "id": "soy_sauce",
+    "names": [
+      "sojasaus",
+      "soy sauce",
+      "ketjap",
+      "ketjap manis",
+      "tamari",
+      "teriyaki",
+      "oestersaus",
+      "vissaus"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Sojasaus bevat enorm veel zout.",
+    "reasons": [
+      "Te veel zout kan zoutvergiftiging geven.",
+      "Bevat vaak ook knoflook of ui.",
+      "Zoute sauzen geven veel dorst."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als je hond veel sojasaus at, vooral bij braken of trillen."
+  },
+  {
+    "id": "bbq_sauce",
+    "names": [
+      "bbq saus",
+      "barbecuesaus",
+      "bbq sauce",
+      "barbecue sauce",
+      "sweet chili saus",
+      "steaksaus",
+      "peppersaus"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Barbecuesaus bevat suiker, zout en vaak ui en knoflook.",
+    "reasons": [
+      "Bevat vaak ui en knoflook.",
+      "Veel suiker en zout.",
+      "Soms pittig of met alcohol."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als je hond veel at."
+  },
+  {
+    "id": "vinegar",
+    "names": [
+      "azijn",
+      "vinegar",
+      "balsamico",
+      "balsamico azijn",
+      "appelazijn",
+      "apple cider vinegar",
+      "wijnazijn"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 5,
+    "summary": "Azijn is zuur en irriteert de maag.",
+    "reasons": [
+      "Kan maagklachten en braken geven.",
+      "Balsamico wordt gemaakt van druiven.",
+      "Verdund wordt het soms gebruikt, maar bewijs ontbreekt."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "dressing",
+    "names": [
+      "dressing",
+      "vinaigrette",
+      "salade dressing",
+      "slasaus",
+      "italiaanse dressing",
+      "caesar dressing",
+      "honingmosterd dressing"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 5,
+    "summary": "Dressings bevatten vaak ui, knoflook en veel vet.",
+    "reasons": [
+      "Ui, knoflook en kruiden zijn giftig voor honden.",
+      "Veel olie en zout.",
+      "Soms azijn of mosterd."
+    ],
+    "portion": "Niet geven."
+  },
+  {
+    "id": "gravy",
+    "names": ["jus", "gravy", "vleesjus", "braadjus", "vleessaus"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 15,
+    "summary": "Jus is vet, zout en bevat vaak ui.",
+    "reasons": [
+      "Bevat vaak ui, knoflook en bouillon.",
+      "Veel zout.",
+      "Vet kan buikklachten geven."
+    ],
+    "portion": "Liever niet geven. Een druppeltje zelfgemaakte, ongezouten jus is niet erg."
+  },
+  {
+    "id": "bouillon_cube",
+    "names": [
+      "bouillonblokje",
+      "bouillonblokjes",
+      "bouillonpoeder",
+      "knorr",
+      "maggi",
+      "stock cube",
+      "bouillon cube",
+      "kruidenbouillon",
+      "vleesbouillonblok",
+      "smaakmaker",
+      "soepbouillon"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Bouillonblokjes bevatten veel zout en ui- of knoflookpoeder.",
+    "reasons": [
+      "Meer dan een derde bestaat vaak uit zout.",
+      "Bevat meestal ui- of knoflookpoeder.",
+      "Meerdere blokjes kunnen zoutvergiftiging geven."
+    ],
+    "portion": "Niet geven. Bel je dierenarts als je hond meerdere blokjes at."
+  },
+  {
+    "id": "broth",
+    "names": [
+      "bouillon",
+      "kippenbouillon",
+      "runderbouillon",
+      "bottenbouillon",
+      "botbouillon",
+      "bone broth",
+      "broth",
+      "vleesbouillon",
+      "groentebouillon",
+      "visbouillon"
+    ],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 40,
+    "summary": "Zelfgemaakte bouillon mag, winkelbouillon niet.",
+    "reasons": [
+      "Zelfgemaakt zonder ui, zout en kruiden is prima.",
+      "Gekochte bouillon uit blik of pak bevat vaak ui en veel zout.",
+      "Botten uit de bouillon altijd weggooien."
+    ],
+    "portion": "Een paar lepels als extra bij het voer, zelfgemaakt en zonder zout of ui."
+  },
+  {
+    "id": "soup",
+    "names": [
+      "soep",
+      "soup",
+      "kippensoep",
+      "tomatensoep",
+      "groentesoep",
+      "champignonsoep",
+      "pindasoep"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 20,
+    "summary": "Soep bevat vaak ui, zout en room.",
+    "reasons": [
+      "Bevat vaak ui, prei en knoflook.",
+      "Veel zout en soms room.",
+      "Zelfgemaakte soep zonder ui en zout kan wel."
+    ],
+    "portion": "Liever niet geven."
+  },
+  {
+    "id": "olive_oil",
+    "names": ["olijfolie", "olive oil", "extra vierge olijfolie"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 75,
+    "quality": 40,
+    "summary": "Een beetje olijfolie mag.",
+    "reasons": [
+      "Bevat gezonde vetten.",
+      "Te veel kan buikklachten of pancreatitis geven.",
+      "Geen olie uit ingelegde producten met knoflook."
+    ],
+    "portion": "Een paar druppels bij het eten, niet dagelijks."
+  },
+  {
+    "id": "coconut_oil",
+    "names": ["kokosolie", "coconut oil", "kokosvet"],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 65,
+    "quality": 30,
+    "summary": "Kokosolie is niet nodig en erg vet.",
+    "reasons": [
+      "Bevat veel verzadigd vet.",
+      "Te veel kan diarree of pancreatitis geven.",
+      "Bewijs voor gezondheidsvoordelen is beperkt."
+    ],
+    "portion": "Liever niet geven. Hooguit een klein beetje."
+  },
+  {
+    "id": "fish_oil",
+    "names": [
+      "visolie",
+      "fish oil",
+      "levertraan",
+      "cod liver oil",
+      "zalmolie",
+      "salmon oil",
+      "krillolie",
+      "omega-3"
+    ],
+    "category": "other",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 75,
+    "summary": "Visolie met omega-3 kan gezond zijn voor huid en gewrichten.",
+    "reasons": [
+      "Rijk aan omega-3.",
+      "Levertraan bevat veel vitamine A en D; niet te veel.",
+      "Te veel visolie kan diarree geven."
+    ],
+    "portion": "Geef de dosering voor honden op de verpakking of die je dierenarts adviseert."
+  },
+  {
+    "id": "vegetable_oil",
+    "names": [
+      "plantaardige olie",
+      "zonnebloemolie",
+      "sunflower oil",
+      "koolzaadolie",
+      "raapzaadolie",
+      "sojaolie",
+      "maisolie",
+      "slaolie",
+      "vegetable oil",
+      "canola oil",
+      "canola"
+    ],
+    "category": "filler",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 30,
+    "summary": "Een druppel plantaardige olie is niet erg.",
+    "reasons": [
+      "Veel vet en omega-6.",
+      "Te veel kan buikklachten geven.",
+      "Gebruikte frituurolie is slechter."
+    ],
+    "portion": "Hooguit een paar druppels, af en toe."
+  },
+  {
+    "id": "herbal_tea",
+    "names": [
+      "kruidenthee",
+      "kamillethee",
+      "kamille",
+      "rooibos",
+      "rooibosthee",
+      "chamomile",
+      "herbal tea",
+      "rooibos tea",
+      "vruchtenthee",
+      "tisane"
+    ],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 20,
+    "summary": "Kruidenthee zonder cafeïne mag soms.",
+    "reasons": [
+      "Kamille wordt soms gebruikt voor een gevoelige maag.",
+      "Sommige kruidentheeën bevatten onveilige kruiden of etherische oliën.",
+      "Altijd zonder suiker, honing en cafeïne."
+    ],
+    "portion": "Een klein beetje lauw, af en toe."
+  },
+  {
+    "id": "soda",
+    "names": [
+      "frisdrank",
+      "fanta",
+      "sprite",
+      "limonade",
+      "lemonade",
+      "soft drink",
+      "soda drink",
+      "ranja",
+      "7up",
+      "sinas"
+    ],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Frisdrank bevat veel suiker en soms cafeïne.",
+    "reasons": [
+      "Veel suiker en zoetstoffen; light-varianten kunnen xylitol bevatten.",
+      "Cafeïne in cola en ice tea is giftig voor honden.",
+      "Koolzuur geeft gas en buikpijn."
+    ],
+    "portion": "Niet geven. Geef vers water."
+  },
+  {
+    "id": "sports_drink",
+    "names": ["sportdrank", "gatorade", "powerade", "isotone drank", "sports drink"],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 55,
+    "quality": 5,
+    "summary": "Sportdrank is niet nodig voor honden.",
+    "reasons": ["Veel suiker en zout.", "Soms zoetstoffen.", "Water is genoeg."],
+    "portion": "Liever niet geven. Bij uitdroging: bel je dierenarts."
+  },
+  {
+    "id": "coconut_water",
+    "names": ["kokoswater", "coconut water"],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 70,
+    "quality": 25,
+    "summary": "Kokoswater mag in kleine hoeveelheid.",
+    "reasons": [
+      "Bevat veel kalium.",
+      "Gezoete varianten zijn slecht.",
+      "Geeft vaak losse ontlasting."
+    ],
+    "portion": "Een klein beetje, af en toe. Water blijft de beste keuze."
+  },
+  {
+    "id": "seawater",
+    "names": ["zeewater", "zoutwater", "zout water", "seawater", "salt water", "strandwater"],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Veel zeewater drinken kan gevaarlijk zijn.",
+    "reasons": [
+      "Zout water onttrekt vocht en geeft uitdroging en elektrolytenstoornissen.",
+      "Een paar slokjes geeft meestal alleen diarree.",
+      "Veel zeewater kan leiden tot braken, trillen en stuipen."
+    ],
+    "portion": "Neem schoon water mee naar het strand. Bel je dierenarts als je hond veel zeewater dronk of ziek wordt."
+  },
+  {
+    "id": "pond_water",
+    "names": [
+      "stilstaand water",
+      "slootwater",
+      "vijverwater",
+      "poelwater",
+      "plasjeswater",
+      "pond water",
+      "regenplas"
+    ],
+    "category": "drink",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Stilstaand water kan ziekmakers bevatten.",
+    "reasons": [
+      "Kan leptospirose, parasieten en bacteriën bevatten.",
+      "Blauwalg kan levensgevaarlijk zijn.",
+      "Zorg voor vers water onderweg."
+    ],
+    "portion": "Niet laten drinken. Bel je dierenarts bij braken, diarree of sufheid na het drinken van sloot- of vijverwater."
+  },
+  {
+    "id": "blue_algae",
+    "names": [
+      "blauwalg",
+      "blauwalgen",
+      "cyanobacterie",
+      "cyanobacteria",
+      "blue green algae",
+      "algenbloei",
+      "algen"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 1,
+    "quality": 0,
+    "summary": "Blauwalgen zijn levensgevaarlijk voor honden.",
+    "reasons": [
+      "Giftige stoffen kunnen binnen uren lever- en zenuwschade geven.",
+      "Zwemmen en drinken in water met algenbloei is gevaarlijk.",
+      "Klachten: kwijlen, braken, trillen, stuipen."
+    ],
+    "portion": "Nooit geven. Laat je hond niet drinken of zwemmen in water met algen. Bel meteen je dierenarts en spoel je hond af als het toch gebeurde."
+  },
+  {
+    "id": "tulip_bulbs",
+    "names": [
+      "tulpenbol",
+      "tulpenbollen",
+      "narcisbol",
+      "narcisbollen",
+      "hyacintenbol",
+      "hyacintenbollen",
+      "bloembol",
+      "bloembollen",
+      "tulip bulb",
+      "tulip bulbs",
+      "daffodil bulbs",
+      "tulp",
+      "tulpen",
+      "narcis",
+      "narcissen"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Bloembollen zoals tulpen en narcissen zijn giftig.",
+    "reasons": [
+      "Bevatten stoffen die kwijlen, braken en diarree geven.",
+      "De bol is het giftigst.",
+      "Narcissen kunnen ook hartritmestoornissen veroorzaken."
+    ],
+    "portion": "Nooit geven. Bel je dierenarts als je hond bloembollen at."
+  },
+  {
+    "id": "salt_dough",
+    "names": ["zoutdeeg", "salt dough", "speeldeeg", "play doh", "playdough", "knutseldeeg"],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 5,
+    "quality": 0,
+    "summary": "Zoutdeeg en speeldeeg bevatten extreem veel zout.",
+    "reasons": [
+      "Een kleine hoeveelheid kan al zoutvergiftiging geven.",
+      "Klachten: dorst, braken, trillen en stuipen.",
+      "Honden vinden het vaak lekker."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond zoutdeeg at."
+  },
+  {
+    "id": "dog_treats",
+    "names": [
+      "hondenkoekje",
+      "hondenkoekjes",
+      "hondenkoek",
+      "hondenkoeken",
+      "hondensnoepje",
+      "hondensnoepjes",
+      "hondensnack",
+      "hondensnacks",
+      "hondenbiscuit",
+      "dog treats",
+      "dog treat",
+      "dog biscuits",
+      "beloningsbrokjes",
+      "trainingssnoepjes",
+      "trainingssnacks"
+    ],
+    "category": "treat",
+    "verdict": "safe",
+    "safety": 88,
+    "quality": 45,
+    "summary": "Hondenkoekjes zijn gemaakt voor honden.",
+    "reasons": [
+      "Kies een snack zonder suiker, kleurstoffen en onnodige toevoegingen.",
+      "Tel snacks mee in het dagrantsoen.",
+      "Pas de grootte aan je hond aan."
+    ],
+    "portion": "Houd snacks onder ongeveer een tiende van het dagrantsoen."
+  },
+  {
+    "id": "cat_food",
+    "names": [
+      "kattenvoer",
+      "kattenbrokken",
+      "kattenbrokjes",
+      "cat food",
+      "kattenvoeding",
+      "catfood",
+      "kattensnoepjes"
+    ],
+    "category": "other",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 15,
+    "summary": "Kattenvoer is niet gemaakt voor honden.",
+    "reasons": [
+      "Te veel eiwit en vet voor de meeste honden.",
+      "Kan buikklachten of pancreatitis geven.",
+      "Geen langdurige oplossing."
+    ],
+    "portion": "Liever niet geven. Een keer wat kattenvoer is meestal niet erg; houd het bakje buiten bereik."
+  },
+  {
+    "id": "leftovers",
+    "names": [
+      "etensresten",
+      "restjes",
+      "tafelresten",
+      "tafelrestjes",
+      "leftovers",
+      "table scraps",
+      "overgebleven eten",
+      "keukenafval",
+      "keukenresten"
+    ],
+    "category": "other",
+    "verdict": "caution",
+    "safety": 40,
+    "quality": 20,
+    "summary": "Etensresten zijn vaak te vet, zout of gekruid.",
+    "reasons": [
+      "Bevatten vaak ui, knoflook, rozijnen of chocolade.",
+      "Veel vet en zout.",
+      "Botten en graten zitten soms in de resten."
+    ],
+    "portion": "Liever niet geven. Hooguit gewone, gaar vlees of groente zonder saus en kruiden."
+  },
+  {
+    "id": "moldy_food",
+    "names": [
+      "schimmel",
+      "schimmelig",
+      "beschimmeld",
+      "beschimmelde",
+      "mouldy",
+      "moldy",
+      "mould",
+      "mold",
+      "bedorven",
+      "bedorven eten",
+      "verlopen eten",
+      "compost",
+      "composthoop",
+      "vuilnis",
+      "vuilnisbak",
+      "prullenbak",
+      "garbage",
+      "trash"
+    ],
+    "category": "toxic",
+    "verdict": "dangerous",
+    "safety": 3,
+    "quality": 0,
+    "summary": "Beschimmeld eten en afval is gevaarlijk.",
+    "reasons": [
+      "Schimmels maken gifstoffen die trillen en stuipen kunnen geven.",
+      "Compost en afval bevatten vaak veel schimmel.",
+      "Ook bedorven vlees kan zware buikklachten geven."
+    ],
+    "portion": "Nooit geven. Bel meteen je dierenarts als je hond beschimmeld eten of afval at."
+  },
+  {
+    "id": "droppings",
+    "names": [
+      "poep eten",
+      "kattenpoep",
+      "hondenpoep",
+      "paardenpoep",
+      "paardenmest",
+      "konijnenkeutels",
+      "schapenkeutels",
+      "poep opeten",
+      "poop"
+    ],
+    "category": "other",
+    "verdict": "caution",
+    "safety": 35,
+    "quality": 0,
+    "summary": "Poep eten kan ziektes en parasieten overbrengen.",
+    "reasons": [
+      "Kan wormen, bacteriën en parasieten bevatten.",
+      "Kattenpoep kan toxoplasmose bevatten.",
+      "Het kan een teken zijn van een voedings- of gedragsprobleem."
+    ],
+    "portion": "Voorkom het. Bel je dierenarts als je hond vaak poep eet of ziek wordt."
+  },
+  {
+    "id": "ice_cubes",
+    "names": ["ijsblokje", "ijsblokjes", "ijsklontje", "ijsklontjes", "ice cubes", "ice cube"],
+    "category": "other",
+    "verdict": "safe",
+    "safety": 85,
+    "quality": 30,
+    "summary": "Een paar ijsblokjes zijn een verfrissing op warme dagen.",
+    "reasons": [
+      "Geven verkoeling en vocht.",
+      "Grote ijsblokken kunnen tanden beschadigen.",
+      "Zonder smaakstoffen of zoetstoffen."
+    ],
+    "portion": "Een paar kleine blokjes, onder toezicht."
+  }
+]
