@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// "Delen met familie" in het profiel.
+/// "Gezin delen" in het profiel.
 struct SharingSection: View {
     @Environment(AppStore.self) private var store
     @Binding var toast: String?
@@ -41,7 +41,7 @@ struct SharingSection: View {
                     }
                 }
             } header: {
-                Text("Gedeeld met familie")
+                Text("Gezin")
             } footer: {
                 VStack(alignment: .leading, spacing: 4) {
                     Text(statusText)
@@ -65,12 +65,12 @@ struct SharingSection: View {
             }
         } else {
             Section {
-                Text("Deel \(dogName) met familie of vrienden. Iedereen kan invullen of hij gegeten heeft of buiten is geweest, en jullie krijgen een melding als iemand iets invult.")
+                Text("Deel je honden met familie of vrienden. Iedereen in het gezin ziet alle honden en kan invullen of ze gegeten hebben of buiten zijn geweest. Jullie krijgen een melding als iemand iets invult.")
                     .font(.subheadline)
-                Button("Delen met familie starten", systemImage: "person.2.fill") { showStart = true }
-                Button("Hond van iemand anders volgen", systemImage: "link") { showJoin = true }
+                Button("Gezin delen starten", systemImage: "person.2.fill") { showStart = true }
+                Button("Aansluiten bij een gezin", systemImage: "link") { showJoin = true }
             } header: {
-                Text("Delen met familie")
+                Text("Mijn gezin")
             }
         }
     }
@@ -136,7 +136,7 @@ struct StartSharingSheet: View {
             } else {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 12) {
-                        Text("Delen met familie").font(.title.bold())
+                        Text("Mijn gezin").font(.title.bold())
                         Text("Je hond komt online te staan op de My DOG-server. Je hebt geen e-mail of wachtwoord nodig, alleen een naam zodat de anderen zien dat jij het was.")
                             .foregroundStyle(Theme.muted)
                         TextField("Jouw naam (bv. Mama)", text: $name)
@@ -205,7 +205,7 @@ private struct InviteContent: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 Text("Nodig iemand uit").font(.title.bold())
-                Text("Stuur de link of de code naar familie of vrienden. Zij openen My DOG en kiezen \"Hond van iemand anders\".")
+                Text("Stuur de link of de code naar familie of vrienden. Zij openen My DOG en kiezen \"Aansluiten bij een gezin\".")
                     .foregroundStyle(Theme.muted)
                 if let invite {
                     VStack(spacing: 6) {
@@ -270,7 +270,7 @@ struct JoinHouseholdSheet: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text("Hond van iemand anders").font(.title.bold())
+                    Text("Aansluiten bij een gezin").font(.title.bold())
                     Label("Je eigen gegevens op dit toestel worden vervangen.", systemImage: "info.circle")
                         .font(.footnote).foregroundStyle(Theme.muted)
                     JoinForm(invite: nil) {

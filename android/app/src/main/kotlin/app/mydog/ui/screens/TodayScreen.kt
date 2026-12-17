@@ -53,7 +53,9 @@ import app.mydog.ui.components.MealCard
 import app.mydog.ui.components.NutritionCard
 import app.mydog.ui.components.OutsideSheet
 import app.mydog.ui.components.SectionTitle
+import app.mydog.ui.components.PlacePickerDialog
 import app.mydog.ui.components.StatusCard
+import app.mydog.ui.components.WeatherCard
 import app.mydog.ui.components.TipCard
 import app.mydog.ui.theme.Apricot
 import app.mydog.ui.theme.Forest
@@ -87,7 +89,9 @@ fun TodayScreen(
   val today by viewModel.today.collectAsStateWithLifecycle()
   val syncing by viewModel.syncing.collectAsStateWithLifecycle()
   val syncError by viewModel.syncError.collectAsStateWithLifecycle()
+  val weather by viewModel.weather.collectAsStateWithLifecycle()
   var askOutside by remember { mutableStateOf(false) }
+  var pickPlace by remember { mutableStateOf(false) }
   val ui = today ?: return
   val dog = state.dog
   val dogName = dog?.name ?: "je hond"
@@ -128,6 +132,15 @@ fun TodayScreen(
       }
       item { DogScene(ui.mood) }
       item { Overview(ui, todayOutside) }
+      item {
+        WeatherCard(
+          place = state.settings.weatherPlace,
+          weather = weather,
+          dog = dog,
+          breed = dog?.let { BreedCatalog.find(it.breed) },
+          onPickPlace = { pickPlace = true },
+        )
+      }
       if (fact != null) {
         item {
           Column(
@@ -187,6 +200,16 @@ fun TodayScreen(
       item { SectionTitle("Tips") }
       items(ui.health.tips, key = { it.title }) { TipCard(it) }
     }
+  }
+
+  if (pickPlace) {
+    PlacePickerDialog(
+      onPick = {
+        viewModel.saveWeatherPlace(it)
+        pickPlace = false
+      },
+      onDismiss = { pickPlace = false },
+    )
   }
 
   if (askOutside) {
@@ -294,7 +317,7 @@ private fun activityFeed(state: AppState, day: LocalDate, zone: ZoneId): List<Ac
     state.outside
       .filter { it.at.toLocalDateTime(zone).toLocalDate() == day }
       .map {
-        ActivityEntry(it.id, it.at, it.byName, "🌳", StatusHealthy, "Buiten geweest · ${it.summary.lowercase()}")
+        ActivityEntry(it.id, it.at, it.byName, "🌳", StatusHealthy, "Buiten geweest · ${it.summary.lowercase()}" + (it.weather?.let { w -> " · ${w.short}" } ?: ""))
       }
   return (meals + outside).sortedByDescending { it.at }.take(8)
 }

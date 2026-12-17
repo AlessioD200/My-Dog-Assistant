@@ -18,8 +18,9 @@ extension AppStore {
         var api = SyncAPI(baseURL: base)
         let user = try await api.createUser(name: name)
         api.token = user.token
-        let dogId = UUID().uuidString
-        let profile = try JSONValue(encoding: SharedProfile(dog: dog, schedule: state.schedule))
+        let dogId = UUID().uuidString.lowercased()
+        _ = dog
+        let profile = try JSONValue(encoding: SharedProfile(state: state))
         let version = try await api.createDog(id: dogId, profile: profile)
         KeychainStore.saveToken(user.token)
         update { state in
@@ -43,15 +44,14 @@ extension AppStore {
         let user = try await api.createUser(name: name)
         api.token = user.token
         let dto = try await api.join(code: code)
-        let profile: SharedProfile = try dto.profile.decoded()
+        guard let profile = SharedProfile.decode(dto.profile, fallbackId: dto.id), !profile.dogs.isEmpty else {
+            throw SyncError(message: "Onverwacht antwoord van de server.")
+        }
         KeychainStore.saveToken(user.token)
         update { state in
-            state.dog = profile.dog
-            state.schedule = profile.schedule
-            state.logs = []
-            state.retries = []
-            state.overrides = []
-            state.outside = []
+            // Alle eigen honden op dit toestel worden vervangen door die van het gezin.
+            state.dogs = profile.dogs.map { DogData(id: $0.id, dog: $0.dog, schedule: $0.schedule) }
+            state.activeDogId = state.dogs.first?.id
             state.pendingEvents = []
             state.eventCursor = 0
             state.cloud = CloudLink(
@@ -178,8 +178,8 @@ extension AppStore {
     }
 
     private func pushProfile(_ api: SyncAPI, _ link: CloudLink) async throws {
-        guard state.profileDirty, let dog = state.dog else { return }
-        let profile = try JSONValue(encoding: SharedProfile(dog: dog, schedule: state.schedule))
+        guard state.profileDirty, !state.dogs.isEmpty else { return }
+        let profile = try JSONValue(encoding: SharedProfile(state: state))
         let version = try await api.putProfile(dogId: link.dogId, profile: profile)
         update { state in
             state.profileVersion = version
@@ -190,21 +190,40 @@ extension AppStore {
     private func pullProfile(_ api: SyncAPI, _ link: CloudLink) async throws {
         guard !state.profileDirty else { return }
         let dto = try await api.dog(id: link.dogId)
-        let profile = try? dto.profile.decoded(SharedProfile.self)
+        let profile = SharedProfile.decode(dto.profile, fallbackId: link.dogId)
         update { state in
             state.members = dto.members
-            if let profile, dto.version != state.profileVersion {
-                let oldTimes = Dictionary(uniqueKeysWithValues: state.schedule.map { ($0.id, $0.hour * 60 + $0.minute) })
-                state.dog = profile.dog
-                state.schedule = profile.schedule
-                let ids = Set(profile.schedule.map(\.id))
-                state.retries.removeAll { !ids.contains($0.scheduleItemId) }
-                state.overrides.removeAll { override in
-                    guard let item = profile.schedule.first(where: { $0.id == override.scheduleItemId }) else { return true }
+            guard let profile, !profile.dogs.isEmpty, dto.version != state.profileVersion else { return }
+            Self.merge(profile, into: &state)
+            state.profileVersion = dto.version
+        }
+    }
+
+    /// Verwerkt het gezinsprofiel: bijwerken, nieuwe honden toevoegen en verdwenen honden weghalen.
+    nonisolated static func merge(_ profile: SharedProfile, into state: inout AppState) {
+        let remoteIds = Set(profile.dogs.map(\.id))
+        // Wat een lokale hond met eigen id niet in het profiel staat, is door iemand anders verwijderd.
+        state.dogs.removeAll { !remoteIds.contains($0.id) }
+        for shared in profile.dogs {
+            if let index = state.dogs.firstIndex(where: { $0.id == shared.id }) {
+                let oldTimes = Dictionary(
+                    uniqueKeysWithValues: state.dogs[index].schedule.map { ($0.id, $0.hour * 60 + $0.minute) })
+                state.dogs[index].dog = shared.dog
+                state.dogs[index].schedule = shared.schedule
+                let ids = Set(shared.schedule.map(\.id))
+                state.dogs[index].retries.removeAll { !ids.contains($0.scheduleItemId) }
+                state.dogs[index].overrides.removeAll { override in
+                    guard let item = shared.schedule.first(where: { $0.id == override.scheduleItemId }) else {
+                        return true
+                    }
                     return oldTimes[item.id] != item.hour * 60 + item.minute
                 }
-                state.profileVersion = dto.version
+            } else {
+                state.dogs.append(DogData(id: shared.id, dog: shared.dog, schedule: shared.schedule))
             }
+        }
+        if state.activeDogId == nil || !state.dogs.contains(where: { $0.id == state.activeDogId }) {
+            state.activeDogId = state.dogs.first?.id
         }
     }
 
@@ -212,7 +231,7 @@ extension AppStore {
         var hasMore = true
         while hasMore {
             let page = try await api.events(dogId: link.dogId, after: state.eventCursor)
-            showBanner(for: page.events, mine: link.userId, dogName: state.dog?.name ?? "je hond")
+            showBanner(for: page.events, mine: link.userId)
             update { state in
                 for event in page.events { Self.apply(event, to: &state) }
                 state.eventCursor = max(state.eventCursor, page.cursor)
@@ -223,45 +242,57 @@ extension AppStore {
 
     /// Laat de nieuwste gebeurtenis van iemand anders zien, maar alleen als ze vers is: een toestel dat
     /// net online komt, speelt niet alle oude berichten af.
-    private func showBanner(for events: [RemoteEvent], mine: String, dogName: String) {
-        let known = Set(state.logs.map(\.id) + state.outside.map(\.id))
+    private func showBanner(for events: [RemoteEvent], mine: String) {
+        let known = Set(state.dogs.flatMap { $0.logs.map(\.id) + $0.outside.map(\.id) })
         let fresh = events.filter {
             $0.userId != mine && !known.contains($0.id) && Date().timeIntervalSince($0.at) < 10 * 60
         }
         guard let latest = fresh.max(by: { $0.at < $1.at }),
-            let banner = LiveBannerComposer.banner(for: latest, dogName: dogName)
+            let banner = LiveBannerComposer.banner(for: latest, dogName: Self.dogName(for: latest, in: state))
         else { return }
         self.banner = banner
     }
 
-    /// Past een gebeurtenis van iemand anders toe. Gebeurtenissen die al bekend zijn (ook je eigen) worden overgeslagen.
+    /// De naam van de hond waar een gebeurtenis bij hoort.
+    nonisolated static func dogName(for event: RemoteEvent, in state: AppState) -> String {
+        let id = (event.payload["dogId"]?.stringValue ?? "").lowercased()
+        return (state.dogs.first { $0.id == id } ?? state.dogs.first)?.dog.name ?? "je hond"
+    }
+
+    /// Past een gebeurtenis van iemand anders toe op de juiste hond. Bekende gebeurtenissen (ook je eigen) worden overgeslagen.
     nonisolated static func apply(_ event: RemoteEvent, to state: inout AppState) {
+        let dogId = (event.payload["dogId"]?.stringValue ?? "").lowercased()
+        guard let index = state.dogs.firstIndex(where: { $0.id == dogId }) ?? (state.dogs.isEmpty ? nil : 0) else {
+            return
+        }
         switch event.kind {
         case "meal":
             guard let payload = try? event.payload.decoded(MealEventPayload.self),
-                !state.logs.contains(where: { $0.id == payload.logId })
+                !state.dogs[index].logs.contains(where: { $0.id == payload.logId })
             else { return }
-            state.logs.append(
+            state.dogs[index].logs.append(
                 FeedingLog(
                     id: payload.logId, scheduleItemId: payload.scheduleItemId, type: payload.mealType,
                     plannedAt: payload.plannedAt, recordedAt: event.at, outcome: payload.outcome,
                     attempt: payload.attempt, byName: event.userName, byUserId: event.userId))
-            state.retries.removeAll {
+            state.dogs[index].retries.removeAll {
                 $0.scheduleItemId == payload.scheduleItemId && $0.originalPlannedAt == payload.plannedAt
             }
-            if let retry = payload.retry { state.retries.append(retry) }
+            if let retry = payload.retry { state.dogs[index].retries.append(retry) }
             if let override = payload.override {
-                state.overrides.removeAll { $0.scheduleItemId == override.scheduleItemId && $0.date == override.date }
-                state.overrides.append(override)
+                state.dogs[index].overrides.removeAll {
+                    $0.scheduleItemId == override.scheduleItemId && $0.date == override.date
+                }
+                state.dogs[index].overrides.append(override)
             }
         case "outside":
             guard let payload = try? event.payload.decoded(OutsideEventPayload.self),
-                !state.outside.contains(where: { $0.id == payload.logId })
+                !state.dogs[index].outside.contains(where: { $0.id == payload.logId })
             else { return }
-            state.outside.append(
+            state.dogs[index].outside.append(
                 OutsideLog(
                     id: payload.logId, at: event.at, activities: payload.activities, byName: event.userName,
-                    byUserId: event.userId))
+                    byUserId: event.userId, weather: payload.weather))
         default:
             break
         }

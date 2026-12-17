@@ -4,12 +4,12 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonObject
 
-/** Wat de hond buiten deed. Ze kunnen samen voorkomen (plas én poep, tijdens een wandeling). */
+/** Wat de hond buiten deed. Ze kunnen samen voorkomen (klein en groot toilet, tijdens een wandeling). */
 @Serializable
 enum class OutsideActivity(val label: String) {
   @SerialName("walk") WALK("Wandeling"),
-  @SerialName("pee") PEE("Plas"),
-  @SerialName("poop") POOP("Poep"),
+  @SerialName("pee") PEE("Klein toilet"),
+  @SerialName("poop") POOP("Groot toilet"),
   @SerialName("other") OTHER("Even buiten");
 
   val wire: String
@@ -25,18 +25,18 @@ enum class OutsideActivity(val label: String) {
 
     fun fromWire(value: String): OutsideActivity? = entries.firstOrNull { it.wire == value }
 
-    /** "Wandeling, plas en poep"; plas en poep staan samen. */
+    /** "Wandeling, klein en groot toilet"; klein en groot toilet staan samen. */
     fun summary(activities: Collection<OutsideActivity>): String {
       val set = activities.toSet()
       val parts = mutableListOf<String>()
       if (WALK in set) parts += "wandeling"
       when {
-        PEE in set && POOP in set -> parts += "plas en poep"
-        PEE in set -> parts += "plas"
-        POOP in set -> parts += "poep"
+        PEE in set && POOP in set -> parts += "klein en groot toilet"
+        PEE in set -> parts += "klein toilet"
+        POOP in set -> parts += "groot toilet"
       }
       if (parts.isEmpty()) return "Even buiten"
-      // "plas en poep" is al een samenstelling, dan lees je een komma het prettigst.
+      // "klein en groot toilet" is al een samenstelling, dan lees je een komma het prettigst.
       val combined = PEE in set && POOP in set
       val text = if (parts.size > 1) parts.joinToString(if (combined) ", " else " en ") else parts.first()
       return text.replaceFirstChar { it.uppercase() }
@@ -56,7 +56,7 @@ enum class OutsideActivity(val label: String) {
   }
 }
 
-/** Een keer buiten geweest: wandeling, plas en/of poep, ook samen. */
+/** Een keer buiten geweest: wandeling, klein en/of groot toilet, ook samen. */
 @Serializable
 data class OutsideLog(
   val id: String,
@@ -64,6 +64,7 @@ data class OutsideLog(
   val activities: List<OutsideActivity>,
   val byName: String? = null,
   val byUserId: String? = null,
+  val weather: WeatherSnapshot? = null,
 ) {
   val summary: String
     get() = OutsideActivity.summary(activities)
@@ -121,6 +122,7 @@ data class OutsideEventPayload(
   val activities: List<String> = emptyList(),
   /** Voor oudere servers en apps. */
   val activity: String = "other",
+  val weather: WeatherSnapshot? = null,
 ) {
   fun resolved(): List<OutsideActivity> {
     val list = activities.mapNotNull { OutsideActivity.fromWire(it) }

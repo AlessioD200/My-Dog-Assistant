@@ -45,8 +45,8 @@ struct OnboardingView: View {
                 symbol: "pawprint.fill"
             ) { withAnimation { step = .ownDog } }
             optionCard(
-                title: "Hond van iemand anders",
-                text: "Volg een hond van familie of vrienden met een uitnodigingscode of link.",
+                title: "Aansluiten bij een gezin",
+                text: "Sluit aan bij het gezin van iemand anders met een uitnodigingscode of link.",
                 symbol: "person.2.fill"
             ) { withAnimation { step = .join } }
         }

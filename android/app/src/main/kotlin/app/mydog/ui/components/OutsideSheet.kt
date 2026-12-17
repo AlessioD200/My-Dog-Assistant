@@ -64,7 +64,7 @@ private fun OutsideActivity.emoji(): String =
     OutsideActivity.OTHER -> "🌳"
   }
 
-/** Kies wat de hond buiten deed. Plas en poep (en een wandeling) kun je samen aanvinken. */
+/** Kies wat de hond buiten deed. Klein en groot toilet (en een wandeling) kun je samen aanvinken. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun OutsideSheet(
@@ -100,7 +100,7 @@ fun OutsideSheet(
         onClick = { selected = listOf(OutsideActivity.PEE, OutsideActivity.POOP) },
         modifier = Modifier.fillMaxWidth(),
       ) {
-        Text("✓  Plas en poep")
+        Text("✓  Klein en groot toilet")
       }
 
       Row(

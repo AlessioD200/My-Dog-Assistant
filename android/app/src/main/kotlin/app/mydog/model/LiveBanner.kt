@@ -29,7 +29,8 @@ data class LiveBanner(
             ?.let {
               LiveBanner(
                 "${event.userName} is buiten geweest met $dogName",
-                OutsideActivity.summary(it.resolved()),
+                listOfNotNull(OutsideActivity.summary(it.resolved()), it.weather?.short)
+                  .joinToString(" · "),
                 Style.OUTSIDE,
               )
             }

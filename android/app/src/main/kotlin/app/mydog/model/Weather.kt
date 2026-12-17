@@ -3,31 +3,36 @@ package app.mydog.model
 import kotlin.math.roundToInt
 import kotlinx.serialization.Serializable
 
-/** De plaats waarvoor dit toestel het weer toont. */
-@Serializable data class WeatherPlace(val name: String, val lat: Double, val lon: Double)
+/** De plaats waarvoor we het weer ophalen. */
+@Serializable data class WeatherPlace(val name: String, val latitude: Double, val longitude: Double)
 
-/** Het weer op het moment dat de hond buiten was. */
-@Serializable data class WeatherSnapshot(val tempC: Double, val code: Int) {
+/** Het weer op één moment, zoals bewaard bij "buiten geweest". */
+@Serializable
+data class WeatherSnapshot(val tempC: Double, val code: Int) {
+  val emoji: String
+    get() = WeatherCodes.emoji(code)
+
+  val text: String
+    get() = WeatherCodes.text(code)
+
   /** "🌤️ 12°" */
-  val shortText: String
-    get() = "${WeatherCodes.emoji(code)} ${tempC.roundToInt()}°"
+  val short: String
+    get() = "$emoji ${tempC.roundToInt()}°"
 }
 
-/** Het huidige weer van Open-Meteo, met de verwachte min en max van vandaag. */
+/** Het weer nu, met wat we nodig hebben voor het advies. */
 data class CurrentWeather(
   val tempC: Double,
   val apparentC: Double,
   val code: Int,
   val windKmh: Double,
-  val maxC: Double? = null,
-  val minC: Double? = null,
   val fetchedAt: Long = 0L,
 ) {
   val snapshot: WeatherSnapshot
     get() = WeatherSnapshot(tempC, code)
 }
 
-/** WMO-weercodes vertaald naar Nederlandse tekst en een emoji. */
+/** WMO-weercodes (zoals Open-Meteo ze geeft) in het Nederlands. */
 object WeatherCodes {
   fun text(code: Int): String =
     when (code) {
@@ -60,10 +65,4 @@ object WeatherCodes {
       in 95..99 -> "⛈️"
       else -> "🌡️"
     }
-
-  fun isRain(code: Int): Boolean = code in 51..67 || code in 80..82
-
-  fun isSnow(code: Int): Boolean = code in 71..77 || code == 85 || code == 86
-
-  fun isThunder(code: Int): Boolean = code in 95..99
 }

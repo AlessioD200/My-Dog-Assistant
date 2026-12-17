@@ -13,10 +13,44 @@ struct ProfileView: View {
     @State private var showStart = false
     @State private var showJoin = false
     @State private var showInvite = false
+    @State private var showAddDog = false
+    @State private var showPlace = false
+    @State private var dogToDelete: DogData?
 
     var body: some View {
         NavigationStack {
             Form {
+                Section {
+                    ForEach(store.state.dogs) { data in
+                        HStack {
+                            Image(systemName: data.id == store.state.active?.id ? "pawprint.circle.fill" : "pawprint.circle")
+                                .foregroundStyle(Theme.forest)
+                            VStack(alignment: .leading, spacing: 1) {
+                                Text(data.dog.name)
+                                if !data.dog.breed.isEmpty {
+                                    Text(data.dog.breed).font(.footnote).foregroundStyle(Theme.muted)
+                                }
+                            }
+                            Spacer()
+                            if data.id == store.state.active?.id {
+                                Text("Gekozen").font(.footnote).foregroundStyle(Theme.muted)
+                            }
+                        }
+                        .contentShape(Rectangle())
+                        .onTapGesture { store.switchDog(data.id) }
+                        .swipeActions {
+                            if store.state.dogs.count > 1 {
+                                Button("Verwijder", role: .destructive) { dogToDelete = data }
+                            }
+                        }
+                    }
+                    Button("Hond toevoegen", systemImage: "plus") { showAddDog = true }
+                } header: {
+                    Text("Mijn honden")
+                } footer: {
+                    if store.state.dogs.count > 1 { Text("Veeg een hond naar links om te verwijderen.") }
+                }
+
                 Section("Je hond") {
                     DogForm(initial: store.state.dog, buttonTitle: "Bewaren") { dog in
                         store.saveDog(dog)
@@ -33,6 +67,20 @@ struct ProfileView: View {
                             Label("Over de \(breed.name)", systemImage: "book.fill")
                         }
                     }
+                }
+
+                Section {
+                    if let place = store.state.settings.weatherPlace {
+                        Label(place.name, systemImage: "location.fill")
+                        Button("Andere plaats kiezen") { showPlace = true }
+                        Button("Weer uitzetten", role: .destructive) { store.saveWeatherPlace(nil) }
+                    } else {
+                        Button("Plaats instellen", systemImage: "cloud.sun.fill") { showPlace = true }
+                    }
+                } header: {
+                    Text("Weer")
+                } footer: {
+                    Text("Voor wandeladvies bij warm of nat weer. Alleen de plaatsnaam gaat naar Open-Meteo, je locatie wordt niet gevolgd.")
                 }
 
                 if store.state.cloud == nil {
@@ -83,6 +131,19 @@ struct ProfileView: View {
             }
             .screenBackground()
             .onDisappear { if store.state.cloud == nil { store.saveMyName(myName) } }
+            .sheet(isPresented: $showAddDog) { AddDogSheet { name in toast = "\(name) is toegevoegd." } }
+            .sheet(isPresented: $showPlace) { PlacePicker() }
+            .confirmationDialog(
+                "Hond verwijderen?", isPresented: Binding(get: { dogToDelete != nil }, set: { if !$0 { dogToDelete = nil } }),
+                titleVisibility: .visible
+            ) {
+                Button("Verwijder \(dogToDelete?.dog.name ?? "hond")", role: .destructive) {
+                    if let dogToDelete { store.deleteDog(dogToDelete.id) }
+                    dogToDelete = nil
+                }
+            } message: {
+                Text("Het schema en alles wat is ingevuld voor deze hond verdwijnt. Dit geldt ook voor je gezin.")
+            }
             .sheet(isPresented: $showStart) { StartSharingSheet { toast = "Delen staat aan." } }
             .sheet(isPresented: $showInvite) { InviteSheet() }
             .sheet(isPresented: $showJoin) { JoinHouseholdSheet { name in toast = "Je volgt nu \(name)." } }

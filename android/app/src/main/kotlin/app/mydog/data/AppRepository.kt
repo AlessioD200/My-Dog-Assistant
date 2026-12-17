@@ -21,6 +21,8 @@ import app.mydog.model.OutsideActivity
 import app.mydog.model.OutsideEventPayload
 import app.mydog.model.OutsideLog
 import app.mydog.model.Settings
+import app.mydog.model.WeatherPlace
+import app.mydog.model.WeatherSnapshot
 import app.mydog.model.SyncEvent
 import app.mydog.domain.FeedingAdvisor
 import app.mydog.notifications.ReminderScheduler
@@ -92,18 +94,23 @@ class AppRepository(private val context: Context) {
   }
 
   /** Noteert dat de hond buiten is geweest. */
-  suspend fun recordOutside(activities: List<OutsideActivity>, atMillis: Long = System.currentTimeMillis()) {
+  suspend fun recordOutside(
+    activities: List<OutsideActivity>,
+    atMillis: Long = System.currentTimeMillis(),
+    weather: WeatherSnapshot? = null,
+  ) {
     val id = UUID.randomUUID().toString().lowercase()
     val list = activities.distinct().ifEmpty { listOf(OutsideActivity.OTHER) }
     update { state ->
       var next =
         state.copy(
           outside =
-            state.outside + OutsideLog(id, atMillis, list, state.displayName, state.cloud?.userId)
+            state.outside +
+              OutsideLog(id, atMillis, list, state.displayName, state.cloud?.userId, weather)
         )
       if (state.cloud != null) {
         val payload =
-          OutsideEventPayload(id, list.map { it.wire }, OutsideActivity.legacyValue(list))
+          OutsideEventPayload(id, list.map { it.wire }, OutsideActivity.legacyValue(list), weather)
         next = next.copy(pendingEvents = next.pendingEvents + SyncEvent(id, "outside", atMillis, cloud.payloadOf(payload)))
       }
       next
@@ -248,6 +255,10 @@ class AppRepository(private val context: Context) {
 
   suspend fun saveSettings(settings: Settings) {
     update { it.copy(settings = settings) }
+  }
+
+  suspend fun saveWeatherPlace(place: WeatherPlace?) {
+    update { it.copy(settings = it.settings.copy(weatherPlace = place)) }
   }
 
   suspend fun rescheduleAll() {

@@ -149,6 +149,8 @@ data class Settings(
   val appToken: String = "",
   /** Jouw naam op dit toestel, ook als je niets deelt. */
   val userName: String? = null,
+  /** De plaats waarvoor het weer getoond wordt. */
+  val weatherPlace: WeatherPlace? = null,
 )
 
 @Serializable

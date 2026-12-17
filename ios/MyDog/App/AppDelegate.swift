@@ -30,7 +30,9 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
     ) async -> UNNotificationPresentationOptions {
         // Een melding van de server tonen we niet als de app open staat: de app laat zelf een
         // animatie zien zodra de gegevens binnen zijn.
-        if notification.request.content.userInfo["dogId"] != nil {
+        // Lokale herinneringen hebben een "itemId"; een melding van de server alleen een "dogId".
+        let info = notification.request.content.userInfo
+        if info["dogId"] != nil && info["itemId"] == nil {
             await AppStore.shared.sync()
             return []
         }
@@ -54,7 +56,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
 
         await MainActor.run {
             let decision = AppStore.shared.recordOutcome(
-                itemId: itemId, plannedAt: Date(timeIntervalSince1970: planned), outcome: outcome, attempt: attempt)
+                dogId: info["dogId"] as? String, itemId: itemId, plannedAt: Date(timeIntervalSince1970: planned), outcome: outcome, attempt: attempt)
             if let decision, outcome != .eaten {
                 NotificationScheduler.showResult(
                     title: outcome == .partial ? "Deels gegeten" : "Niet gelukt", message: decision.message)

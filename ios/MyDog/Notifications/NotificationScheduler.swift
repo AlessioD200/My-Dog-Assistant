@@ -40,23 +40,36 @@ enum NotificationScheduler {
     }
 
     private static func buildRequests(_ state: AppState) -> [UNNotificationRequest] {
-        guard let dog = state.dog else { return [] }
-        let occurrences = SchedulePlanner.upcoming(state, from: Date(), days: daysAhead).prefix(maxPending)
+        guard !state.dogs.isEmpty else { return [] }
+        let many = state.dogs.count > 1
+        // Per hond de komende momenten, daarna samen op tijd gesorteerd binnen de limiet van iOS.
+        var all: [(dog: DogData, occurrence: Occurrence)] = []
+        for data in state.dogs {
+            let focused = state.focused(on: data.id)
+            for occurrence in SchedulePlanner.upcoming(focused, from: Date(), days: daysAhead) {
+                all.append((data, occurrence))
+            }
+        }
+        all.sort { $0.occurrence.at < $1.occurrence.at }
 
-        return occurrences.map { occurrence in
-            let item = occurrence.item
+        return all.prefix(maxPending).map { entry in
+            let item = entry.occurrence.item
+            let occurrence = entry.occurrence
+            let name = entry.dog.dog.name
             let content = UNMutableNotificationContent()
+            let what = item.label.lowercased()
             content.title =
                 occurrence.attempt > 1
-                ? "Nieuwe poging: \(item.label.lowercased())"
-                : "Tijd voor \(item.label.lowercased())"
-            var body = item.type == .food ? "Heeft \(dog.name) gegeten?" : "Heeft \(dog.name) gedronken?"
+                ? "Nieuwe poging: \(what)\(many ? " (\(name))" : "")"
+                : "Tijd voor \(what)\(many ? " (\(name))" : "")"
+            var body = item.type == .food ? "Heeft \(name) gegeten?" : "Heeft \(name) gedronken?"
             if !item.amount.isEmpty { body += " (\(item.amount))" }
             content.body = body
             content.sound = .default
             content.categoryIdentifier = item.type == .food ? foodCategory : waterCategory
-            content.threadIdentifier = item.id
+            content.threadIdentifier = "\(entry.dog.id).\(item.id)"
             content.userInfo = [
+                "dogId": entry.dog.id,
                 "itemId": item.id,
                 "plannedAt": occurrence.plannedAt.timeIntervalSince1970,
                 "attempt": occurrence.attempt,
@@ -64,7 +77,8 @@ enum NotificationScheduler {
             let components = TimeUtils.calendar.dateComponents(
                 [.year, .month, .day, .hour, .minute], from: occurrence.at)
             let trigger = UNCalendarNotificationTrigger(dateMatching: components, repeats: false)
-            let id = "\(idPrefix)\(item.id).\(Int(occurrence.plannedAt.timeIntervalSince1970)).\(occurrence.attempt)"
+            let id =
+                "\(idPrefix)\(entry.dog.id).\(item.id).\(Int(occurrence.plannedAt.timeIntervalSince1970)).\(occurrence.attempt)"
             return UNNotificationRequest(identifier: id, content: content, trigger: trigger)
         }
     }

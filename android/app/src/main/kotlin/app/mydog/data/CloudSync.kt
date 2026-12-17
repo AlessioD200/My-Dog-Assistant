@@ -319,7 +319,14 @@ class CloudSync(context: Context, private val repository: AppRepository) {
             state.copy(
               outside =
                 state.outside +
-                  OutsideLog(payload.logId, event.at, payload.resolved(), event.userName, event.userId)
+                  OutsideLog(
+                    payload.logId,
+                    event.at,
+                    payload.resolved(),
+                    event.userName,
+                    event.userId,
+                    payload.weather,
+                  )
             )
           }
         }

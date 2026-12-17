@@ -5,6 +5,7 @@ struct TodayView: View {
     var onOpenCheck: () -> Void
     @Binding var toast: String?
     @State private var askOutside = false
+    @State private var addDog = false
 
     private static let dateFormatter: DateFormatter = {
         let formatter = DateFormatter()
@@ -27,11 +28,14 @@ struct TodayView: View {
                 VStack(alignment: .leading, spacing: 10) {
                     header(now: now, state: state)
                     Text("Hoi \(dogName) 👋").font(.largeTitle.bold())
+                    DogSwitcher { addDog = true }
 
                     DogScene(mood: mood(now: now, meals: meals, state: state))
                         .padding(.vertical, 4)
 
                     overview(meals: meals, outside: todayOutside)
+
+                    WeatherCard()
 
                     if let fact = DailyFact.item(for: now, breed: state.dog.flatMap { BreedCatalog.shared.find($0.breed) }) {
                         Label {
@@ -76,6 +80,9 @@ struct TodayView: View {
                     .foregroundStyle(Theme.ink)
                     .controlSize(.large)
                     .padding(.top, 4)
+                    .sheet(isPresented: $addDog) {
+                        AddDogSheet { name in toast = "\(name) is toegevoegd." }
+                    }
                     .sheet(isPresented: $askOutside) {
                         OutsideSheet(dogName: dogName) { activities, time in
                             store.recordOutside(activities, at: time)
@@ -172,7 +179,7 @@ struct TodayView: View {
         let outside = state.outside.filter { TimeUtils.isSameDay($0.at, now) }.map {
             ActivityEntry(
                 id: $0.id, at: $0.at, byName: $0.byName, symbol: $0.symbol, tint: Theme.healthy,
-                text: "Buiten geweest · \($0.summary.lowercased())")
+                text: "Buiten geweest · \($0.summary.lowercased())" + ($0.weather.map { " · \($0.short)" } ?? ""))
         }
         return Array((meals + outside).sorted { $0.at > $1.at }.prefix(8))
     }

@@ -6,6 +6,7 @@ import app.mydog.domain.BreedCatalog
 import app.mydog.domain.DailyFact
 import app.mydog.domain.FoodKnowledgeBase
 import app.mydog.network.FoodCheckApi
+import app.mydog.network.WeatherApi
 import app.mydog.notifications.NotificationHelper
 
 class MyDogApp : Application() {
@@ -16,6 +17,8 @@ class MyDogApp : Application() {
     private set
 
   val api: FoodCheckApi by lazy { FoodCheckApi() }
+
+  val weatherApi: WeatherApi by lazy { WeatherApi() }
 
   override fun onCreate() {
     super.onCreate()

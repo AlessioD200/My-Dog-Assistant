@@ -28,8 +28,11 @@ import app.mydog.model.Dog
 import app.mydog.model.FoodResult
 import app.mydog.model.Outcome
 import app.mydog.model.ScheduleItem
+import app.mydog.model.CurrentWeather
 import app.mydog.model.Settings
+import app.mydog.model.WeatherPlace
 import app.mydog.network.FoodCheckException
+import app.mydog.network.WeatherApi
 import java.time.LocalDateTime
 import java.time.ZoneId
 import java.util.UUID
@@ -40,7 +43,11 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
@@ -109,6 +116,30 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
       }
       .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 
+  /** Het weer voor de gekozen plaats; wordt elke 15 minuten ververst zolang iemand meekijkt. */
+  @OptIn(ExperimentalCoroutinesApi::class)
+  val weather: StateFlow<CurrentWeather?> =
+    repository.state
+      .map { it.settings.weatherPlace }
+      .distinctUntilChanged()
+      .flatMapLatest { place ->
+        if (place == null) {
+          flowOf(null)
+        } else {
+          flow {
+            emit(null)
+            while (true) {
+              val fresh = runCatching { app.weatherApi.current(place) }.getOrNull()
+              if (fresh != null) emit(fresh)
+              delay(if (fresh != null) WeatherApi.CACHE_MILLIS else 60_000L)
+            }
+          }
+        }
+      }
+      .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+  fun saveWeatherPlace(place: WeatherPlace?) = viewModelScope.launch { repository.saveWeatherPlace(place) }
+
   private val _messages = MutableSharedFlow<String>(extraBufferCapacity = 4)
   val messages: SharedFlow<String> = _messages
 
@@ -140,7 +171,9 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
 
   fun recordOutside(activities: List<OutsideActivity>, atMillis: Long = System.currentTimeMillis()) =
     viewModelScope.launch {
-      repository.recordOutside(activities, atMillis)
+      // Het weer hoort alleen bij een moment van nu, niet bij een tijd ver in het verleden.
+      val snapshot = weather.value?.takeIf { System.currentTimeMillis() - atMillis < 30 * 60_000L }?.snapshot
+      repository.recordOutside(activities, atMillis, snapshot)
       _messages.emit("Genoteerd: ${state.value?.dog?.name ?: "je hond"} is buiten geweest.")
     }
 

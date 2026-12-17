@@ -17,6 +17,8 @@ final class AppStore {
     var syncPending = false
     /// De melding die nu bovenaan getoond wordt als iemand anders iets invult.
     var banner: LiveBanner?
+    /// Het weer nu voor de gekozen plaats (niet bewaard, 15 minuten geldig).
+    var weatherNow: CurrentWeather?
     let knowledgeBase = FoodKnowledgeBase.load()
     let api = FoodCheckAPI()
 
@@ -192,17 +194,37 @@ final class AppStore {
     func recordOutside(_ activities: [OutsideActivity], at date: Date = Date()) {
         let id = UUID().uuidString.lowercased()
         let list = activities.isEmpty ? [OutsideActivity.other] : activities
+        let weather = weatherNow?.snapshot
         update { state in
+            let dogId = state.active?.id
             state.outside.append(
                 OutsideLog(
-                    id: id, at: date, activities: list, byName: state.displayName, byUserId: state.cloud?.userId))
+                    id: id, at: date, activities: list, byName: state.displayName, byUserId: state.cloud?.userId,
+                    weather: weather))
             if state.cloud != nil,
-                let json = try? JSONValue(encoding: OutsideEventPayload(logId: id, activities: list))
+                let json = try? JSONValue(
+                    encoding: OutsideEventPayload(dogId: dogId, logId: id, activities: list, weather: weather))
             {
                 state.pendingEvents.append(SyncEvent(id: id, kind: "outside", at: date, payload: json))
             }
         }
         requestSync()
+    }
+
+    func saveWeatherPlace(_ place: WeatherPlace?) {
+        update { state in state.settings.weatherPlace = place }
+        weatherNow = nil
+        Task { await refreshWeather(force: true) }
+    }
+
+    /// Haalt het weer op (hoogstens elke 15 minuten), voor de plaats die je instelde.
+    func refreshWeather(force: Bool = false) async {
+        guard let place = state.settings.weatherPlace else {
+            weatherNow = nil
+            return
+        }
+        if !force, let current = weatherNow, Date().timeIntervalSince(current.fetchedAt) < 15 * 60 { return }
+        if let fresh = try? await WeatherAPI().current(at: place) { weatherNow = fresh }
     }
 
     /// Zijn de AI-functies beschikbaar (aan en de app-sleutel ingevuld)?
@@ -255,11 +277,13 @@ extension AppState {
         let now = Date()
         let keepFrom = now.addingTimeInterval(-30 * 24 * 3600)
         let today = TimeUtils.isoDate(now)
-        copy.logs.removeAll { $0.recordedAt < keepFrom }
-        copy.incidents.removeAll { $0.at < keepFrom }
-        copy.outside.removeAll { $0.at < keepFrom }
-        copy.retries.removeAll { $0.retryAt < now.addingTimeInterval(-6 * 3600) }
-        copy.overrides.removeAll { $0.date < today }
+        for index in copy.dogs.indices {
+            copy.dogs[index].logs.removeAll { $0.recordedAt < keepFrom }
+            copy.dogs[index].incidents.removeAll { $0.at < keepFrom }
+            copy.dogs[index].outside.removeAll { $0.at < keepFrom }
+            copy.dogs[index].retries.removeAll { $0.retryAt < now.addingTimeInterval(-6 * 3600) }
+            copy.dogs[index].overrides.removeAll { $0.date < today }
+        }
         return copy
     }
 }

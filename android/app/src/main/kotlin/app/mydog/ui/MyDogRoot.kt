@@ -10,8 +10,10 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.waitForUpOrCancellation
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.ui.platform.LocalFocusManager
@@ -137,13 +139,14 @@ fun MyDogRoot(viewModel: AppViewModel) {
       }
     },
   ) { padding ->
-    // Tikken naast een invoerveld sluit het toetsenbord.
+    // Tikken naast een invoerveld sluit het toetsenbord. Er wordt niets geconsumeerd, dus knoppen
+    // en velden eronder blijven gewoon reageren.
     val modifier =
-      Modifier.padding(padding).clickable(
-        interactionSource = remember { MutableInteractionSource() },
-        indication = null,
-      ) {
-        focusManager.clearFocus()
+      Modifier.padding(padding).pointerInput(Unit) {
+        awaitEachGesture {
+          awaitFirstDown(requireUnconsumed = false)
+          if (waitForUpOrCancellation() != null) focusManager.clearFocus()
+        }
       }
     when (tab) {
       Tab.TODAY -> TodayScreen(viewModel, current, modifier, onOpenCheck = { tab = Tab.CHECK })
